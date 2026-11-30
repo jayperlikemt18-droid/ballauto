@@ -335,30 +335,99 @@ def get_pred(fid):
         return None
 
 
+SETTLE_ODDS = True
+ESPN_SLUGS = ["all", "eng.1", "eng.2", "eng.3", "eng.4", "esp.1", "esp.2", "ger.1", "ger.2", "ita.1", "ita.2", "fra.1", "fra.2",
+              "uefa.champions", "uefa.europa", "uefa.europa.conf", "ned.1", "por.1", "tur.1", "bel.1", "sco.1", "usa.1",
+              "bra.1", "arg.1", "mex.1", "jpn.1", "kor.1", "aus.1", "gre.1", "den.1", "swe.1", "nor.1", "sui.1", "aut.1",
+              "uefa.nations", "fifa.worldq.uefa", "conmebol.libertadores", "conmebol.sudamericana"]
+_GEN = {"united", "city", "real", "town", "athletic", "club", "sporting", "saint", "sport", "dynamo", "inter", "de", "fc", "cf", "afc", "sc"}
+
+
+def _tok(name):
+    n = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode().lower()
+    return {t for t in re.sub(r"[^a-z0-9]+", " ", n).split() if len(t) >= 4 and t not in _GEN and not t.isdigit()}
+
+
+def _same(a, b):
+    ta, tb = _tok(a), _tok(b)
+    return bool(ta and tb and ta & tb)
+
+
+def espn_scores(days):
+    """ผลบอลจบแล้วจาก ESPN (ฟรี ไม่กินเครดิต): [(เวลาเตะ ts, เจ้าบ้าน, เยือน, ประตูเจ้าบ้าน, ประตูเยือน)]"""
+    out, seen = [], set()
+    for day in days:
+        for slug in ESPN_SLUGS:
+            url = "https://site.api.espn.com/apis/site/v2/sports/soccer/%s/scoreboard?dates=%s&limit=300" % (slug, day)
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
+                    j = json.load(r)
+            except Exception:
+                continue
+            for ev in j.get("events", []):
+                try:
+                    if ev["id"] in seen or not ev["status"]["type"]["completed"]:
+                        continue
+                    comp = ev["competitions"][0]["competitors"]
+                    h = next(c for c in comp if c["homeAway"] == "home")
+                    a = next(c for c in comp if c["homeAway"] == "away")
+                    ts = datetime.strptime(ev["date"].replace("Z", "")[:16], "%Y-%m-%dT%H:%M").replace(tzinfo=timezone.utc).timestamp()
+                    seen.add(ev["id"])
+                    out.append((ts, h["team"]["displayName"], a["team"]["displayName"], int(h["score"]), int(a["score"])))
+                except (KeyError, StopIteration, ValueError, TypeError):
+                    continue
+    return out
+
+
+def _apply(e, gh, ga):
+    e["gh"], e["ga"] = gh, ga
+    if e["k"] == "ou":
+        e["res"] = res_total(gh + ga, e["s"], e["x"])
+    else:
+        diff = (gh - ga) if e["side"] == "home" else (ga - gh)
+        e["res"] = res_hc(diff, e["h"])
+
+
 def settle(history):
     now = datetime.now(timezone.utc).timestamp()
-    pend = [e for e in history if e.get("res") is None and e.get("sp") and now - 3 * 86400 < e["ts"] < now - 3 * 3600]
-    done = {}
-    cnt = {}
+    pend = [e for e in history if e.get("res") is None and now - 5 * 86400 < e["ts"] < now - 3 * 3600]
+    if not pend:
+        return
+    # 1) ESPN ฟรี ไม่กินเครดิต จับคู่จากชื่อทีมและเวลาเตะ
+    try:
+        days = sorted({datetime.fromtimestamp(e["ts"] + d * 86400, timezone.utc).strftime("%Y%m%d") for e in pend for d in (0,)})
+        sc = espn_scores(days)
+        for e in pend:
+            for ts, h, a, gh, ga in sc:
+                if abs(ts - e["ts"]) < 4 * 3600 and _same(e["hn"], h) and _same(e["an"], a):
+                    _apply(e, gh, ga)
+                    break
+        print("ESPN เช็กผลได้ %d จาก %d" % (sum(1 for e in pend if e.get("res") is not None), len(pend)))
+    except Exception as ex:
+        print("ESPN เช็กผลไม่ได้:", ex)
+    # 2) ที่ยังไม่ได้ ใช้ The Odds API (ลีกละ 2 เครดิต)
+    pend = [e for e in pend if e.get("res") is None and e.get("sp")]
+    if not SETTLE_ODDS:
+        return
+    done, cnt = {}, {}
     for e in pend:
         cnt[e["sp"]] = cnt.get(e["sp"], 0) + 1
-    for sp in sorted(cnt, key=lambda k: -cnt[k])[:3]:  # คิดเครดิตลีกละ 2
-        for g in oget("/sports/%s/scores" % sp, daysFrom=3):
+    for sp in sorted(cnt, key=lambda k: -cnt[k])[:3]:
+        try:
+            games = oget("/sports/%s/scores" % sp, daysFrom=3)
+        except Exception as ex:
+            print("เช็กผลไม่ได้ (Odds API):", ex)
+            break
+        for g in games:
             if g.get("completed") and g.get("scores"):
-                sc = {x["name"]: x["score"] for x in g["scores"]}
+                sc2 = {x["name"]: x["score"] for x in g["scores"]}
                 try:
-                    done[g["id"]] = (int(sc[g["home_team"]]), int(sc[g["away_team"]]))
+                    done[g["id"]] = (int(sc2[g["home_team"]]), int(sc2[g["away_team"]]))
                 except (KeyError, TypeError, ValueError):
                     pass
     for e in pend:
         if e["id"] in done:
-            gh, ga = done[e["id"]]
-            e["gh"], e["ga"] = gh, ga
-            if e["k"] == "ou":
-                e["res"] = res_total(gh + ga, e["s"], e["x"])
-            else:
-                diff = (gh - ga) if e["side"] == "home" else (ga - gh)
-                e["res"] = res_hc(diff, e["h"])
+            _apply(e, *done[e["id"]])
 
 
 def find_bet(bookmakers, bet_id):
@@ -785,7 +854,41 @@ def fetch_logos(matches, cache, limit=40):
                 m[k]["l"] = cache[m[k]["n"]]
 
 
+def settle_only():
+    """รอบเช้า: เช็กผลบอลที่จบแล้วด้วย ESPN (ฟรี ไม่ดึงราคา ไม่กินเครดิต) แล้วทำสรุป ✅❌➗"""
+    global SETTLE_ODDS
+    SETTLE_ODDS = False
+    with open("data.json", encoding="utf-8") as fh:
+        data = json.load(fh)
+    history = data.get("history", [])
+    settle(history)
+    data["history"] = history
+    days = [d_ for d_ in data.get("days", []) if d_.get("date")]
+    data["sums"] = []
+    for sx in reversed(days):
+        tx, pd_ = summary_message(sx, history)
+        data["sums"].append({"date": sx["date"], "text": tx, "pending": pd_})
+    fd = (datetime.now(TH) - timedelta(hours=6)).date()
+    today = "%d/%d/%s" % (fd.day, fd.month, str(fd.year + 543)[2:])
+    prev = next((d_ for d_ in reversed(days) if d_["date"] != today), None)
+    if prev:
+        tx, pd_ = summary_message(prev, history)
+        data["summary"] = {"date": prev["date"], "text": tx, "pending": pd_}
+        if pd_ == 0 and data.get("summary_sent") != prev["date"]:
+            if send_telegram(tx):
+                data["summary_sent"] = prev["date"]
+    with open("data.json", "w", encoding="utf-8") as fh:
+        json.dump(data, fh, ensure_ascii=False, indent=1)
+    print("เช็กผลเสร็จ (ไม่ใช้เครดิต)")
+
+
 def main():
+    if os.environ.get("MODE") == "settle":
+        try:
+            settle_only()
+        except Exception as ex:
+            print("เช็กผลไม่สำเร็จ:", ex)
+        return
     try:
         run()
     except Quota as e:
