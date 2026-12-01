@@ -914,7 +914,7 @@ def run():
             old_logos = _d.get("logos", {})
             old_sent, old_prev, old_ssent = _d.get("sent"), _d.get("prev"), _d.get("summary_sent")
             old_days = _d.get("days", [])
-            if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and time.time() - _d.get("ts", 0) < 10 * 3600:
+            if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and time.time() - _d.get("ts", 0) < 5 * 3600:
                 print("ข้อมูลยังใหม่ (อัปเดตแล้วเมื่อไม่กี่ชั่วโมงก่อน) ข้ามรอบสำรอง")
                 return
     except Exception:
