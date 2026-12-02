@@ -265,7 +265,12 @@ textarea { width: 100%; min-height: 200px; background: var(--tile); color: var(-
   function render(d) {
     D = d; loadSel();
     if (d.tn) for (var q in d.tn) if (!TH[q]) TH[q] = d.tn[q];
-    document.getElementById("sub").textContent = "อัปเดตล่าสุด " + d.updated + " เวลาตามไทย";
+    var dg = d.diag ? (function (g) {
+      var t = new Date(g.t * 1000 + 7 * 3600e3), p = function (n) { return (n < 10 ? "0" : "") + n; };
+      return " · ระบบรันล่าสุด " + p(t.getUTCDate()) + "/" + p(t.getUTCMonth() + 1) + " " + p(t.getUTCHours()) + ":" + p(t.getUTCMinutes()) +
+        " (" + (g.event === "schedule" ? "อัตโนมัติ" : "กดเอง") + (g.mode === "settle" ? " เช็กผล" : "") + ")" + (g.espn ? " ESPN " + g.espn : "");
+    })(d.diag) : "";
+    document.getElementById("sub").textContent = "อัปเดตล่าสุด " + d.updated + " เวลาตามไทย" + dg;
     var chips = document.getElementById("chips"), lgs = [];
     d.matches.forEach(function (m) { if (lgs.indexOf(m.lg) < 0) lgs.push(m.lg); });
     chips.innerHTML = '<button class="chip" data-k="only">คู่เด็ด</button><button class="chip" data-k="all">ทุกคู่</button>' +

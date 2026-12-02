@@ -336,6 +336,7 @@ def get_pred(fid):
 
 
 SETTLE_ODDS = True
+DIAG = {}
 ESPN_SLUGS = ["all", "eng.1", "eng.2", "eng.3", "eng.4", "esp.1", "esp.2", "ger.1", "ger.2", "ita.1", "ita.2", "fra.1", "fra.2",
               "uefa.champions", "uefa.europa", "uefa.europa.conf", "ned.1", "por.1", "tur.1", "bel.1", "sco.1", "usa.1",
               "bra.1", "arg.1", "mex.1", "jpn.1", "kor.1", "aus.1", "gre.1", "den.1", "swe.1", "nor.1", "sui.1", "aut.1",
@@ -402,8 +403,11 @@ def settle(history):
                 if abs(ts - e["ts"]) < 4 * 3600 and _same(e["hn"], h) and _same(e["an"], a):
                     _apply(e, gh, ga)
                     break
+        DIAG["espn"] = "%d/%d" % (sum(1 for e in pend if e.get("res") is not None), len(pend))
+        DIAG["espn_events"] = len(sc)
         print("ESPN เช็กผลได้ %d จาก %d" % (sum(1 for e in pend if e.get("res") is not None), len(pend)))
     except Exception as ex:
+        DIAG["espn"] = "error"
         print("ESPN เช็กผลไม่ได้:", ex)
     # 2) ที่ยังไม่ได้ ใช้ The Odds API (ลีกละ 2 เครดิต)
     pend = [e for e in pend if e.get("res") is None and e.get("sp")]
@@ -877,6 +881,8 @@ def settle_only():
         if pd_ == 0 and data.get("summary_sent") != prev["date"]:
             if send_telegram(tx):
                 data["summary_sent"] = prev["date"]
+    DIAG.update({"t": int(time.time()), "mode": "settle", "event": os.environ.get("GITHUB_EVENT_NAME", "")})
+    data["diag"] = DIAG
     with open("data.json", "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, indent=1)
     print("เช็กผลเสร็จ (ไม่ใช้เครดิต)")
@@ -892,7 +898,11 @@ def main():
     try:
         run()
     except Quota as e:
-        print("เครดิต/สิทธิ์ The Odds API มีปัญหา ไม่เขียนทับข้อมูลเดิม:", e)
+        print("เครดิต/สิทธิ์ The Odds API มีปัญหา (ไม่ดึงราคาใหม่) แต่ยังเช็กผลด้วย ESPN ให้:", e)
+        try:
+            settle_only()
+        except Exception as ex:
+            print("เช็กผลไม่สำเร็จ:", ex)
 
 
 def run():
@@ -1155,6 +1165,8 @@ def run():
     if do_send and summ and pend == 0 and old_ssent != prev["date"]:
         if send_telegram(summ):
             data["summary_sent"] = prev["date"]
+    DIAG.update({"t": int(time.time()), "mode": "full", "event": os.environ.get("GITHUB_EVENT_NAME", "")})
+    data["diag"] = DIAG
     with open("data.json", "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, indent=1)
     print("เขียน data.json แล้ว %d คู่" % len(matches))
