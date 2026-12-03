@@ -218,7 +218,7 @@ textarea { width: 100%; min-height: 200px; background: var(--tile); color: var(-
   function sumFrom(o, hist) {
     var R = {}; (hist || []).forEach(function (e) { R[e.id + "|" + e.k] = e.res; });
     var pend = 0;
-    function mk(l) { var r = R[l.id + "|" + l.k]; if (r === undefined || r === null) { pend++; return "⏳"; } return r >= 0.99 ? "✅" : r > 0.01 ? "✅½" : r > -0.01 ? "➗" : r > -0.99 ? "❌½" : "❌"; }
+    function mk(l) { var r = R[l.id + "|" + l.k]; if (r === undefined || r === null) { pend++; return "⏳"; } return r > 0.01 ? "✅" : r > -0.01 ? "➗" : r > -0.99 ? "❌½" : "❌"; }
     var out = ["⚽️สรุปผลบอลวันที่ " + o.date + "⚽️", ""];
     o.steps.forEach(function (s) { out.push(s.icon + " สเต็ป " + s.n); s.lines.forEach(function (l) { out.push("⏰" + l.t + " " + l.x + mk(l)); }); out.push("————————————"); });
     if (o.top && o.top.length) { out.push("⭐ ตัวเน้นสุด"); o.top.forEach(function (l) { out.push(l.m + " " + l.x + mk(l)); }); }
@@ -230,7 +230,9 @@ textarea { width: 100%; min-height: 200px; background: var(--tile); color: var(-
     var L = loadSent(); Object.keys(L).forEach(function (k) { if (L[k].steps && L[k].steps.length) cand[k] = sumFrom(L[k], d.history); });
     (d.manual || []).forEach(function (x) { cand[x.date] = { date: x.date, text: x.text, pending: 0 }; });
     var ks = Object.keys(cand).filter(function (k) { return dnum(k) < today; }).sort(function (a, b) { return dnum(b) - dnum(a); });
-    return ks.length ? cand[ks[0]] : null;
+    var Rr = ks.length ? cand[ks[0]] : null;
+    if (Rr) Rr.text = Rr.text.replace(/✅½/g, "✅");
+    return Rr;
   }
   function history(d) {
     var ALL = (d.history || []).filter(function (e) { return e.res !== null && e.res !== undefined; });
@@ -255,7 +257,7 @@ textarea { width: 100%; min-height: 200px; background: var(--tile); color: var(-
     }
     document.getElementById("hlist").innerHTML = H.map(function (e) {
       var pick = e.k === "ou" ? (e.s === "over" ? "สูง " : "ต่ำ ") + e.lt : tn(e.team) + " " + (e.giver ? "-" : "+") + e.lt;
-      var ic = e.res >= 0.99 ? "✅" : e.res > 0.01 ? "✅½" : e.res > -0.01 ? "➗" : e.res > -0.99 ? "❌½" : "❌";
+      var ic = e.res > 0.01 ? "✅" : e.res > -0.01 ? "➗" : e.res > -0.99 ? "❌½" : "❌";
       var head = e.d !== last ? '<div style="color:var(--muted);font-size:.85rem;padding:10px 0 2px">' + esc(e.d) + '</div>' : "";
       last = e.d;
       return head + '<div style="display:flex;gap:10px;align-items:center;padding:6px 0"><span style="font-size:1.3rem">' + ic + '</span><div style="min-width:0"><div style="font-weight:600">' + esc(pick) + '</div><div style="color:var(--muted);font-size:.85rem">' + esc(tn(e.hn)) + ' พบ ' + esc(tn(e.an)) + ' · ' + e.gh + '-' + e.ga + '</div></div></div>';
