@@ -3,7 +3,9 @@
 import json, math, os, re, sys, time, unicodedata, urllib.error, urllib.request, urllib.parse
 from datetime import datetime, timedelta, timezone
 
-KEY = os.environ.get("ODDS_API_KEY", "").strip()
+KEYS = [k for k in re.split(r"[\s,;]+", os.environ.get("ODDS_API_KEY", "")) if k]  # ใส่หลายคีย์ได้ คั่นด้วยจุลภาคหรือขึ้นบรรทัดใหม่
+KEY = KEYS[0] if KEYS else ""
+_ki = [0]
 BASE = "https://api.the-odds-api.com/v4"
 BUDGET = int(os.environ.get("ODDS_BUDGET", "16") or 16)  # เครดิตสูงสุดต่อรอบ (แพ็กฟรี 500/เดือน)
 TH = timezone(timedelta(hours=7))
@@ -37,17 +39,23 @@ class Quota(Exception):
 
 
 def oget(path, **params):
-    params["apiKey"] = KEY
-    url = BASE + path + "?" + urllib.parse.urlencode(params)
-    try:
-        with urllib.request.urlopen(url, timeout=30) as r:
-            data = json.loads(r.read().decode("utf-8"))
-            hd = r.headers
-    except urllib.error.HTTPError as e:
-        print("HTTP", e.code, path, e.read().decode("utf-8", "replace")[:150])
-        if e.code in (401, 429):
-            raise Quota("HTTP %s" % e.code)
-        raise
+    while True:
+        params["apiKey"] = KEYS[_ki[0]]
+        url = BASE + path + "?" + urllib.parse.urlencode(params)
+        try:
+            with urllib.request.urlopen(url, timeout=30) as r:
+                data = json.loads(r.read().decode("utf-8"))
+                hd = r.headers
+            break
+        except urllib.error.HTTPError as e:
+            print("HTTP", e.code, path, e.read().decode("utf-8", "replace")[:150])
+            if e.code in (401, 429):
+                if _ki[0] + 1 < len(KEYS):  # คีย์นี้เครดิตหมด/ใช้ไม่ได้ ลองคีย์ถัดไป
+                    _ki[0] += 1
+                    print("เปลี่ยนไปใช้คีย์ที่ %d จาก %d" % (_ki[0] + 1, len(KEYS)))
+                    continue
+                raise Quota("HTTP %s" % e.code)
+            raise
     try:
         oget.spent += int(hd.get("x-requests-last") or 0)
         oget.rem = hd.get("x-requests-remaining")
@@ -889,6 +897,9 @@ def settle_only():
 
 
 def main():
+    # รอบอัตโนมัติที่ตกช่วงตี 0-6 (ยังเป็นวันบอลเมื่อวาน หน้าต่างคัดคู่เหลือไม่กี่นาที) ให้เช็กผลอย่างเดียว ไม่ล้างคู่ของวัน
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and datetime.now(TH).hour < 6:
+        os.environ["MODE"] = "settle"
     if os.environ.get("MODE") == "settle":
         try:
             settle_only()
@@ -906,7 +917,7 @@ def main():
 
 
 def run():
-    if not KEY:
+    if not KEYS:
         sys.exit("ไม่มี ODDS_API_KEY")
     history = []
     old = []
