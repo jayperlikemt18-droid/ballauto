@@ -1,119 +1,8 @@
 {
- "ts": 1796461719,
- "updated": "เสาร์ 05/12 16:08 น.",
+ "ts": 1796480998,
+ "updated": "เสาร์ 05/12 21:29 น.",
  "date": "5/12/69",
  "matches": [
-  {
-   "v": 5,
-   "sp": "soccer_epl",
-   "id": "04d179c8e39e54b01cb2a4477a92b5f5",
-   "t": "19:30",
-   "d": "เสาร์",
-   "ts": 1796473800,
-   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "rk": 0,
-   "h": {
-    "n": "Chelsea",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png/small"
-   },
-   "a": {
-    "n": "Liverpool",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png/small"
-   },
-   "hc": "Liverpool ต่อ 0/0.5",
-   "ou": {
-    "lab": "ต่ำ 3/3.5",
-    "line": "3/3.5",
-    "pct": 51,
-    "weak": true,
-    "s": "under",
-    "x": 3.25
-   },
-   "hp": null,
-   "pr": {
-    "h": 28,
-    "d": 25,
-    "a": 47
-   },
-   "lean": {
-    "lab": "Chelsea +0.5",
-    "pct": 53,
-    "side": "home",
-    "h": 0.5,
-    "team": "Chelsea",
-    "line": "0.5",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "0/0.5"
-   ],
-   "ous": [
-    "3.25"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_italy_serie_a",
-   "id": "a57d8cacc423d2a63545b240790dcdba",
-   "t": "21:00",
-   "d": "เสาร์",
-   "ts": 1796479200,
-   "flag": "🇮🇹",
-   "lg": "เซเรีย อา อิตาลี",
-   "rk": 2,
-   "h": {
-    "n": "Monza",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/bxearg1603170113.png/small"
-   },
-   "a": {
-    "n": "Como",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/02x81t1627405841.png/small"
-   },
-   "hc": "Como ต่อ 1/1.5",
-   "ou": {
-    "lab": "สูง 3",
-    "line": "3",
-    "pct": 54,
-    "weak": true,
-    "s": "over",
-    "x": 3.0
-   },
-   "hp": {
-    "lab": "Como -1",
-    "pct": 67,
-    "cp": 57,
-    "team": "Como",
-    "giver": true,
-    "lt": "1",
-    "side": "away",
-    "h": -1.0
-   },
-   "pr": {
-    "h": 13,
-    "d": 21,
-    "a": 67
-   },
-   "lean": {
-    "lab": "Monza +1/1.5",
-    "pct": 50,
-    "side": "home",
-    "h": 1.25,
-    "team": "Monza",
-    "line": "1/1.5",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "1/1.5"
-   ],
-   "ous": [
-    "3"
-   ],
-   "lock": true
-  },
   {
    "v": 5,
    "sp": "soccer_germany_bundesliga",
@@ -254,16 +143,16 @@
    },
    "hc": "Augsburg ต่อ 0.5",
    "ou": {
-    "lab": "สูง 3/3.5",
+    "lab": "ต่ำ 3/3.5",
     "line": "3/3.5",
     "pct": 52,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 3.25
    },
    "hp": null,
    "pr": {
-    "h": 49,
+    "h": 48,
     "d": 24,
     "a": 27
    },
@@ -303,14 +192,14 @@
     "n": "Hamburger SV",
     "l": ""
    },
-   "hc": "เสมอ",
+   "hc": "Union Berlin ต่อ 0/0.5",
    "ou": {
-    "lab": "สูง 2.5",
-    "line": "2.5",
+    "lab": "ต่ำ 2.5/3",
+    "line": "2.5/3",
     "pct": 52,
     "weak": true,
-    "s": "over",
-    "x": 2.5
+    "s": "under",
+    "x": 2.75
    },
    "hp": null,
    "pr": {
@@ -319,17 +208,17 @@
     "a": 33
    },
    "lean": {
-    "lab": "Union Berlin 0",
-    "pct": 53,
-    "side": "home",
-    "h": 0.0,
-    "team": "Union Berlin",
-    "line": "0",
+    "lab": "Hamburger SV +0/0.5",
+    "pct": 54,
+    "side": "away",
+    "h": 0.25,
+    "team": "Hamburger SV",
+    "line": "0/0.5",
     "giver": false
    },
    "elo": null,
    "hcs": [
-    "เสมอ"
+    "0/0.5"
    ],
    "ous": [
     "2.75"
@@ -356,27 +245,27 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "สูง 3",
-    "line": "3",
+    "lab": "ต่ำ 3/3.5",
+    "line": "3/3.5",
     "pct": 53,
     "weak": true,
-    "s": "over",
-    "x": 3.0
+    "s": "under",
+    "x": 3.25
    },
    "hp": null,
    "pr": {
-    "h": 52,
-    "d": 23,
-    "a": 24
+    "h": 50,
+    "d": 24,
+    "a": 25
    },
    "lean": {
-    "lab": "TSG Hoffenheim +0.5/1",
+    "lab": "SC Freiburg -0.5",
     "pct": 52,
-    "side": "away",
-    "h": 0.75,
-    "team": "TSG Hoffenheim",
-    "line": "0.5/1",
-    "giver": false
+    "side": "home",
+    "h": -0.5,
+    "team": "SC Freiburg",
+    "line": "0.5",
+    "giver": true
    },
    "elo": null,
    "hcs": [],
@@ -448,6 +337,66 @@
   {
    "v": 5,
    "sp": "soccer_epl",
+   "id": "fead8c029f933d58e55e0bd36236e87e",
+   "t": "22:00",
+   "d": "เสาร์",
+   "ts": 1796482800,
+   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "lg": "พรีเมียร์ลีก อังกฤษ",
+   "rk": 0,
+   "h": {
+    "n": "Manchester United",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png/small"
+   },
+   "a": {
+    "n": "Coventry City",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png/small"
+   },
+   "hc": "Manchester United ต่อ 1",
+   "ou": {
+    "lab": "ต่ำ 3/3.5",
+    "line": "3/3.5",
+    "pct": 51,
+    "weak": true,
+    "s": "under",
+    "x": 3.25
+   },
+   "hp": {
+    "lab": "Manchester United -1",
+    "pct": 61,
+    "cp": 50,
+    "team": "Manchester United",
+    "giver": true,
+    "lt": "1",
+    "side": "home",
+    "h": -1.0
+   },
+   "pr": {
+    "h": 61,
+    "d": 21,
+    "a": 18
+   },
+   "lean": {
+    "lab": "Manchester United -1",
+    "pct": 50,
+    "side": "home",
+    "h": -1.0,
+    "team": "Manchester United",
+    "line": "1",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "1"
+   ],
+   "ous": [
+    "3.25"
+   ],
+   "lock": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_epl",
    "id": "d9b748c2294aa4a1c25edef3545c3dc1",
    "t": "22:00",
    "d": "เสาร์",
@@ -508,65 +457,6 @@
   {
    "v": 5,
    "sp": "soccer_epl",
-   "id": "fead8c029f933d58e55e0bd36236e87e",
-   "t": "22:00",
-   "d": "เสาร์",
-   "ts": 1796482800,
-   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "rk": 0,
-   "h": {
-    "n": "Manchester United",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png/small"
-   },
-   "a": {
-    "n": "Coventry City",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png/small"
-   },
-   "hc": "Manchester United ต่อ 1",
-   "ou": {
-    "lab": "ต่ำ 3/3.5",
-    "line": "3/3.5",
-    "pct": 51,
-    "weak": true,
-    "s": "under",
-    "x": 3.25
-   },
-   "hp": {
-    "lab": "Manchester United -1",
-    "pct": 61,
-    "cp": 50,
-    "team": "Manchester United",
-    "giver": true,
-    "lt": "1",
-    "side": "home",
-    "h": -1.0
-   },
-   "pr": {
-    "h": 61,
-    "d": 21,
-    "a": 18
-   },
-   "lean": {
-    "lab": "Manchester United -1",
-    "pct": 50,
-    "side": "home",
-    "h": -1.0,
-    "team": "Manchester United",
-    "line": "1",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "1"
-   ],
-   "ous": [
-    "3.25"
-   ]
-  },
-  {
-   "v": 5,
-   "sp": "soccer_epl",
    "id": "c1b32a69a95876364c09e6c6fbae8a18",
    "t": "22:00",
    "d": "เสาร์",
@@ -582,38 +472,46 @@
     "n": "Crystal Palace",
     "l": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png/small"
    },
-   "hc": "Aston Villa ต่อ 0.5/1",
+   "hc": "Aston Villa ต่อ 1",
    "ou": {
-    "lab": "ต่ำ 3",
+    "lab": "สูง 3",
     "line": "3",
     "pct": 52,
     "weak": true,
-    "s": "under",
+    "s": "over",
     "x": 3.0
    },
-   "hp": null,
+   "hp": {
+    "lab": "Aston Villa -1",
+    "pct": 62,
+    "cp": 50,
+    "team": "Aston Villa",
+    "giver": true,
+    "lt": "1",
+    "side": "home",
+    "h": -1.0
+   },
    "pr": {
-    "h": 57,
-    "d": 24,
-    "a": 19
+    "h": 62,
+    "d": 22,
+    "a": 16
    },
    "lean": {
-    "lab": "Aston Villa -0.5/1",
-    "pct": 52,
+    "lab": "Aston Villa -1",
+    "pct": 50,
     "side": "home",
-    "h": -0.75,
+    "h": -1.0,
     "team": "Aston Villa",
-    "line": "0.5/1",
+    "line": "1",
     "giver": true
    },
    "elo": null,
    "hcs": [
-    "0.5/1"
+    "1"
    ],
    "ous": [
     "3"
-   ],
-   "nopick": true
+   ]
   },
   {
    "v": 5,
@@ -808,25 +706,25 @@
    "ou": {
     "lab": "สูง 3/3.5",
     "line": "3/3.5",
-    "pct": 52,
+    "pct": 50,
     "weak": true,
     "s": "over",
     "x": 3.25
    },
    "hp": null,
    "pr": {
-    "h": 45,
+    "h": 47,
     "d": 25,
-    "a": 30
+    "a": 29
    },
    "lean": {
-    "lab": "Eintracht Frankfurt -0/0.5",
-    "pct": 51,
-    "side": "home",
-    "h": -0.25,
-    "team": "Eintracht Frankfurt",
-    "line": "0/0.5",
-    "giver": true
+    "lab": "Werder Bremen +0.5",
+    "pct": 53,
+    "side": "away",
+    "h": 0.5,
+    "team": "Werder Bremen",
+    "line": "0.5",
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -1039,14 +937,14 @@
    "ou": {
     "lab": "ต่ำ 3/3.5",
     "line": "3/3.5",
-    "pct": 53,
+    "pct": 51,
     "weak": true,
     "s": "under",
     "x": 3.25
    },
    "hp": null,
    "pr": {
-    "h": 71,
+    "h": 72,
     "d": 17,
     "a": 11
    },
@@ -1097,13 +995,13 @@
    },
    "hp": null,
    "pr": {
-    "h": 46,
+    "h": 45,
     "d": 28,
-    "a": 26
+    "a": 27
    },
    "lean": {
     "lab": "Strasbourg -0/0.5",
-    "pct": 54,
+    "pct": 52,
     "side": "home",
     "h": -0.25,
     "team": "Strasbourg",
@@ -1141,7 +1039,7 @@
    "ou": {
     "lab": "สูง 3",
     "line": "3",
-    "pct": 52,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 3.0
@@ -1153,13 +1051,13 @@
     "a": 47
    },
    "lean": {
-    "lab": "Brentford +0.5",
+    "lab": "Manchester City -0/0.5",
     "pct": 53,
-    "side": "home",
-    "h": 0.5,
-    "team": "Brentford",
-    "line": "0.5",
-    "giver": false
+    "side": "away",
+    "h": -0.25,
+    "team": "Manchester City",
+    "line": "0/0.5",
+    "giver": true
    },
    "elo": null,
    "hcs": [
@@ -3252,7 +3150,7 @@
    "sp": "soccer_germany_bundesliga",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 3.25,
    "lt": "3/3.5",
    "pct": 52
@@ -3284,9 +3182,9 @@
    "sp": "soccer_germany_bundesliga",
    "res": null,
    "k": "ou",
-   "s": "over",
-   "x": 2.5,
-   "lt": "2.5",
+   "s": "under",
+   "x": 2.75,
+   "lt": "2.5/3",
    "pct": 52
   },
   {
@@ -3298,13 +3196,13 @@
    "lg": "บุนเดสลีกา เยอรมัน",
    "sp": "soccer_germany_bundesliga",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": 0.0,
-   "team": "Union Berlin",
+   "k": "up",
+   "side": "away",
+   "h": 0.25,
+   "team": "Hamburger SV",
    "giver": false,
-   "lt": "0",
-   "pct": 53
+   "lt": "0/0.5",
+   "pct": 54
   },
   {
    "id": "2d1c66b6eb335336d2dd0739e090ed37",
@@ -3316,9 +3214,9 @@
    "sp": "soccer_germany_bundesliga",
    "res": null,
    "k": "ou",
-   "s": "over",
-   "x": 3.0,
-   "lt": "3",
+   "s": "under",
+   "x": 3.25,
+   "lt": "3/3.5",
    "pct": 53
   },
   {
@@ -3330,12 +3228,12 @@
    "lg": "บุนเดสลีกา เยอรมัน",
    "sp": "soccer_germany_bundesliga",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 0.75,
-   "team": "TSG Hoffenheim",
-   "giver": false,
-   "lt": "0.5/1",
+   "k": "hp",
+   "side": "home",
+   "h": -0.5,
+   "team": "SC Freiburg",
+   "giver": true,
+   "lt": "0.5",
    "pct": 52
   },
   {
@@ -3444,7 +3342,7 @@
    "sp": "soccer_epl",
    "res": null,
    "k": "ou",
-   "s": "under",
+   "s": "over",
    "x": 3.0,
    "lt": "3",
    "pct": 52
@@ -3460,11 +3358,11 @@
    "res": null,
    "k": "hp",
    "side": "home",
-   "h": -0.75,
+   "h": -1.0,
    "team": "Aston Villa",
    "giver": true,
-   "lt": "0.5/1",
-   "pct": 52
+   "lt": "1",
+   "pct": 62
   },
   {
    "id": "0664eb46841c1e73a465bfca504b9b54",
@@ -3575,7 +3473,7 @@
    "s": "over",
    "x": 3.25,
    "lt": "3/3.5",
-   "pct": 52
+   "pct": 50
   },
   {
    "id": "550c0c298df8a95f8c64eba817ec8f55",
@@ -3586,13 +3484,13 @@
    "lg": "บุนเดสลีกา เยอรมัน",
    "sp": "soccer_germany_bundesliga",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.25,
-   "team": "Eintracht Frankfurt",
-   "giver": true,
-   "lt": "0/0.5",
-   "pct": 51
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "Werder Bremen",
+   "giver": false,
+   "lt": "0.5",
+   "pct": 53
   },
   {
    "id": "2d7cee4a6e6a6632dd46f252c9e379f2",
@@ -3703,7 +3601,7 @@
    "s": "under",
    "x": 3.25,
    "lt": "3/3.5",
-   "pct": 53
+   "pct": 51
   },
   {
    "id": "7d32e6e9bbd769e7d505467971c4d7ca",
@@ -3752,7 +3650,7 @@
    "team": "Strasbourg",
    "giver": true,
    "lt": "0/0.5",
-   "pct": 54
+   "pct": 52
   },
   {
    "id": "0914c4bf6d6a0d17ddd946b34b4e8912",
@@ -3767,7 +3665,7 @@
    "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "0914c4bf6d6a0d17ddd946b34b4e8912",
@@ -3778,12 +3676,12 @@
    "lg": "พรีเมียร์ลีก อังกฤษ",
    "sp": "soccer_epl",
    "res": null,
-   "k": "up",
-   "side": "home",
-   "h": 0.5,
-   "team": "Brentford",
-   "giver": false,
-   "lt": "0.5",
+   "k": "hp",
+   "side": "away",
+   "h": -0.25,
+   "team": "Manchester City",
+   "giver": true,
+   "lt": "0/0.5",
    "pct": 53
   }
  ],
@@ -3838,7 +3736,8 @@
   },
   "c1b32a69a95876364c09e6c6fbae8a18": {
    "ts": 1796482800,
-   "ou": 52
+   "ou": 52,
+   "hp": 62
   },
   "88d35821624d281c227d9e8d6aa4e2b8": {
    "ts": 1796482800,
@@ -5316,7 +5215,7 @@
  "diag": {
   "espn": "0/1",
   "espn_events": 35,
-  "t": 1796461720,
+  "t": 1796480999,
   "mode": "full",
   "event": "schedule"
  }
