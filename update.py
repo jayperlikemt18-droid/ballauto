@@ -348,7 +348,11 @@ DIAG = {}
 ESPN_SLUGS = ["all", "eng.1", "eng.2", "eng.3", "eng.4", "esp.1", "esp.2", "ger.1", "ger.2", "ita.1", "ita.2", "fra.1", "fra.2",
               "uefa.champions", "uefa.europa", "uefa.europa.conf", "ned.1", "por.1", "tur.1", "bel.1", "sco.1", "usa.1",
               "bra.1", "arg.1", "mex.1", "jpn.1", "kor.1", "aus.1", "gre.1", "den.1", "swe.1", "nor.1", "sui.1", "aut.1",
-              "uefa.nations", "fifa.worldq.uefa", "conmebol.libertadores", "conmebol.sudamericana"]
+              "uefa.nations", "fifa.worldq.uefa", "conmebol.libertadores", "conmebol.sudamericana",
+              "ksa.1", "uae.1", "qat.1", "esp.copa_del_rey", "eng.league_cup", "eng.fa", "ger.dfb_pokal", "ita.coppa_italia",
+              "fra.coupe_de_france", "por.taca.portugal", "ned.cup", "tur.cup", "sco.cup", "bra.copa_do_brazil", "chn.1",
+              "ind.1", "idn.1", "tha.1", "uefa.europa", "concacaf.champions", "afc.champions", "caf.champions",
+              "chi.1", "col.1", "per.1", "uru.1", "ecu.1", "pol.1", "cze.1", "rou.1", "cro.1", "srb.1", "ukr.1", "rus.1"]
 _GEN = {"united", "city", "real", "town", "athletic", "club", "sporting", "saint", "sport", "dynamo", "inter", "de", "fc", "cf", "afc", "sc"}
 
 
@@ -778,11 +782,9 @@ def build_message(data):
 
 
 def _mark(r):
-    """✅ ชนะเต็ม · ✅½ ได้ครึ่ง · ➗ เจ๊า คืนทุน · ❌½ เสียครึ่ง · ❌ แพ้เต็ม"""
-    if r >= 0.99:
-        return "✅"
+    """✅ ชนะ/ได้ครึ่ง · ➗ เจ๊า คืนทุน · ❌½ เสียครึ่ง · ❌ แพ้เต็ม"""
     if r > 0.01:
-        return "✅½"
+        return "✅"
     if r > -0.01:
         return "➗"
     if r > -0.99:
