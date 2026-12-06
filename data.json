@@ -1,321 +1,8 @@
 {
- "ts": 1796547372,
- "updated": "อาทิตย์ 06/12 15:56 น.",
+ "ts": 1796567498,
+ "updated": "อาทิตย์ 06/12 21:31 น.",
  "date": "6/12/69",
  "matches": [
-  {
-   "v": 5,
-   "sp": "soccer_italy_serie_a",
-   "id": "388c70bbc3bc49af4a2245b4caebd730",
-   "t": "18:30",
-   "d": "อาทิตย์",
-   "ts": 1796556600,
-   "flag": "🇮🇹",
-   "lg": "เซเรีย อา อิตาลี",
-   "rk": 2,
-   "h": {
-    "n": "Genoa",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/52s8dn1655553600.png/small"
-   },
-   "a": {
-    "n": "Torino",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/xxprty1448806802.png/small"
-   },
-   "hc": "เสมอ",
-   "ou": {
-    "lab": "ต่ำ 2/2.5",
-    "line": "2/2.5",
-    "pct": 54,
-    "weak": true,
-    "s": "under",
-    "x": 2.25
-   },
-   "hp": null,
-   "pr": {
-    "h": 42,
-    "d": 31,
-    "a": 28
-   },
-   "lean": {
-    "lab": "Torino +0/0.5",
-    "pct": 51,
-    "side": "away",
-    "h": 0.25,
-    "team": "Torino",
-    "line": "0/0.5",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "เสมอ"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_epl",
-   "id": "b8725d38e30dcd0b3f19e689a65387d9",
-   "t": "21:00",
-   "d": "อาทิตย์",
-   "ts": 1796565600,
-   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "rk": 0,
-   "h": {
-    "n": "Everton",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png/small"
-   },
-   "a": {
-    "n": "Fulham",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png/small"
-   },
-   "hc": "Everton ต่อ 0/0.5",
-   "ou": {
-    "lab": "ต่ำ 2.5",
-    "line": "2.5",
-    "pct": 52,
-    "weak": true,
-    "s": "under",
-    "x": 2.5
-   },
-   "hp": null,
-   "pr": {
-    "h": 40,
-    "d": 30,
-    "a": 30
-   },
-   "lean": {
-    "lab": "Fulham +0/0.5",
-    "pct": 53,
-    "side": "away",
-    "h": 0.25,
-    "team": "Fulham",
-    "line": "0/0.5",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "0/0.5"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_epl",
-   "id": "e6ead961d2200d2a81bb31c2e3e4b09b",
-   "t": "21:00",
-   "d": "อาทิตย์",
-   "ts": 1796565600,
-   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "rk": 0,
-   "h": {
-    "n": "Newcastle United",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png/small"
-   },
-   "a": {
-    "n": "Sunderland",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png/small"
-   },
-   "hc": "Newcastle United ต่อ 0.5/1",
-   "ou": {
-    "lab": "ต่ำ 2.5",
-    "line": "2.5",
-    "pct": 51,
-    "weak": true,
-    "s": "under",
-    "x": 2.5
-   },
-   "hp": null,
-   "pr": {
-    "h": 54,
-    "d": 26,
-    "a": 19
-   },
-   "lean": {
-    "lab": "Sunderland +0.5/1",
-    "pct": 52,
-    "side": "away",
-    "h": 0.75,
-    "team": "Sunderland",
-    "line": "0.5/1",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "0.5/1"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_italy_serie_a",
-   "id": "7b643abf36a551631acaae1f1a8e01f6",
-   "t": "21:00",
-   "d": "อาทิตย์",
-   "ts": 1796565600,
-   "flag": "🇮🇹",
-   "lg": "เซเรีย อา อิตาลี",
-   "rk": 2,
-   "h": {
-    "n": "Lazio",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/rwqyvs1448806608.png/small"
-   },
-   "a": {
-    "n": "Atalanta BC",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/qix5ku1780561327.png/small"
-   },
-   "hc": "Lazio ต่อ 0.5",
-   "ou": {
-    "lab": "ต่ำ 3/3.5",
-    "line": "3/3.5",
-    "pct": 51,
-    "weak": true,
-    "s": "under",
-    "x": 3.25
-   },
-   "hp": null,
-   "pr": {
-    "h": 50,
-    "d": 25,
-    "a": 25
-   },
-   "lean": {
-    "lab": "Lazio -0.5",
-    "pct": 50,
-    "side": "home",
-    "h": -0.5,
-    "team": "Lazio",
-    "line": "0.5",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "0.5"
-   ],
-   "ous": [
-    "3.25"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_france_ligue_one",
-   "id": "f518a80f5839eb0ed1dbb7a3a786b5ce",
-   "t": "21:00",
-   "d": "อาทิตย์",
-   "ts": 1796565600,
-   "flag": "🇫🇷",
-   "lg": "ลีกเอิง ฝรั่งเศส",
-   "rk": 3,
-   "h": {
-    "n": "Troyes",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/sl5kzg1766617559.png/small"
-   },
-   "a": {
-    "n": "Lyon",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png/small"
-   },
-   "hc": "เสมอ",
-   "ou": {
-    "lab": "สูง 2.5",
-    "line": "2.5",
-    "pct": 51,
-    "weak": true,
-    "s": "over",
-    "x": 2.5
-   },
-   "hp": null,
-   "pr": {
-    "h": 25,
-    "d": 26,
-    "a": 48
-   },
-   "lean": {
-    "lab": "Troyes +0.5",
-    "pct": 52,
-    "side": "home",
-    "h": 0.5,
-    "team": "Troyes",
-    "line": "0.5",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_germany_bundesliga",
-   "id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
-   "t": "21:30",
-   "d": "อาทิตย์",
-   "ts": 1796567400,
-   "flag": "🇩🇪",
-   "lg": "บุนเดสลีกา เยอรมัน",
-   "rk": 1,
-   "h": {
-    "n": "FC Schalke 04",
-    "l": ""
-   },
-   "a": {
-    "n": "Borussia Dortmund",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/tqo8ge1716960353.png/small"
-   },
-   "hc": "Borussia Dortmund ต่อ 1.5",
-   "ou": {
-    "lab": "ต่ำ 3",
-    "line": "3",
-    "pct": 51,
-    "weak": true,
-    "s": "under",
-    "x": 3.0
-   },
-   "hp": {
-    "lab": "Borussia Dortmund -0.5",
-    "pct": 60,
-    "cp": 59,
-    "team": "Borussia Dortmund",
-    "giver": true,
-    "lt": "0.5",
-    "side": "away",
-    "h": -0.5
-   },
-   "pr": {
-    "h": 19,
-    "d": 22,
-    "a": 60
-   },
-   "lean": {
-    "lab": "FC Schalke 04 +1",
-    "pct": 52,
-    "side": "home",
-    "h": 1.0,
-    "team": "FC Schalke 04",
-    "line": "1",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "1.5"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "lock": true
-  },
   {
    "v": 5,
    "sp": "soccer_france_ligue_one",
@@ -345,7 +32,7 @@
    },
    "hp": null,
    "pr": {
-    "h": 48,
+    "h": 47,
     "d": 25,
     "a": 28
    },
@@ -389,20 +76,20 @@
    "ou": {
     "lab": "สูง 2.5",
     "line": "2.5",
-    "pct": 50,
+    "pct": 51,
     "weak": true,
     "s": "over",
     "x": 2.5
    },
    "hp": null,
    "pr": {
-    "h": 24,
+    "h": 22,
     "d": 28,
-    "a": 48
+    "a": 50
    },
    "lean": {
     "lab": "Tottenham Hotspur +0.5",
-    "pct": 51,
+    "pct": 50,
     "side": "home",
     "h": 0.5,
     "team": "Tottenham Hotspur",
@@ -438,22 +125,22 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "สูง 3.5",
+    "lab": "ต่ำ 3.5",
     "line": "3.5",
-    "pct": 51,
+    "pct": 50,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 3.5
    },
    "hp": null,
    "pr": {
-    "h": 28,
-    "d": 22,
-    "a": 50
+    "h": 29,
+    "d": 23,
+    "a": 48
    },
    "lean": {
     "lab": "Elversberg +0.5",
-    "pct": 51,
+    "pct": 52,
     "side": "home",
     "h": 0.5,
     "team": "Elversberg",
@@ -461,7 +148,9 @@
     "giver": false
    },
    "elo": null,
-   "hcs": [],
+   "hcs": [
+    "เสมอ"
+   ],
    "ous": [
     "3.5"
    ],
@@ -609,7 +298,7 @@
    "ou": {
     "lab": "สูง 2.5/3",
     "line": "2.5/3",
-    "pct": 52,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 2.75
@@ -618,7 +307,7 @@
    "pr": {
     "h": 47,
     "d": 26,
-    "a": 26
+    "a": 27
    },
    "lean": {
     "lab": "Nice +0.5",
@@ -2914,12 +2603,14 @@
    "an": "Torino",
    "lg": "เซเรีย อา อิตาลี",
    "sp": "soccer_italy_serie_a",
-   "res": null,
+   "res": -1.0,
    "k": "ou",
    "s": "under",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 54
+   "pct": 54,
+   "gh": 2,
+   "ga": 2
   },
   {
    "id": "388c70bbc3bc49af4a2245b4caebd730",
@@ -2929,14 +2620,16 @@
    "an": "Torino",
    "lg": "เซเรีย อา อิตาลี",
    "sp": "soccer_italy_serie_a",
-   "res": null,
+   "res": 0.5,
    "k": "up",
    "side": "away",
    "h": 0.25,
    "team": "Torino",
    "giver": false,
    "lt": "0/0.5",
-   "pct": 51
+   "pct": 51,
+   "gh": 2,
+   "ga": 2
   },
   {
    "id": "b8725d38e30dcd0b3f19e689a65387d9",
@@ -3143,7 +2836,7 @@
    "s": "over",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "cd691e8b28d5b604d02299341205b52c",
@@ -3160,7 +2853,7 @@
    "team": "Tottenham Hotspur",
    "giver": false,
    "lt": "0.5",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "a1b1684ab8d51cc6692d6337106459ce",
@@ -3172,10 +2865,10 @@
    "sp": "soccer_germany_bundesliga",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 3.5,
    "lt": "3.5",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "a1b1684ab8d51cc6692d6337106459ce",
@@ -3192,7 +2885,7 @@
    "team": "Elversberg",
    "giver": false,
    "lt": "0.5",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
@@ -3271,7 +2964,7 @@
    "s": "over",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "2c07c0c3ca22cd045e140f4054b91323",
@@ -3292,37 +2985,6 @@
   }
  ],
  "snap": {
-  "04d179c8e39e54b01cb2a4477a92b5f5": {
-   "ts": 1796473800,
-   "ou": 53
-  },
-  "a57d8cacc423d2a63545b240790dcdba": {
-   "ts": 1796479200,
-   "ou": 54,
-   "hp": 67
-  },
-  "5089643216359c9456d425930e6c57d9": {
-   "ts": 1796481000,
-   "ou": 52
-  },
-  "a7ef7acc0225e0ff03816f515299f248": {
-   "ts": 1796481000,
-   "ou": 50,
-   "hp": 74
-  },
-  "cd71180a378c01105112f52d2764b922": {
-   "ts": 1796481000,
-   "ou": 53,
-   "hp": 63
-  },
-  "08bc048e18105e5b3e41fae5d67a0500": {
-   "ts": 1796481000,
-   "ou": 52
-  },
-  "2d1c66b6eb335336d2dd0739e090ed37": {
-   "ts": 1796481000,
-   "ou": 53
-  },
   "c1b32a69a95876364c09e6c6fbae8a18": {
    "ts": 1796482800,
    "ou": 52,
@@ -4899,8 +4561,8 @@
  "sums": [
   {
    "date": "6/12/69",
-   "text": "⚽️สรุปผลบอลวันที่ 6/12/69⚽️\n\n⚡ สเต็ป 3\n⏰18.30 เจนัว ต่ำ 2/2.5⏳\n⏰21.30 ดอร์ทมุนด์ -0.5⏳\n⏰00.00 ยูเวนตุส -1⏳\n————————————\n🔥 สเต็ป 5\n⏰18.30 เจนัว ต่ำ 2/2.5⏳\n⏰21.00 ลาซิโอ สูง 3⏳\n⏰21.00 ฟูแล่ม +0/0.5⏳\n⏰21.30 ดอร์ทมุนด์ -0.5⏳\n⏰00.00 ยูเวนตุส -1⏳\n————————————\n💣 สเต็ป 7\n⏰18.30 เจนัว ต่ำ 2/2.5⏳\n⏰21.00 ลาซิโอ สูง 3⏳\n⏰21.00 ฟูแล่ม +0/0.5⏳\n⏰21.00 ซันเดอร์แลนด์ +0.5/1⏳\n⏰21.30 ดอร์ทมุนด์ -0.5⏳\n⏰00.00 ยูเวนตุส -1⏳\n⏰02.45 เอซี มิลาน -1.5/2⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 ดอร์ทมุนด์ -0.5⏳\n🥈 ยูเวนตุส -1⏳\n🥉 เจนัว ต่ำ 2/2.5⏳",
-   "pending": 18
+   "text": "⚽️สรุปผลบอลวันที่ 6/12/69⚽️\n\n⚡ สเต็ป 3\n⏰18.30 เจนัว ต่ำ 2/2.5❌\n⏰21.30 ดอร์ทมุนด์ -0.5⏳\n⏰00.00 ยูเวนตุส -1⏳\n————————————\n🔥 สเต็ป 5\n⏰18.30 เจนัว ต่ำ 2/2.5❌\n⏰21.00 ลาซิโอ สูง 3⏳\n⏰21.00 ฟูแล่ม +0/0.5⏳\n⏰21.30 ดอร์ทมุนด์ -0.5⏳\n⏰00.00 ยูเวนตุส -1⏳\n————————————\n💣 สเต็ป 7\n⏰18.30 เจนัว ต่ำ 2/2.5❌\n⏰21.00 ลาซิโอ สูง 3⏳\n⏰21.00 ฟูแล่ม +0/0.5⏳\n⏰21.00 ซันเดอร์แลนด์ +0.5/1⏳\n⏰21.30 ดอร์ทมุนด์ -0.5⏳\n⏰00.00 ยูเวนตุส -1⏳\n⏰02.45 เอซี มิลาน -1.5/2⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 ดอร์ทมุนด์ -0.5⏳\n🥈 ยูเวนตุส -1⏳\n🥉 เจนัว ต่ำ 2/2.5❌",
+   "pending": 14
   },
   {
    "date": "5/12/69",
@@ -4940,9 +4602,9 @@
  },
  "summary_sent": null,
  "diag": {
-  "espn": "0/1",
-  "espn_events": 35,
-  "t": 1796547372,
+  "espn": "2/3",
+  "espn_events": 50,
+  "t": 1796567498,
   "mode": "full",
   "event": "schedule"
  }
