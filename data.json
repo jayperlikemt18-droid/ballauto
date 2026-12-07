@@ -1,6 +1,6 @@
 {
- "ts": 1796620924,
- "updated": "จันทร์ 07/12 12:22 น.",
+ "ts": 1796662803,
+ "updated": "อังคาร 08/12 00:00 น.",
  "date": "7/12/69",
  "matches": [
   {
@@ -23,25 +23,25 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "ต่ำ 2.5/3",
-    "line": "2.5/3",
+    "lab": "สูง 2.5",
+    "line": "2.5",
     "pct": 52,
     "weak": true,
-    "s": "under",
-    "x": 2.75
+    "s": "over",
+    "x": 2.5
    },
    "hp": null,
    "pr": {
-    "h": 37,
-    "d": 28,
-    "a": 35
+    "h": 35,
+    "d": 29,
+    "a": 37
    },
    "lean": {
-    "lab": "Kasimpasa SK 0",
-    "pct": 51,
-    "side": "home",
-    "h": 0.0,
-    "team": "Kasimpasa SK",
+    "lab": "Goztepe 0",
+    "pct": 52,
+    "side": "away",
+    "h": -0.0,
+    "team": "Goztepe",
     "line": "0",
     "giver": false
    },
@@ -83,8 +83,8 @@
    },
    "hp": null,
    "pr": {
-    "h": 42,
-    "d": 28,
+    "h": 41,
+    "d": 29,
     "a": 30
    },
    "lean": {
@@ -101,7 +101,7 @@
     "0/0.5"
    ],
    "ous": [
-    "2.75"
+    "2.5"
    ],
    "nopick": true
   },
@@ -127,7 +127,7 @@
    "ou": {
     "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
-    "pct": 51,
+    "pct": 52,
     "weak": true,
     "s": "under",
     "x": 2.75
@@ -136,7 +136,7 @@
    "pr": {
     "h": 56,
     "d": 24,
-    "a": 20
+    "a": 19
    },
    "lean": {
     "lab": "Fiorentina -0.5/1",
@@ -236,12 +236,12 @@
    },
    "hc": "Rangers ต่อ 1.5",
    "ou": {
-    "lab": "ต่ำ 3",
-    "line": "3",
-    "pct": 53,
+    "lab": "สูง 2.5/3",
+    "line": "2.5/3",
+    "pct": 52,
     "weak": true,
-    "s": "under",
-    "x": 3.0
+    "s": "over",
+    "x": 2.75
    },
    "hp": null,
    "pr": {
@@ -2810,9 +2810,9 @@
    "sp": "soccer_turkey_super_league",
    "res": null,
    "k": "ou",
-   "s": "under",
-   "x": 2.75,
-   "lt": "2.5/3",
+   "s": "over",
+   "x": 2.5,
+   "lt": "2.5",
    "pct": 52
   },
   {
@@ -2825,12 +2825,12 @@
    "sp": "soccer_turkey_super_league",
    "res": null,
    "k": "hp",
-   "side": "home",
-   "h": 0.0,
-   "team": "Kasimpasa SK",
+   "side": "away",
+   "h": -0.0,
+   "team": "Goztepe",
    "giver": false,
    "lt": "0",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "b179b898dfd55412a2e75dfe42752adc",
@@ -2877,7 +2877,7 @@
    "s": "under",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "e14f8c52d44db0f33abb0c108145fb09",
@@ -2938,10 +2938,10 @@
    "sp": "soccer_spl",
    "res": null,
    "k": "ou",
-   "s": "under",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 53
+   "s": "over",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 52
   },
   {
    "id": "9035077cf66552dd82691284970bad78",
@@ -2994,35 +2994,6 @@
   }
  ],
  "snap": {
-  "388c70bbc3bc49af4a2245b4caebd730": {
-   "ts": 1796556600,
-   "ou": 54
-  },
-  "b8725d38e30dcd0b3f19e689a65387d9": {
-   "ts": 1796565600,
-   "ou": 51
-  },
-  "e6ead961d2200d2a81bb31c2e3e4b09b": {
-   "ts": 1796565600,
-   "ou": 50
-  },
-  "7b643abf36a551631acaae1f1a8e01f6": {
-   "ts": 1796565600,
-   "ou": 54
-  },
-  "cd4d6b19f7f06ffc538fbbb6984fb4c4": {
-   "ts": 1796567400,
-   "ou": 51,
-   "hp": 60
-  },
-  "cd691e8b28d5b604d02299341205b52c": {
-   "ts": 1796574600,
-   "ou": 51
-  },
-  "a1b1684ab8d51cc6692d6337106459ce": {
-   "ts": 1796574600,
-   "ou": 51
-  },
   "7c5bfc26c8bcf7406d9ef8aa7dda19f1": {
    "ts": 1796576400,
    "ou": 53,
@@ -3032,14 +3003,6 @@
    "ts": 1796586300,
    "ou": 50,
    "hp": 79
-  },
-  "f518a80f5839eb0ed1dbb7a3a786b5ce": {
-   "ts": 1796565600,
-   "ou": 51
-  },
-  "3160c4ebce077755037d4ff63025fca5": {
-   "ts": 1796573700,
-   "ou": 50
   },
   "2c07c0c3ca22cd045e140f4054b91323": {
    "ts": 1796586300,
@@ -3203,7 +3166,10 @@
   "sd amorebieta": "เอสดี อโมเรเบียต้า",
   "ca osasuna": "สุขภาพแคลิฟอร์เนีย",
   "cd coria": "ซีดี โคเรีย",
-  "real jaen": "เจนตัวจริง"
+  "real jaen": "เจนตัวจริง",
+  "kasimpasa sk": "คาซิมปาซา เอสเค",
+  "พรเมยรชพ สกอตแลนด": "พรีเมียร์ชิพ สกอตแลนด์",
+  "moreirense fc": "โมไรเรนเซ่ เอฟซี"
  },
  "logos": {
   "Brentford": "https://r2.thesportsdb.com/images/media/team/badge/grv1aw1546453779.png/small",
@@ -4409,8 +4375,8 @@
  "diag": {
   "espn": "0/1",
   "espn_events": 35,
-  "t": 1796620924,
+  "t": 1796662804,
   "mode": "full",
-  "event": "workflow_dispatch"
+  "event": "schedule"
  }
 }
