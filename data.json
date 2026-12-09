@@ -1,59 +1,8 @@
 {
- "ts": 1796793746,
- "updated": "พุธ 09/12 12:22 น.",
+ "ts": 1796815208,
+ "updated": "พุธ 09/12 18:20 น.",
  "date": "9/12/69",
  "matches": [
-  {
-   "v": 5,
-   "sp": "soccer_korea_kleague1",
-   "id": "6b005c6f652c952cf103cebe389a3de4",
-   "t": "17:00",
-   "d": "พุธ",
-   "ts": 1796810400,
-   "flag": "🇰🇷",
-   "lg": "เคลีก",
-   "rk": 21,
-   "h": {
-    "n": "Seoul E-Land FC",
-    "l": ""
-   },
-   "a": {
-    "n": "Gwangju FC",
-    "l": ""
-   },
-   "hc": "เสมอ",
-   "ou": {
-    "lab": "ต่ำ 2.5",
-    "line": "2.5",
-    "pct": 52,
-    "weak": true,
-    "s": "under",
-    "x": 2.5
-   },
-   "hp": null,
-   "pr": {
-    "h": 35,
-    "d": 29,
-    "a": 37
-   },
-   "lean": {
-    "lab": "Gwangju FC 0",
-    "pct": 51,
-    "side": "away",
-    "h": -0.0,
-    "team": "Gwangju FC",
-    "line": "0",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "เสมอ"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
   {
    "v": 5,
    "sp": "soccer_uefa_champs_league",
@@ -72,7 +21,7 @@
     "n": "Como",
     "l": "https://r2.thesportsdb.com/images/media/team/badge/02x81t1627405841.png/small"
    },
-   "hc": "Real Betis ต่อ 0.5",
+   "hc": "Como ต่อ 0.5",
    "ou": {
     "lab": "สูง 3",
     "line": "3",
@@ -88,11 +37,11 @@
     "a": 37
    },
    "lean": {
-    "lab": "Real Betis 0",
+    "lab": "Como 0",
     "pct": 51,
-    "side": "home",
-    "h": 0.0,
-    "team": "Real Betis",
+    "side": "away",
+    "h": -0.0,
+    "team": "Como",
     "line": "0",
     "giver": false
    },
@@ -125,22 +74,22 @@
    },
    "hc": "Shakhtar Donetsk ต่อ 1.5",
    "ou": {
-    "lab": "สูง 2.5/3",
+    "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
     "pct": 51,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 2.75
    },
    "hp": null,
    "pr": {
-    "h": 20,
-    "d": 23,
-    "a": 57
+    "h": 19,
+    "d": 22,
+    "a": 59
    },
    "lean": {
     "lab": "Shakhtar Donetsk -0.5/1",
-    "pct": 52,
+    "pct": 53,
     "side": "away",
     "h": -0.75,
     "team": "Shakhtar Donetsk",
@@ -178,20 +127,20 @@
    "ou": {
     "lab": "สูง 2.5",
     "line": "2.5",
-    "pct": 52,
+    "pct": 51,
     "weak": true,
     "s": "over",
     "x": 2.5
    },
    "hp": null,
    "pr": {
-    "h": 53,
+    "h": 54,
     "d": 25,
-    "a": 22
+    "a": 21
    },
    "lean": {
     "lab": "Avellino +0.5/1",
-    "pct": 52,
+    "pct": 50,
     "side": "away",
     "h": 0.75,
     "team": "Avellino",
@@ -238,7 +187,7 @@
    "pr": {
     "h": 32,
     "d": 30,
-    "a": 39
+    "a": 38
    },
    "lean": {
     "lab": "Arezzo +0/0.5",
@@ -278,7 +227,7 @@
    "ou": {
     "lab": "สูง 2.5/3",
     "line": "2.5/3",
-    "pct": 50,
+    "pct": 51,
     "weak": true,
     "s": "over",
     "x": 2.75
@@ -290,13 +239,13 @@
     "a": 24
    },
    "lean": {
-    "lab": "Palermo -0.5",
+    "lab": "Cremonese +0.5/1",
     "pct": 53,
-    "side": "home",
-    "h": -0.5,
-    "team": "Palermo",
-    "line": "0.5",
-    "giver": true
+    "side": "away",
+    "h": 0.75,
+    "team": "Cremonese",
+    "line": "0.5/1",
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -327,11 +276,11 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "สูง 2/2.5",
+    "lab": "ต่ำ 2/2.5",
     "line": "2/2.5",
     "pct": 50,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 2.25
    },
    "hp": null,
@@ -341,12 +290,12 @@
     "a": 32
    },
    "lean": {
-    "lab": "Empoli 0",
+    "lab": "Südtirol +0/0.5",
     "pct": 54,
-    "side": "home",
-    "h": 0.0,
-    "team": "Empoli",
-    "line": "0",
+    "side": "away",
+    "h": 0.25,
+    "team": "Südtirol",
+    "line": "0/0.5",
     "giver": false
    },
    "elo": null,
@@ -380,30 +329,81 @@
    "ou": {
     "lab": "สูง 2/2.5",
     "line": "2/2.5",
-    "pct": 52,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 2.25
    },
    "hp": null,
    "pr": {
-    "h": 44,
+    "h": 45,
     "d": 28,
     "a": 27
    },
    "lean": {
-    "lab": "US Catanzaro 1929 -0/0.5",
-    "pct": 52,
-    "side": "home",
-    "h": -0.25,
-    "team": "US Catanzaro 1929",
-    "line": "0/0.5",
-    "giver": true
+    "lab": "Virtus Entella +0.5",
+    "pct": 53,
+    "side": "away",
+    "h": 0.5,
+    "team": "Virtus Entella",
+    "line": "0.5",
+    "giver": false
    },
    "elo": null,
    "hcs": [],
    "ous": [
     "2.5"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_england_efl_trophy",
+   "id": "9b44608d967ca29142c356fe549387d8",
+   "t": "02:00",
+   "d": "พุธ",
+   "ts": 1796842800,
+   "flag": "⚽",
+   "lg": "EFL Trophy",
+   "rk": 99,
+   "h": {
+    "n": "Plymouth Argyle",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/wod5cj1689630278.png/small"
+   },
+   "a": {
+    "n": "Peterborough United",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/p14ltc1779778820.png/small"
+   },
+   "hc": "Plymouth Argyle ต่อ 1.5",
+   "ou": {
+    "lab": "ต่ำ 3/3.5",
+    "line": "3/3.5",
+    "pct": 53,
+    "weak": true,
+    "s": "under",
+    "x": 3.25
+   },
+   "hp": null,
+   "pr": {
+    "h": 56,
+    "d": 23,
+    "a": 20
+   },
+   "lean": {
+    "lab": "Peterborough United +1",
+    "pct": 50,
+    "side": "away",
+    "h": 1.0,
+    "team": "Peterborough United",
+    "line": "1",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "1.5"
+   ],
+   "ous": [
+    "3.5"
    ],
    "nopick": true
   },
@@ -427,17 +427,17 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "ต่ำ 2.5",
-    "line": "2.5",
-    "pct": 53,
+    "lab": "ต่ำ 2/2.5",
+    "line": "2/2.5",
+    "pct": 52,
     "weak": true,
     "s": "under",
-    "x": 2.5
+    "x": 2.25
    },
    "hp": null,
    "pr": {
     "h": 36,
-    "d": 28,
+    "d": 29,
     "a": 36
    },
    "lean": {
@@ -480,7 +480,7 @@
    "ou": {
     "lab": "สูง 2/2.5",
     "line": "2/2.5",
-    "pct": 52,
+    "pct": 50,
     "weak": true,
     "s": "over",
     "x": 2.25
@@ -489,7 +489,7 @@
    "pr": {
     "h": 31,
     "d": 29,
-    "a": 40
+    "a": 41
    },
    "lean": {
     "lab": "Lincoln City +0/0.5",
@@ -529,26 +529,26 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "สูง 2/2.5",
+    "lab": "ต่ำ 2/2.5",
     "line": "2/2.5",
-    "pct": 50,
+    "pct": 51,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 2.25
    },
    "hp": null,
    "pr": {
-    "h": 31,
+    "h": 30,
     "d": 29,
-    "a": 41
+    "a": 40
    },
    "lean": {
-    "lab": "Preston North End +0/0.5",
-    "pct": 54,
-    "side": "home",
-    "h": 0.25,
-    "team": "Preston North End",
-    "line": "0/0.5",
+    "lab": "Portsmouth 0",
+    "pct": 53,
+    "side": "away",
+    "h": -0.0,
+    "team": "Portsmouth",
+    "line": "0",
     "giver": false
    },
    "elo": null,
@@ -617,6 +617,66 @@
    ],
    "ous": [
     "2.5"
+   ],
+   "lock": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_spain_segunda_division",
+   "id": "4b57693f7dc96b6d9400cf9146d085e5",
+   "t": "03:00",
+   "d": "พุธ",
+   "ts": 1796846400,
+   "flag": "🇪🇸",
+   "lg": "ลาลีกา 2",
+   "rk": 16,
+   "h": {
+    "n": "CD Castellón",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/ywibjw1733456820.png/small"
+   },
+   "a": {
+    "n": "SD Eibar",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/hccive1680933599.png/small"
+   },
+   "hc": "CD Castellón ต่อ 1",
+   "ou": {
+    "lab": "ต่ำ 3",
+    "line": "3",
+    "pct": 53,
+    "weak": true,
+    "s": "under",
+    "x": 3.0
+   },
+   "hp": {
+    "lab": "CD Castellón -1",
+    "pct": 63,
+    "cp": 51,
+    "team": "CD Castellón",
+    "giver": true,
+    "lt": "1",
+    "side": "home",
+    "h": -1.0
+   },
+   "pr": {
+    "h": 63,
+    "d": 21,
+    "a": 17
+   },
+   "lean": {
+    "lab": "CD Castellón -1",
+    "pct": 51,
+    "side": "home",
+    "h": -1.0,
+    "team": "CD Castellón",
+    "line": "1",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "1"
+   ],
+   "ous": [
+    "3"
    ]
   },
   {
@@ -648,7 +708,7 @@
    },
    "hp": null,
    "pr": {
-    "h": 44,
+    "h": 42,
     "d": 24,
     "a": 33
    },
@@ -699,13 +759,13 @@
    },
    "hp": null,
    "pr": {
-    "h": 27,
+    "h": 25,
     "d": 23,
-    "a": 50
+    "a": 52
    },
    "lean": {
     "lab": "Atlético Madrid -0.5",
-    "pct": 51,
+    "pct": 52,
     "side": "away",
     "h": -0.5,
     "team": "Atlético Madrid",
@@ -741,20 +801,20 @@
    "ou": {
     "lab": "สูง 3/3.5",
     "line": "3/3.5",
-    "pct": 50,
+    "pct": 51,
     "weak": true,
     "s": "over",
     "x": 3.25
    },
    "hp": null,
    "pr": {
-    "h": 41,
-    "d": 23,
-    "a": 36
+    "h": 39,
+    "d": 24,
+    "a": 37
    },
    "lean": {
     "lab": "RC Lens 0",
-    "pct": 52,
+    "pct": 51,
     "side": "home",
     "h": 0.0,
     "team": "RC Lens",
@@ -788,27 +848,27 @@
     "n": "Inter Milan",
     "l": "https://r2.thesportsdb.com/images/media/team/badge/ryhu6d1617113103.png/small"
    },
-   "hc": "Borussia Dortmund ต่อ 0.5",
+   "hc": "Inter Milan ต่อ 0.5",
    "ou": {
     "lab": "ต่ำ 3/3.5",
     "line": "3/3.5",
-    "pct": 50,
+    "pct": 51,
     "weak": true,
     "s": "under",
     "x": 3.25
    },
    "hp": null,
    "pr": {
-    "h": 37,
+    "h": 35,
     "d": 26,
-    "a": 37
+    "a": 39
    },
    "lean": {
-    "lab": "Borussia Dortmund 0",
-    "pct": 51,
-    "side": "home",
-    "h": 0.0,
-    "team": "Borussia Dortmund",
+    "lab": "Inter Milan 0",
+    "pct": 53,
+    "side": "away",
+    "h": -0.0,
+    "team": "Inter Milan",
     "line": "0",
     "giver": false
    },
@@ -843,7 +903,7 @@
    "ou": {
     "lab": "สูง 3/3.5",
     "line": "3/3.5",
-    "pct": 51,
+    "pct": 50,
     "weak": true,
     "s": "over",
     "x": 3.25
@@ -856,7 +916,7 @@
    },
    "lean": {
     "lab": "LASK +0/0.5",
-    "pct": 53,
+    "pct": 52,
     "side": "home",
     "h": 0.25,
     "team": "LASK",
@@ -901,18 +961,18 @@
    },
    "hp": null,
    "pr": {
-    "h": 52,
-    "d": 24,
-    "a": 24
+    "h": 48,
+    "d": 25,
+    "a": 27
    },
    "lean": {
-    "lab": "VfB Stuttgart -0.5",
-    "pct": 50,
-    "side": "home",
-    "h": -0.5,
-    "team": "VfB Stuttgart",
+    "lab": "Lille +0.5",
+    "pct": 52,
+    "side": "away",
+    "h": 0.5,
+    "team": "Lille",
     "line": "0.5",
-    "giver": true
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -943,11 +1003,11 @@
    },
    "hc": "Southampton ต่อ 1.5",
    "ou": {
-    "lab": "ต่ำ 3",
+    "lab": "สูง 3",
     "line": "3",
-    "pct": 51,
+    "pct": 52,
     "weak": true,
-    "s": "under",
+    "s": "over",
     "x": 3.0
    },
    "hp": null,
@@ -958,7 +1018,7 @@
    },
    "lean": {
     "lab": "Burnley +1",
-    "pct": 53,
+    "pct": 52,
     "side": "away",
     "h": 1.0,
     "team": "Burnley",
@@ -994,23 +1054,23 @@
    "ou": {
     "lab": "สูง 2/2.5",
     "line": "2/2.5",
-    "pct": 50,
+    "pct": 51,
     "weak": true,
     "s": "over",
     "x": 2.25
    },
    "hp": null,
    "pr": {
-    "h": 36,
+    "h": 33,
     "d": 30,
-    "a": 34
+    "a": 37
    },
    "lean": {
-    "lab": "Andorra CF 0",
-    "pct": 52,
-    "side": "home",
-    "h": 0.0,
-    "team": "Andorra CF",
+    "lab": "Mallorca 0",
+    "pct": 51,
+    "side": "away",
+    "h": -0.0,
+    "team": "Mallorca",
     "line": "0",
     "giver": false
    },
@@ -1026,57 +1086,6 @@
   {
    "v": 5,
    "sp": "soccer_spain_segunda_division",
-   "id": "4b57693f7dc96b6d9400cf9146d085e5",
-   "t": "03:00",
-   "d": "พุธ",
-   "ts": 1796846400,
-   "flag": "🇪🇸",
-   "lg": "ลาลีกา 2",
-   "rk": 16,
-   "h": {
-    "n": "CD Castellón",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/ywibjw1733456820.png/small"
-   },
-   "a": {
-    "n": "SD Eibar",
-    "l": ""
-   },
-   "hc": "CD Castellón ต่อ 1",
-   "ou": {
-    "lab": "ต่ำ 2.5/3",
-    "line": "2.5/3",
-    "pct": 52,
-    "weak": true,
-    "s": "under",
-    "x": 2.75
-   },
-   "hp": null,
-   "pr": {
-    "h": 60,
-    "d": 23,
-    "a": 18
-   },
-   "lean": {
-    "lab": "SD Eibar +1",
-    "pct": 53,
-    "side": "away",
-    "h": 1.0,
-    "team": "SD Eibar",
-    "line": "1",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "1"
-   ],
-   "ous": [
-    "2.75"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_spain_segunda_division",
    "id": "ee045bffefafab558d9717376f658ba9",
    "t": "03:00",
    "d": "พุธ",
@@ -1086,11 +1095,11 @@
    "rk": 16,
    "h": {
     "n": "Granada CF",
-    "l": ""
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/f9iss11677472689.png/small"
    },
    "a": {
     "n": "Tenerife",
-    "l": ""
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/utuqys1420503958.png/small"
    },
    "hc": "Granada CF ต่อ 0.5",
    "ou": {
@@ -1127,42 +1136,6 @@
   }
  ],
  "history": [
-  {
-   "id": "7d32e6e9bbd769e7d505467971c4d7ca",
-   "ts": 1796499900,
-   "d": "06/12",
-   "hn": "Napoli",
-   "an": "Lecce",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": 1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 3.25,
-   "lt": "3/3.5",
-   "pct": 51,
-   "gh": 0,
-   "ga": 1
-  },
-  {
-   "id": "7d32e6e9bbd769e7d505467971c4d7ca",
-   "ts": 1796499900,
-   "d": "06/12",
-   "hn": "Napoli",
-   "an": "Lecce",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": 1.0,
-   "k": "up",
-   "side": "away",
-   "h": 1.5,
-   "team": "Lecce",
-   "giver": false,
-   "lt": "1.5",
-   "pct": 51,
-   "gh": 0,
-   "ga": 1
-  },
   {
    "id": "219b1f7a6a968c14cb9777d7b994cdb9",
    "ts": 1796499900,
@@ -3092,9 +3065,9 @@
    "sp": "soccer_uefa_champs_league",
    "res": null,
    "k": "hp",
-   "side": "home",
-   "h": 0.0,
-   "team": "Real Betis",
+   "side": "away",
+   "h": -0.0,
+   "team": "Como",
    "giver": false,
    "lt": "0",
    "pct": 51
@@ -3109,7 +3082,7 @@
    "sp": "soccer_uefa_champs_league",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 2.75,
    "lt": "2.5/3",
    "pct": 51
@@ -3129,7 +3102,7 @@
    "team": "Shakhtar Donetsk",
    "giver": true,
    "lt": "0.5/1",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "c72f172e46ac68493438b53f78b525aa",
@@ -3144,7 +3117,7 @@
    "s": "over",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "c72f172e46ac68493438b53f78b525aa",
@@ -3161,7 +3134,7 @@
    "team": "Avellino",
    "giver": false,
    "lt": "0.5/1",
-   "pct": 52
+   "pct": 50
   },
   {
    "id": "56f5a7eabe081a91d1aff21c7c1d257d",
@@ -3208,7 +3181,7 @@
    "s": "over",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "506b207669844dfdb9c24db7921e4c55",
@@ -3219,12 +3192,12 @@
    "lg": "เซเรีย บี",
    "sp": "soccer_italy_serie_b",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.5,
-   "team": "Palermo",
-   "giver": true,
-   "lt": "0.5",
+   "k": "up",
+   "side": "away",
+   "h": 0.75,
+   "team": "Cremonese",
+   "giver": false,
+   "lt": "0.5/1",
    "pct": 53
   },
   {
@@ -3237,7 +3210,7 @@
    "sp": "soccer_italy_serie_b",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 2.25,
    "lt": "2/2.5",
    "pct": 50
@@ -3251,12 +3224,12 @@
    "lg": "เซเรีย บี",
    "sp": "soccer_italy_serie_b",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": 0.0,
-   "team": "Empoli",
+   "k": "up",
+   "side": "away",
+   "h": 0.25,
+   "team": "Südtirol",
    "giver": false,
-   "lt": "0",
+   "lt": "0/0.5",
    "pct": 54
   },
   {
@@ -3272,7 +3245,7 @@
    "s": "over",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "66d437be213c9d1ccfa3835bc6d17231",
@@ -3283,13 +3256,45 @@
    "lg": "เซเรีย บี",
    "sp": "soccer_italy_serie_b",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.25,
-   "team": "US Catanzaro 1929",
-   "giver": true,
-   "lt": "0/0.5",
-   "pct": 52
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "Virtus Entella",
+   "giver": false,
+   "lt": "0.5",
+   "pct": 53
+  },
+  {
+   "id": "9b44608d967ca29142c356fe549387d8",
+   "ts": 1796842800,
+   "d": "10/12",
+   "hn": "Plymouth Argyle",
+   "an": "Peterborough United",
+   "lg": "EFL Trophy",
+   "sp": "soccer_england_efl_trophy",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 3.25,
+   "lt": "3/3.5",
+   "pct": 53
+  },
+  {
+   "id": "9b44608d967ca29142c356fe549387d8",
+   "ts": 1796842800,
+   "d": "10/12",
+   "hn": "Plymouth Argyle",
+   "an": "Peterborough United",
+   "lg": "EFL Trophy",
+   "sp": "soccer_england_efl_trophy",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 1.0,
+   "team": "Peterborough United",
+   "giver": false,
+   "lt": "1",
+   "pct": 50
   },
   {
    "id": "bdd5511f130bf459ee4a74d191392b99",
@@ -3302,9 +3307,9 @@
    "res": null,
    "k": "ou",
    "s": "under",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 53
+   "x": 2.25,
+   "lt": "2/2.5",
+   "pct": 52
   },
   {
    "id": "bdd5511f130bf459ee4a74d191392b99",
@@ -3336,7 +3341,7 @@
    "s": "over",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 52
+   "pct": 50
   },
   {
    "id": "76c28d54d1a9c7270b272ca9de1889ac",
@@ -3365,10 +3370,10 @@
    "sp": "soccer_efl_champ",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "de1026d5bb95fdd396613d0fd3d06826",
@@ -3379,13 +3384,13 @@
    "lg": "แชมเปี้ยนชิป อังกฤษ",
    "sp": "soccer_efl_champ",
    "res": null,
-   "k": "up",
-   "side": "home",
-   "h": 0.25,
-   "team": "Preston North End",
+   "k": "hp",
+   "side": "away",
+   "h": -0.0,
+   "team": "Portsmouth",
    "giver": false,
-   "lt": "0/0.5",
-   "pct": 54
+   "lt": "0",
+   "pct": 53
   },
   {
    "id": "d4ac366d8f949adc772695474ea5487e",
@@ -3418,6 +3423,38 @@
    "giver": true,
    "lt": "1",
    "pct": 64
+  },
+  {
+   "id": "4b57693f7dc96b6d9400cf9146d085e5",
+   "ts": 1796846400,
+   "d": "10/12",
+   "hn": "CD Castellón",
+   "an": "SD Eibar",
+   "lg": "ลาลีกา 2",
+   "sp": "soccer_spain_segunda_division",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 53
+  },
+  {
+   "id": "4b57693f7dc96b6d9400cf9146d085e5",
+   "ts": 1796846400,
+   "d": "10/12",
+   "hn": "CD Castellón",
+   "an": "SD Eibar",
+   "lg": "ลาลีกา 2",
+   "sp": "soccer_spain_segunda_division",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -1.0,
+   "team": "CD Castellón",
+   "giver": true,
+   "lt": "1",
+   "pct": 63
   },
   {
    "id": "90941f0ac4b961cf3e119d5dce65ccfa",
@@ -3481,7 +3518,7 @@
    "team": "Atlético Madrid",
    "giver": true,
    "lt": "0.5",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
@@ -3496,7 +3533,7 @@
    "s": "over",
    "x": 3.25,
    "lt": "3/3.5",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
@@ -3513,7 +3550,7 @@
    "team": "RC Lens",
    "giver": false,
    "lt": "0",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "035ff956c73ea2a9700fef5aaa880268",
@@ -3528,7 +3565,7 @@
    "s": "under",
    "x": 3.25,
    "lt": "3/3.5",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "035ff956c73ea2a9700fef5aaa880268",
@@ -3540,12 +3577,12 @@
    "sp": "soccer_uefa_champs_league",
    "res": null,
    "k": "hp",
-   "side": "home",
-   "h": 0.0,
-   "team": "Borussia Dortmund",
+   "side": "away",
+   "h": -0.0,
+   "team": "Inter Milan",
    "giver": false,
    "lt": "0",
-   "pct": 51
+   "pct": 53
   },
   {
    "id": "1acb765b628f5ee04071df556d5fe842",
@@ -3560,7 +3597,7 @@
    "s": "over",
    "x": 3.25,
    "lt": "3/3.5",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "1acb765b628f5ee04071df556d5fe842",
@@ -3577,7 +3614,7 @@
    "team": "LASK",
    "giver": false,
    "lt": "0/0.5",
-   "pct": 53
+   "pct": 52
   },
   {
    "id": "2de9daab886f1298c62e23c7439b5a81",
@@ -3603,13 +3640,13 @@
    "lg": "แชมเปียนส์ลีก",
    "sp": "soccer_uefa_champs_league",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.5,
-   "team": "VfB Stuttgart",
-   "giver": true,
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "Lille",
+   "giver": false,
    "lt": "0.5",
-   "pct": 50
+   "pct": 52
   },
   {
    "id": "2135c982bba3ab1c80689ae647fdd117",
@@ -3621,10 +3658,10 @@
    "sp": "soccer_efl_champ",
    "res": null,
    "k": "ou",
-   "s": "under",
+   "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "2135c982bba3ab1c80689ae647fdd117",
@@ -3641,7 +3678,7 @@
    "team": "Burnley",
    "giver": false,
    "lt": "1",
-   "pct": 53
+   "pct": 52
   },
   {
    "id": "6ddce5902e5c5ac846dabd4f66559755",
@@ -3656,7 +3693,7 @@
    "s": "over",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "6ddce5902e5c5ac846dabd4f66559755",
@@ -3668,44 +3705,12 @@
    "sp": "soccer_spain_segunda_division",
    "res": null,
    "k": "hp",
-   "side": "home",
-   "h": 0.0,
-   "team": "Andorra CF",
+   "side": "away",
+   "h": -0.0,
+   "team": "Mallorca",
    "giver": false,
    "lt": "0",
-   "pct": 52
-  },
-  {
-   "id": "4b57693f7dc96b6d9400cf9146d085e5",
-   "ts": 1796846400,
-   "d": "10/12",
-   "hn": "CD Castellón",
-   "an": "SD Eibar",
-   "lg": "ลาลีกา 2",
-   "sp": "soccer_spain_segunda_division",
-   "res": null,
-   "k": "ou",
-   "s": "under",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 52
-  },
-  {
-   "id": "4b57693f7dc96b6d9400cf9146d085e5",
-   "ts": 1796846400,
-   "d": "10/12",
-   "hn": "CD Castellón",
-   "an": "SD Eibar",
-   "lg": "ลาลีกา 2",
-   "sp": "soccer_spain_segunda_division",
-   "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 1.0,
-   "team": "SD Eibar",
-   "giver": false,
-   "lt": "1",
-   "pct": 53
+   "pct": 51
   },
   {
    "id": "ee045bffefafab558d9717376f658ba9",
@@ -3956,7 +3961,8 @@
   },
   "4b57693f7dc96b6d9400cf9146d085e5": {
    "ts": 1796846400,
-   "ou": 53
+   "ou": 53,
+   "hp": 63
   },
   "ee045bffefafab558d9717376f658ba9": {
    "ts": 1796846400,
@@ -3965,6 +3971,10 @@
   "6b005c6f652c952cf103cebe389a3de4": {
    "ts": 1796810400,
    "ou": 52
+  },
+  "9b44608d967ca29142c356fe549387d8": {
+   "ts": 1796842800,
+   "ou": 53
   }
  },
  "tn": {
@@ -4373,7 +4383,10 @@
   "Virtus Entella": "https://r2.thesportsdb.com/images/media/team/badge/7a47mm1792952112.png/small",
   "Andorra CF": "https://r2.thesportsdb.com/images/media/team/badge/zm3git1735192524.png/small",
   "Mallorca": "https://r2.thesportsdb.com/images/media/team/badge/ssptsx1473503730.png/small",
-  "CD Castellón": "https://r2.thesportsdb.com/images/media/team/badge/ywibjw1733456820.png/small"
+  "CD Castellón": "https://r2.thesportsdb.com/images/media/team/badge/ywibjw1733456820.png/small",
+  "SD Eibar": "https://r2.thesportsdb.com/images/media/team/badge/hccive1680933599.png/small",
+  "Granada CF": "https://r2.thesportsdb.com/images/media/team/badge/f9iss11677472689.png/small",
+  "Tenerife": "https://r2.thesportsdb.com/images/media/team/badge/utuqys1420503958.png/small"
  },
  "sent": {
   "date": "9/12/69",
@@ -5450,8 +5463,8 @@
  },
  "summary_sent": null,
  "diag": {
-  "t": 1796793747,
+  "t": 1796815208,
   "mode": "full",
-  "event": "workflow_dispatch"
+  "event": "schedule"
  }
 }
