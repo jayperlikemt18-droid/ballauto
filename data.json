@@ -1,129 +1,27 @@
 {
- "ts": 1796815208,
- "updated": "พุธ 09/12 18:20 น.",
- "date": "9/12/69",
+ "ts": 1796880118,
+ "updated": "พฤหัสบดี 10/12 12:21 น.",
+ "date": "10/12/69",
  "matches": [
   {
    "v": 5,
-   "sp": "soccer_uefa_champs_league",
-   "id": "8742d72bd33f03a724809542a766f7d4",
-   "t": "00:45",
-   "d": "พุธ",
-   "ts": 1796838300,
-   "flag": "🏆",
-   "lg": "แชมเปียนส์ลีก",
-   "rk": 5,
+   "sp": "soccer_saudi_arabia_pro_league",
+   "id": "b3f4039b0bac5f0400daf22d80df8cd6",
+   "t": "19:30",
+   "d": "พฤหัสบดี",
+   "ts": 1796905800,
+   "flag": "⚽",
+   "lg": "Saudi Pro League",
+   "rk": 99,
    "h": {
-    "n": "Real Betis",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/2oqulv1663245386.png/small"
+    "n": "Abha Club",
+    "l": ""
    },
    "a": {
-    "n": "Como",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/02x81t1627405841.png/small"
+    "n": "Al-Riyadh",
+    "l": ""
    },
-   "hc": "Como ต่อ 0.5",
-   "ou": {
-    "lab": "สูง 3",
-    "line": "3",
-    "pct": 53,
-    "weak": true,
-    "s": "over",
-    "x": 3.0
-   },
-   "hp": null,
-   "pr": {
-    "h": 37,
-    "d": 26,
-    "a": 37
-   },
-   "lean": {
-    "lab": "Como 0",
-    "pct": 51,
-    "side": "away",
-    "h": -0.0,
-    "team": "Como",
-    "line": "0",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "0.5"
-   ],
-   "ous": [
-    "3.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_uefa_champs_league",
-   "id": "02ef18ded1d7ed2c53c83802f1b260a4",
-   "t": "00:45",
-   "d": "พุธ",
-   "ts": 1796838300,
-   "flag": "🏆",
-   "lg": "แชมเปียนส์ลีก",
-   "rk": 5,
-   "h": {
-    "n": "ŠK Slovan Bratislava",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/uzkg701781199823.png/small"
-   },
-   "a": {
-    "n": "Shakhtar Donetsk",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/sqrxsr1421791799.png/small"
-   },
-   "hc": "Shakhtar Donetsk ต่อ 1.5",
-   "ou": {
-    "lab": "ต่ำ 2.5/3",
-    "line": "2.5/3",
-    "pct": 51,
-    "weak": true,
-    "s": "under",
-    "x": 2.75
-   },
-   "hp": null,
-   "pr": {
-    "h": 19,
-    "d": 22,
-    "a": 59
-   },
-   "lean": {
-    "lab": "Shakhtar Donetsk -0.5/1",
-    "pct": 53,
-    "side": "away",
-    "h": -0.75,
-    "team": "Shakhtar Donetsk",
-    "line": "0.5/1",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "1.5"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_italy_serie_b",
-   "id": "c72f172e46ac68493438b53f78b525aa",
-   "t": "01:00",
-   "d": "พุธ",
-   "ts": 1796839200,
-   "flag": "🇮🇹",
-   "lg": "เซเรีย บี",
-   "rk": 15,
-   "h": {
-    "n": "Hellas Verona",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/p6camf1593457737.png/small"
-   },
-   "a": {
-    "n": "Avellino",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/swsu5p1579724964.png/small"
-   },
-   "hc": "Hellas Verona ต่อ 1",
+   "hc": "Abha Club ต่อ 0/0.5",
    "ou": {
     "lab": "สูง 2.5",
     "line": "2.5",
@@ -134,72 +32,23 @@
    },
    "hp": null,
    "pr": {
-    "h": 54,
-    "d": 25,
-    "a": 21
+    "h": 39,
+    "d": 28,
+    "a": 33
    },
    "lean": {
-    "lab": "Avellino +0.5/1",
-    "pct": 50,
+    "lab": "Al-Riyadh +0/0.5",
+    "pct": 52,
     "side": "away",
-    "h": 0.75,
-    "team": "Avellino",
-    "line": "0.5/1",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "1"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_italy_serie_b",
-   "id": "56f5a7eabe081a91d1aff21c7c1d257d",
-   "t": "02:00",
-   "d": "พุธ",
-   "ts": 1796842800,
-   "flag": "🇮🇹",
-   "lg": "เซเรีย บี",
-   "rk": 15,
-   "h": {
-    "n": "Arezzo",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/sb6qgh1579724928.png/small"
-   },
-   "a": {
-    "n": "Cesena FC",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/9l00zr1677256723.png/small"
-   },
-   "hc": "Cesena FC ต่อ 1",
-   "ou": {
-    "lab": "ต่ำ 2/2.5",
-    "line": "2/2.5",
-    "pct": 51,
-    "weak": true,
-    "s": "under",
-    "x": 2.25
-   },
-   "hp": null,
-   "pr": {
-    "h": 32,
-    "d": 30,
-    "a": 38
-   },
-   "lean": {
-    "lab": "Arezzo +0/0.5",
-    "pct": 54,
-    "side": "home",
     "h": 0.25,
-    "team": "Arezzo",
+    "team": "Al-Riyadh",
     "line": "0/0.5",
     "giver": false
    },
    "elo": null,
-   "hcs": [],
+   "hcs": [
+    "0/0.5"
+   ],
    "ous": [
     "2.5"
    ],
@@ -207,49 +56,49 @@
   },
   {
    "v": 5,
-   "sp": "soccer_italy_serie_b",
-   "id": "506b207669844dfdb9c24db7921e4c55",
-   "t": "02:00",
-   "d": "พุธ",
-   "ts": 1796842800,
-   "flag": "🇮🇹",
-   "lg": "เซเรีย บี",
-   "rk": 15,
+   "sp": "soccer_saudi_arabia_pro_league",
+   "id": "23101ed4cd6c3b550acd301eae463335",
+   "t": "21:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796913900,
+   "flag": "⚽",
+   "lg": "Saudi Pro League",
+   "rk": 99,
    "h": {
-    "n": "Palermo",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/zi1tb01579708939.png/small"
+    "n": "Al-Faisaly KSA FC",
+    "l": ""
    },
    "a": {
-    "n": "Cremonese",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/6ng2vy1579708291.png/small"
+    "n": "Al-Khaleej",
+    "l": ""
    },
-   "hc": "Palermo ต่อ 1",
+   "hc": "เสมอ",
    "ou": {
-    "lab": "สูง 2.5/3",
+    "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
-    "pct": 51,
+    "pct": 50,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 2.75
    },
    "hp": null,
    "pr": {
-    "h": 51,
-    "d": 25,
-    "a": 24
+    "h": 36,
+    "d": 27,
+    "a": 36
    },
    "lean": {
-    "lab": "Cremonese +0.5/1",
-    "pct": 53,
-    "side": "away",
-    "h": 0.75,
-    "team": "Cremonese",
-    "line": "0.5/1",
+    "lab": "Al-Faisaly KSA FC 0",
+    "pct": 51,
+    "side": "home",
+    "h": 0.0,
+    "team": "Al-Faisaly KSA FC",
+    "line": "0",
     "giver": false
    },
    "elo": null,
    "hcs": [
-    "1"
+    "เสมอ"
    ],
    "ous": [
     "2.5"
@@ -258,21 +107,21 @@
   },
   {
    "v": 5,
-   "sp": "soccer_italy_serie_b",
-   "id": "f7673435cdb3937617979d5c19766268",
-   "t": "02:00",
-   "d": "พุธ",
-   "ts": 1796842800,
-   "flag": "🇮🇹",
-   "lg": "เซเรีย บี",
-   "rk": 15,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "3c293caf5f59afaaa0c7c75137297798",
+   "t": "22:30",
+   "d": "พฤหัสบดี",
+   "ts": 1796916600,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
    "h": {
-    "n": "Empoli",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/c1ie6b1622561483.png/small"
+    "n": "FC Kairat",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/sz5y1m1579285078.png/small"
    },
    "a": {
-    "n": "Südtirol",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/8fico41579725098.png/small"
+    "n": "Universitatea Craiova",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/1jdz2y1579793710.png/small"
    },
    "hc": "เสมอ",
    "ou": {
@@ -285,16 +134,16 @@
    },
    "hp": null,
    "pr": {
-    "h": 39,
-    "d": 29,
-    "a": 32
+    "h": 31,
+    "d": 30,
+    "a": 39
    },
    "lean": {
-    "lab": "Südtirol +0/0.5",
-    "pct": 54,
-    "side": "away",
+    "lab": "FC Kairat +0/0.5",
+    "pct": 53,
+    "side": "home",
     "h": 0.25,
-    "team": "Südtirol",
+    "team": "FC Kairat",
     "line": "0/0.5",
     "giver": false
    },
@@ -309,43 +158,748 @@
   },
   {
    "v": 5,
-   "sp": "soccer_italy_serie_b",
-   "id": "66d437be213c9d1ccfa3835bc6d17231",
-   "t": "02:00",
-   "d": "พุธ",
-   "ts": 1796842800,
-   "flag": "🇮🇹",
-   "lg": "เซเรีย บี",
-   "rk": 15,
+   "sp": "soccer_saudi_arabia_pro_league",
+   "id": "d115e2ef1c31b1cda93b3381fede1184",
+   "t": "00:30",
+   "d": "พฤหัสบดี",
+   "ts": 1796923800,
+   "flag": "⚽",
+   "lg": "Saudi Pro League",
+   "rk": 99,
    "h": {
-    "n": "US Catanzaro 1929",
-    "l": ""
+    "n": "Diriyah Club",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/0m7ub31782452735.png/small"
    },
    "a": {
-    "n": "Virtus Entella",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/7a47mm1792952112.png/small"
+    "n": "Al-Fayha",
+    "l": ""
    },
-   "hc": "US Catanzaro 1929 ต่อ 1",
+   "hc": "Diriyah Club ต่อ 0.5/1",
    "ou": {
-    "lab": "สูง 2/2.5",
-    "line": "2/2.5",
+    "lab": "สูง 2.5/3",
+    "line": "2.5/3",
     "pct": 53,
     "weak": true,
     "s": "over",
-    "x": 2.25
+    "x": 2.75
    },
    "hp": null,
    "pr": {
-    "h": 45,
-    "d": 28,
-    "a": 27
+    "h": 55,
+    "d": 24,
+    "a": 21
    },
    "lean": {
-    "lab": "Virtus Entella +0.5",
+    "lab": "Al-Fayha +0.5/1",
     "pct": 53,
     "side": "away",
+    "h": 0.75,
+    "team": "Al-Fayha",
+    "line": "0.5/1",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "0.5/1"
+   ],
+   "ous": [
+    "2.5"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "e318db33dadbd04eb494dc55eb3b9765",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
+   "h": {
+    "n": "Getafe",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/eyh2891655594452.png/small"
+   },
+   "a": {
+    "n": "Inter Club d'Escaldes",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/tbxkcc1789008725.png/small"
+   },
+   "hc": "Getafe ต่อ 1.5",
+   "ou": {
+    "lab": "ต่ำ 2.5/3",
+    "line": "2.5/3",
+    "pct": 50,
+    "weak": true,
+    "s": "under",
+    "x": 2.75
+   },
+   "hp": {
+    "lab": "Getafe -1.5/2",
+    "pct": 81,
+    "cp": 52,
+    "team": "Getafe",
+    "giver": true,
+    "lt": "1.5/2",
+    "side": "home",
+    "h": -1.75
+   },
+   "pr": {
+    "h": 81,
+    "d": 13,
+    "a": 6
+   },
+   "lean": {
+    "lab": "Getafe -1.5/2",
+    "pct": 52,
+    "side": "home",
+    "h": -1.75,
+    "team": "Getafe",
+    "line": "1.5/2",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "1.5"
+   ],
+   "ous": [
+    "2.5"
+   ]
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_league",
+   "id": "0a39ca511dc2a00eddcfdbdef9235655",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
+   "h": {
+    "n": "Hapoel Be'er Sheva",
+    "l": ""
+   },
+   "a": {
+    "n": "Juventus",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/uxf0gr1742983727.png/small"
+   },
+   "hc": "Juventus ต่อ 1.5",
+   "ou": {
+    "lab": "สูง 3/3.5",
+    "line": "3/3.5",
+    "pct": 50,
+    "weak": true,
+    "s": "over",
+    "x": 3.25
+   },
+   "hp": {
+    "lab": "Juventus -1.5",
+    "pct": 74,
+    "cp": 54,
+    "team": "Juventus",
+    "giver": true,
+    "lt": "1.5",
+    "side": "away",
+    "h": -1.5
+   },
+   "pr": {
+    "h": 11,
+    "d": 15,
+    "a": 74
+   },
+   "lean": {
+    "lab": "Hapoel Be'er Sheva +1.5/2",
+    "pct": 50,
+    "side": "home",
+    "h": 1.75,
+    "team": "Hapoel Be'er Sheva",
+    "line": "1.5/2",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "1.5"
+   ],
+   "ous": []
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "d7f2662c36686eba478012abd04ebb5d",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
+   "h": {
+    "n": "Lincoln Red Imps FC",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/w1d87s1594393899.png/small"
+   },
+   "a": {
+    "n": "FC Midtjylland",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/rdwwg71792340273.png/small"
+   },
+   "hc": "FC Midtjylland ต่อ 1.5/2",
+   "ou": {
+    "lab": "สูง 3/3.5",
+    "line": "3/3.5",
+    "pct": 51,
+    "weak": true,
+    "s": "over",
+    "x": 3.25
+   },
+   "hp": {
+    "lab": "FC Midtjylland -1.5/2",
+    "pct": 73,
+    "cp": 51,
+    "team": "FC Midtjylland",
+    "giver": true,
+    "lt": "1.5/2",
+    "side": "away",
+    "h": -1.75
+   },
+   "pr": {
+    "h": 10,
+    "d": 17,
+    "a": 73
+   },
+   "lean": {
+    "lab": "FC Midtjylland -1.5/2",
+    "pct": 51,
+    "side": "away",
+    "h": -1.75,
+    "team": "FC Midtjylland",
+    "line": "1.5/2",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "1.5/2"
+   ],
+   "ous": [
+    "3.25"
+   ]
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "161d35ff6d6df7a6b38137769b10291a",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
+   "h": {
+    "n": "Trabzonspor",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/96s34o1776827629.png/small"
+   },
+   "a": {
+    "n": "FK Jablonec",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/f3yrh31787655742.png/small"
+   },
+   "hc": "Trabzonspor ต่อ 1/1.5",
+   "ou": {
+    "lab": "สูง 3",
+    "line": "3",
+    "pct": 53,
+    "weak": true,
+    "s": "over",
+    "x": 3.0
+   },
+   "hp": {
+    "lab": "Trabzonspor -1/1.5",
+    "pct": 67,
+    "cp": 51,
+    "team": "Trabzonspor",
+    "giver": true,
+    "lt": "1/1.5",
+    "side": "home",
+    "h": -1.25
+   },
+   "pr": {
+    "h": 67,
+    "d": 19,
+    "a": 15
+   },
+   "lean": {
+    "lab": "Trabzonspor -1/1.5",
+    "pct": 51,
+    "side": "home",
+    "h": -1.25,
+    "team": "Trabzonspor",
+    "line": "1/1.5",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "1/1.5"
+   ],
+   "ous": [
+    "3"
+   ]
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_league",
+   "id": "29b7977e60b22e9a6f53559a55d5c4e9",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
+   "h": {
+    "n": "AZ Alkmaar",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/wtqwvv1473534757.png/small"
+   },
+   "a": {
+    "n": "SK Sturm Graz",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/ppg0j71578585847.png/small"
+   },
+   "hc": "AZ Alkmaar ต่อ 1",
+   "ou": {
+    "lab": "ต่ำ 3/3.5",
+    "line": "3/3.5",
+    "pct": 52,
+    "weak": true,
+    "s": "under",
+    "x": 3.25
+   },
+   "hp": {
+    "lab": "AZ Alkmaar -1/1.5",
+    "pct": 66,
+    "cp": 51,
+    "team": "AZ Alkmaar",
+    "giver": true,
+    "lt": "1/1.5",
+    "side": "home",
+    "h": -1.25
+   },
+   "pr": {
+    "h": 66,
+    "d": 20,
+    "a": 14
+   },
+   "lean": {
+    "lab": "AZ Alkmaar -1/1.5",
+    "pct": 51,
+    "side": "home",
+    "h": -1.25,
+    "team": "AZ Alkmaar",
+    "line": "1/1.5",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "1"
+   ],
+   "ous": []
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "23d7ab98be2847a627ca6657665ce228",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
+   "h": {
+    "n": "Riga FC",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/0cup9s1579192235.png/small"
+   },
+   "a": {
+    "n": "Atalanta BC",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/qix5ku1780561327.png/small"
+   },
+   "hc": "Atalanta BC ต่อ 1/1.5",
+   "ou": {
+    "lab": "สูง 3",
+    "line": "3",
+    "pct": 51,
+    "weak": true,
+    "s": "over",
+    "x": 3.0
+   },
+   "hp": {
+    "lab": "Atalanta BC -1",
+    "pct": 65,
+    "cp": 54,
+    "team": "Atalanta BC",
+    "giver": true,
+    "lt": "1",
+    "side": "away",
+    "h": -1.0
+   },
+   "pr": {
+    "h": 14,
+    "d": 21,
+    "a": 65
+   },
+   "lean": {
+    "lab": "Riga FC +1/1.5",
+    "pct": 52,
+    "side": "home",
+    "h": 1.25,
+    "team": "Riga FC",
+    "line": "1/1.5",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "1/1.5"
+   ],
+   "ous": [
+    "3"
+   ]
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_league",
+   "id": "62756acb4634f1b47e135cca1ca7f96e",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
+   "h": {
+    "n": "Anderlecht",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/auindn1771129464.png/small"
+   },
+   "a": {
+    "n": "TSG Hoffenheim",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/9hwvb21621593919.png/small"
+   },
+   "hc": "เสมอ",
+   "ou": {
+    "lab": "ต่ำ 3/3.5",
+    "line": "3/3.5",
+    "pct": 52,
+    "weak": true,
+    "s": "under",
+    "x": 3.25
+   },
+   "hp": null,
+   "pr": {
+    "h": 37,
+    "d": 25,
+    "a": 38
+   },
+   "lean": {
+    "lab": "TSG Hoffenheim 0",
+    "pct": 51,
+    "side": "away",
+    "h": -0.0,
+    "team": "TSG Hoffenheim",
+    "line": "0",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "เสมอ"
+   ],
+   "ous": [
+    "3.25"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_league",
+   "id": "2e5ea90c709ce99730ba75eede871274",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
+   "h": {
+    "n": "Marseille",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/c6bazh1779212287.png/small"
+   },
+   "a": {
+    "n": "Celta Vigo",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/xfjtku1690436219.png/small"
+   },
+   "hc": "เสมอ",
+   "ou": {
+    "lab": "สูง 2.5",
+    "line": "2.5",
+    "pct": 52,
+    "weak": true,
+    "s": "over",
+    "x": 2.5
+   },
+   "hp": null,
+   "pr": {
+    "h": 40,
+    "d": 28,
+    "a": 33
+   },
+   "lean": {
+    "lab": "Celta Vigo +0/0.5",
+    "pct": 53,
+    "side": "away",
+    "h": 0.25,
+    "team": "Celta Vigo",
+    "line": "0/0.5",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "เสมอ"
+   ],
+   "ous": [
+    "2.5"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_league",
+   "id": "b6223a8630a2bb549b8b0b92db3a673d",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
+   "h": {
+    "n": "Omonoia FC",
+    "l": ""
+   },
+   "a": {
+    "n": "Celtic",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/3uv1641758780002.png/small"
+   },
+   "hc": "เสมอ",
+   "ou": {
+    "lab": "ต่ำ 3",
+    "line": "3",
+    "pct": 51,
+    "weak": true,
+    "s": "under",
+    "x": 3.0
+   },
+   "hp": null,
+   "pr": {
+    "h": 31,
+    "d": 26,
+    "a": 43
+   },
+   "lean": {
+    "lab": "Celtic -0/0.5",
+    "pct": 50,
+    "side": "away",
+    "h": -0.25,
+    "team": "Celtic",
+    "line": "0/0.5",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "เสมอ"
+   ],
+   "ous": [
+    "2.5"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_league",
+   "id": "7a3ee787c3b9e721e3198a75f1c73f6c",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
+   "h": {
+    "n": "Jagiellonia Białystok",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/ucze1y1601404699.png/small"
+   },
+   "a": {
+    "n": "Crystal Palace",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png/small"
+   },
+   "hc": "Crystal Palace ต่อ 1",
+   "ou": {
+    "lab": "ต่ำ 3",
+    "line": "3",
+    "pct": 50,
+    "weak": true,
+    "s": "under",
+    "x": 3.0
+   },
+   "hp": null,
+   "pr": {
+    "h": 21,
+    "d": 23,
+    "a": 56
+   },
+   "lean": {
+    "lab": "Crystal Palace -0.5/1",
+    "pct": 51,
+    "side": "away",
+    "h": -0.75,
+    "team": "Crystal Palace",
+    "line": "0.5/1",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "1"
+   ],
+   "ous": [
+    "2.5"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_league",
+   "id": "8db8757f07e81f9737b3023f4f23a6c7",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
+   "h": {
+    "n": "Rennes",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/ypturx1473504818.png/small"
+   },
+   "a": {
+    "n": "Dinamo Zagreb",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/zcb6f61784988620.png/small"
+   },
+   "hc": "เสมอ",
+   "ou": {
+    "lab": "ต่ำ 3",
+    "line": "3",
+    "pct": 53,
+    "weak": true,
+    "s": "under",
+    "x": 3.0
+   },
+   "hp": null,
+   "pr": {
+    "h": 52,
+    "d": 25,
+    "a": 23
+   },
+   "lean": {
+    "lab": "Dinamo Zagreb +0.5/1",
+    "pct": 52,
+    "side": "away",
+    "h": 0.75,
+    "team": "Dinamo Zagreb",
+    "line": "0.5/1",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [],
+   "ous": [
+    "2.5"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_league",
+   "id": "edbdd61fe8779811320eb3fccbaa7c04",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
+   "h": {
+    "n": "FC Ararat-Armenia",
+    "l": ""
+   },
+   "a": {
+    "n": "NEC Nijmegen",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/t5qjle1701019868.png/small"
+   },
+   "hc": "NEC Nijmegen ต่อ 1/1.5",
+   "ou": {
+    "lab": "สูง 3/3.5",
+    "line": "3/3.5",
+    "pct": 51,
+    "weak": true,
+    "s": "over",
+    "x": 3.25
+   },
+   "hp": null,
+   "pr": {
+    "h": 16,
+    "d": 18,
+    "a": 66
+   },
+   "lean": {
+    "lab": "FC Ararat-Armenia +1/1.5",
+    "pct": 51,
+    "side": "home",
+    "h": 1.25,
+    "team": "FC Ararat-Armenia",
+    "line": "1/1.5",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "1/1.5"
+   ],
+   "ous": [
+    "3.25"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "4458dae1c0484d55d68e30a7c4a3ab2e",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
+   "h": {
+    "n": "FC Copenhagen",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/styqtr1473535513.png/small"
+   },
+   "a": {
+    "n": "FC Lugano",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/2kh2if1567615581.png/small"
+   },
+   "hc": "เสมอ",
+   "ou": {
+    "lab": "ต่ำ 2.5/3",
+    "line": "2.5/3",
+    "pct": 52,
+    "weak": true,
+    "s": "under",
+    "x": 2.75
+   },
+   "hp": null,
+   "pr": {
+    "h": 50,
+    "d": 26,
+    "a": 24
+   },
+   "lean": {
+    "lab": "FC Lugano +0.5",
+    "pct": 50,
+    "side": "away",
     "h": 0.5,
-    "team": "Virtus Entella",
+    "team": "FC Lugano",
     "line": "0.5",
     "giver": false
    },
@@ -358,346 +912,23 @@
   },
   {
    "v": 5,
-   "sp": "soccer_england_efl_trophy",
-   "id": "9b44608d967ca29142c356fe549387d8",
-   "t": "02:00",
-   "d": "พุธ",
-   "ts": 1796842800,
-   "flag": "⚽",
-   "lg": "EFL Trophy",
-   "rk": 99,
-   "h": {
-    "n": "Plymouth Argyle",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/wod5cj1689630278.png/small"
-   },
-   "a": {
-    "n": "Peterborough United",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/p14ltc1779778820.png/small"
-   },
-   "hc": "Plymouth Argyle ต่อ 1.5",
-   "ou": {
-    "lab": "ต่ำ 3/3.5",
-    "line": "3/3.5",
-    "pct": 53,
-    "weak": true,
-    "s": "under",
-    "x": 3.25
-   },
-   "hp": null,
-   "pr": {
-    "h": 56,
-    "d": 23,
-    "a": 20
-   },
-   "lean": {
-    "lab": "Peterborough United +1",
-    "pct": 50,
-    "side": "away",
-    "h": 1.0,
-    "team": "Peterborough United",
-    "line": "1",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "1.5"
-   ],
-   "ous": [
-    "3.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_efl_champ",
-   "id": "bdd5511f130bf459ee4a74d191392b99",
-   "t": "02:45",
-   "d": "พุธ",
-   "ts": 1796845500,
-   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "lg": "แชมเปี้ยนชิป อังกฤษ",
-   "rk": 8,
-   "h": {
-    "n": "Derby County",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/jioo4z1557155744.png/small"
-   },
-   "a": {
-    "n": "Bristol City",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/0ejxwz1601721013.png/small"
-   },
-   "hc": "เสมอ",
-   "ou": {
-    "lab": "ต่ำ 2/2.5",
-    "line": "2/2.5",
-    "pct": 52,
-    "weak": true,
-    "s": "under",
-    "x": 2.25
-   },
-   "hp": null,
-   "pr": {
-    "h": 36,
-    "d": 29,
-    "a": 36
-   },
-   "lean": {
-    "lab": "Derby County 0",
-    "pct": 50,
-    "side": "home",
-    "h": 0.0,
-    "team": "Derby County",
-    "line": "0",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "เสมอ"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_efl_champ",
-   "id": "76c28d54d1a9c7270b272ca9de1889ac",
-   "t": "02:45",
-   "d": "พุธ",
-   "ts": 1796845500,
-   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "lg": "แชมเปี้ยนชิป อังกฤษ",
-   "rk": 8,
-   "h": {
-    "n": "Lincoln City",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/x46tji1719860130.png/small"
-   },
-   "a": {
-    "n": "Stoke City",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/lz89v21781718914.png/small"
-   },
-   "hc": "เสมอ",
-   "ou": {
-    "lab": "สูง 2/2.5",
-    "line": "2/2.5",
-    "pct": 50,
-    "weak": true,
-    "s": "over",
-    "x": 2.25
-   },
-   "hp": null,
-   "pr": {
-    "h": 31,
-    "d": 29,
-    "a": 41
-   },
-   "lean": {
-    "lab": "Lincoln City +0/0.5",
-    "pct": 51,
-    "side": "home",
-    "h": 0.25,
-    "team": "Lincoln City",
-    "line": "0/0.5",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "เสมอ"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_efl_champ",
-   "id": "de1026d5bb95fdd396613d0fd3d06826",
-   "t": "02:45",
-   "d": "พุธ",
-   "ts": 1796845500,
-   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "lg": "แชมเปี้ยนชิป อังกฤษ",
-   "rk": 8,
-   "h": {
-    "n": "Preston North End",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/wqtwvw1448811512.png/small"
-   },
-   "a": {
-    "n": "Portsmouth",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/j13pfe1601726274.png/small"
-   },
-   "hc": "เสมอ",
-   "ou": {
-    "lab": "ต่ำ 2/2.5",
-    "line": "2/2.5",
-    "pct": 51,
-    "weak": true,
-    "s": "under",
-    "x": 2.25
-   },
-   "hp": null,
-   "pr": {
-    "h": 30,
-    "d": 29,
-    "a": 40
-   },
-   "lean": {
-    "lab": "Portsmouth 0",
-    "pct": 53,
-    "side": "away",
-    "h": -0.0,
-    "team": "Portsmouth",
-    "line": "0",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "เสมอ"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_uefa_champs_league",
-   "id": "d4ac366d8f949adc772695474ea5487e",
-   "t": "03:00",
-   "d": "พุธ",
-   "ts": 1796846400,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "5b40390c4ab04aac6ef0c8d56c7ea3e8",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
    "flag": "🏆",
-   "lg": "แชมเปียนส์ลีก",
-   "rk": 5,
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
    "h": {
-    "n": "Liverpool",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png/small"
+    "n": "KuPS Kuopio",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/qmrrop1717396470.png/small"
    },
    "a": {
-    "n": "Porto",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png/small"
+    "n": "PFC CSKA Sofia",
+    "l": ""
    },
-   "hc": "Liverpool ต่อ 1.5",
-   "ou": {
-    "lab": "สูง 3",
-    "line": "3",
-    "pct": 52,
-    "weak": true,
-    "s": "over",
-    "x": 3.0
-   },
-   "hp": {
-    "lab": "Liverpool -1",
-    "pct": 64,
-    "cp": 54,
-    "team": "Liverpool",
-    "giver": true,
-    "lt": "1",
-    "side": "home",
-    "h": -1.0
-   },
-   "pr": {
-    "h": 64,
-    "d": 19,
-    "a": 16
-   },
-   "lean": {
-    "lab": "Porto +1/1.5",
-    "pct": 53,
-    "side": "away",
-    "h": 1.25,
-    "team": "Porto",
-    "line": "1/1.5",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "1.5"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "lock": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_spain_segunda_division",
-   "id": "4b57693f7dc96b6d9400cf9146d085e5",
-   "t": "03:00",
-   "d": "พุธ",
-   "ts": 1796846400,
-   "flag": "🇪🇸",
-   "lg": "ลาลีกา 2",
-   "rk": 16,
-   "h": {
-    "n": "CD Castellón",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/ywibjw1733456820.png/small"
-   },
-   "a": {
-    "n": "SD Eibar",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/hccive1680933599.png/small"
-   },
-   "hc": "CD Castellón ต่อ 1",
-   "ou": {
-    "lab": "ต่ำ 3",
-    "line": "3",
-    "pct": 53,
-    "weak": true,
-    "s": "under",
-    "x": 3.0
-   },
-   "hp": {
-    "lab": "CD Castellón -1",
-    "pct": 63,
-    "cp": 51,
-    "team": "CD Castellón",
-    "giver": true,
-    "lt": "1",
-    "side": "home",
-    "h": -1.0
-   },
-   "pr": {
-    "h": 63,
-    "d": 21,
-    "a": 17
-   },
-   "lean": {
-    "lab": "CD Castellón -1",
-    "pct": 51,
-    "side": "home",
-    "h": -1.0,
-    "team": "CD Castellón",
-    "line": "1",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "1"
-   ],
-   "ous": [
-    "3"
-   ]
-  },
-  {
-   "v": 5,
-   "sp": "soccer_uefa_champs_league",
-   "id": "90941f0ac4b961cf3e119d5dce65ccfa",
-   "t": "03:00",
-   "d": "พุธ",
-   "ts": 1796846400,
-   "flag": "🏆",
-   "lg": "แชมเปียนส์ลีก",
-   "rk": 5,
-   "h": {
-    "n": "Arsenal",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png/small"
-   },
-   "a": {
-    "n": "Real Madrid",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png/small"
-   },
-   "hc": "Arsenal ต่อ 0.5",
+   "hc": "PFC CSKA Sofia ต่อ 0.5",
    "ou": {
     "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
@@ -708,22 +939,458 @@
    },
    "hp": null,
    "pr": {
-    "h": 42,
-    "d": 24,
-    "a": 33
+    "h": 22,
+    "d": 26,
+    "a": 52
    },
    "lean": {
-    "lab": "Real Madrid +0/0.5",
-    "pct": 51,
+    "lab": "PFC CSKA Sofia -0.5",
+    "pct": 53,
     "side": "away",
-    "h": 0.25,
-    "team": "Real Madrid",
-    "line": "0/0.5",
-    "giver": false
+    "h": -0.5,
+    "team": "PFC CSKA Sofia",
+    "line": "0.5",
+    "giver": true
    },
    "elo": null,
    "hcs": [
     "0.5"
+   ],
+   "ous": [
+    "2.75"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "ff290d105ac20027e8c132d11dda88b3",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
+   "h": {
+    "n": "SC Freiburg",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/urwtup1473453288.png/small"
+   },
+   "a": {
+    "n": "Panathinaikos FC",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/vtpwwt1448208397.png/small"
+   },
+   "hc": "เสมอ",
+   "ou": {
+    "lab": "ต่ำ 2.5/3",
+    "line": "2.5/3",
+    "pct": 52,
+    "weak": true,
+    "s": "under",
+    "x": 2.75
+   },
+   "hp": null,
+   "pr": {
+    "h": 53,
+    "d": 25,
+    "a": 22
+   },
+   "lean": {
+    "lab": "Panathinaikos FC +0.5/1",
+    "pct": 52,
+    "side": "away",
+    "h": 0.75,
+    "team": "Panathinaikos FC",
+    "line": "0.5/1",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [],
+   "ous": [
+    "2.5"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "b7d81ec1a9b52d428c59941a59e294de",
+   "t": "00:45",
+   "d": "พฤหัสบดี",
+   "ts": 1796924700,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
+   "h": {
+    "n": "SK Brann",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/ovuad71690695412.png/small"
+   },
+   "a": {
+    "n": "SC Braga",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/hoq1s31795505850.png/small"
+   },
+   "hc": "SC Braga ต่อ 0.5/1",
+   "ou": {
+    "lab": "สูง 2.5/3",
+    "line": "2.5/3",
+    "pct": 53,
+    "weak": true,
+    "s": "over",
+    "x": 2.75
+   },
+   "hp": null,
+   "pr": {
+    "h": 22,
+    "d": 25,
+    "a": 53
+   },
+   "lean": {
+    "lab": "SK Brann +0.5/1",
+    "pct": 53,
+    "side": "home",
+    "h": 0.75,
+    "team": "SK Brann",
+    "line": "0.5/1",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "0.5/1"
+   ],
+   "ous": [
+    "2.75"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_league",
+   "id": "1d860010d70f018a5ea87b50f00d44de",
+   "t": "03:00",
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
+   "flag": "🏆",
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
+   "h": {
+    "n": "Benfica",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/s5kxf01794325225.png/small"
+   },
+   "a": {
+    "n": "OFI Crete",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/02xrl91602773672.png/small"
+   },
+   "hc": "Benfica ต่อ 2.5",
+   "ou": {
+    "lab": "สูง 3.5/4",
+    "line": "3.5/4",
+    "pct": 53,
+    "weak": true,
+    "s": "over",
+    "x": 3.75
+   },
+   "hp": {
+    "lab": "Benfica -2.5",
+    "pct": 84,
+    "cp": 50,
+    "team": "Benfica",
+    "giver": true,
+    "lt": "2.5",
+    "side": "home",
+    "h": -2.5
+   },
+   "pr": {
+    "h": 84,
+    "d": 10,
+    "a": 7
+   },
+   "lean": {
+    "lab": "Benfica -2.5",
+    "pct": 50,
+    "side": "home",
+    "h": -2.5,
+    "team": "Benfica",
+    "line": "2.5",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "2.5"
+   ],
+   "ous": [
+    "3.5"
+   ]
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_league",
+   "id": "e0e928315b7daa85f25d40219a120598",
+   "t": "03:00",
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
+   "flag": "🏆",
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
+   "h": {
+    "n": "Real Sociedad",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/vptvpr1473502986.png/small"
+   },
+   "a": {
+    "n": "Torreense",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/byn6c21659694982.png/small"
+   },
+   "hc": "Real Sociedad ต่อ 2.5",
+   "ou": {
+    "lab": "ต่ำ 3.5/4",
+    "line": "3.5/4",
+    "pct": 52,
+    "weak": true,
+    "s": "under",
+    "x": 3.75
+   },
+   "hp": {
+    "lab": "Real Sociedad -2/2.5",
+    "pct": 83,
+    "cp": 53,
+    "team": "Real Sociedad",
+    "giver": true,
+    "lt": "2/2.5",
+    "side": "home",
+    "h": -2.25
+   },
+   "pr": {
+    "h": 83,
+    "d": 10,
+    "a": 7
+   },
+   "lean": {
+    "lab": "Torreense +2.5",
+    "pct": 53,
+    "side": "away",
+    "h": 2.5,
+    "team": "Torreense",
+    "line": "2.5",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "2.5"
+   ],
+   "ous": [
+    "3.5"
+   ]
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_league",
+   "id": "d62405187df08a62c8248b1e99618f92",
+   "t": "03:00",
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
+   "flag": "🏆",
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
+   "h": {
+    "n": "Bournemouth",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png/small"
+   },
+   "a": {
+    "n": "Viktoria Plzeň",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/at8i2h1679265942.png/small"
+   },
+   "hc": "Bournemouth ต่อ 1.5",
+   "ou": {
+    "lab": "ต่ำ 3.5",
+    "line": "3.5",
+    "pct": 52,
+    "weak": true,
+    "s": "under",
+    "x": 3.5
+   },
+   "hp": {
+    "lab": "Bournemouth -1.5/2",
+    "pct": 75,
+    "cp": 51,
+    "team": "Bournemouth",
+    "giver": true,
+    "lt": "1.5/2",
+    "side": "home",
+    "h": -1.75
+   },
+   "pr": {
+    "h": 75,
+    "d": 15,
+    "a": 11
+   },
+   "lean": {
+    "lab": "Bournemouth -1.5/2",
+    "pct": 51,
+    "side": "home",
+    "h": -1.75,
+    "team": "Bournemouth",
+    "line": "1.5/2",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "1.5"
+   ],
+   "ous": [
+    "3.5"
+   ]
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "01a9f8664d7b121d0754ff42b160d224",
+   "t": "03:00",
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
+   "h": {
+    "n": "Hearts",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/v3eyvw1617287212.png/small"
+   },
+   "a": {
+    "n": "FK Borac Banja Luka",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/wj4g311579090126.png/small"
+   },
+   "hc": "Hearts ต่อ 1/1.5",
+   "ou": {
+    "lab": "สูง 3",
+    "line": "3",
+    "pct": 51,
+    "weak": true,
+    "s": "over",
+    "x": 3.0
+   },
+   "hp": {
+    "lab": "Hearts -1",
+    "pct": 65,
+    "cp": 55,
+    "team": "Hearts",
+    "giver": true,
+    "lt": "1",
+    "side": "home",
+    "h": -1.0
+   },
+   "pr": {
+    "h": 65,
+    "d": 20,
+    "a": 14
+   },
+   "lean": {
+    "lab": "FK Borac Banja Luka +1/1.5",
+    "pct": 51,
+    "side": "away",
+    "h": 1.25,
+    "team": "FK Borac Banja Luka",
+    "line": "1/1.5",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "1/1.5"
+   ],
+   "ous": [
+    "3"
+   ]
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_league",
+   "id": "53e8fe5cddc0274fa5b093aa1c31b239",
+   "t": "03:00",
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
+   "flag": "🏆",
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
+   "h": {
+    "n": "AC Milan",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small"
+   },
+   "a": {
+    "n": "Sunderland",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png/small"
+   },
+   "hc": "เสมอ",
+   "ou": {
+    "lab": "ต่ำ 2.5",
+    "line": "2.5",
+    "pct": 51,
+    "weak": true,
+    "s": "under",
+    "x": 2.5
+   },
+   "hp": null,
+   "pr": {
+    "h": 54,
+    "d": 24,
+    "a": 22
+   },
+   "lean": {
+    "lab": "AC Milan -0.5",
+    "pct": 53,
+    "side": "home",
+    "h": -0.5,
+    "team": "AC Milan",
+    "line": "0.5",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [],
+   "ous": [
+    "2.5"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_league",
+   "id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+   "t": "03:00",
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
+   "flag": "🏆",
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
+   "h": {
+    "n": "Lech Poznań",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/8zfxyx1685597440.png/small"
+   },
+   "a": {
+    "n": "Ferencváros TC",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/wk17od1688115265.png/small"
+   },
+   "hc": "เสมอ",
+   "ou": {
+    "lab": "สูง 2.5/3",
+    "line": "2.5/3",
+    "pct": 50,
+    "weak": true,
+    "s": "over",
+    "x": 2.75
+   },
+   "hp": null,
+   "pr": {
+    "h": 35,
+    "d": 27,
+    "a": 39
+   },
+   "lean": {
+    "lab": "Ferencváros TC 0",
+    "pct": 53,
+    "side": "away",
+    "h": -0.0,
+    "team": "Ferencváros TC",
+    "line": "0",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "เสมอ"
    ],
    "ous": [
     "2.5"
@@ -732,251 +1399,149 @@
   },
   {
    "v": 5,
-   "sp": "soccer_uefa_champs_league",
-   "id": "30e99708798a975dc6d3c7ae8f72062f",
+   "sp": "soccer_uefa_europa_league",
+   "id": "6e75fd0183488ce2a880e4f6d750f38a",
    "t": "03:00",
-   "d": "พุธ",
-   "ts": 1796846400,
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
    "flag": "🏆",
-   "lg": "แชมเปียนส์ลีก",
-   "rk": 5,
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
    "h": {
-    "n": "PSV Eindhoven",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/xfsz6i1721297428.png/small"
+    "n": "PFC Levski Sofia",
+    "l": ""
    },
    "a": {
-    "n": "Atlético Madrid",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png/small"
+    "n": "Lillestrom",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/txpuvv1448823342.png/small"
    },
-   "hc": "เสมอ",
+   "hc": "PFC Levski Sofia ต่อ 1.5",
    "ou": {
-    "lab": "สูง 3/3.5",
-    "line": "3/3.5",
-    "pct": 50,
+    "lab": "สูง 2.5",
+    "line": "2.5",
+    "pct": 51,
     "weak": true,
     "s": "over",
-    "x": 3.25
+    "x": 2.5
    },
    "hp": null,
    "pr": {
-    "h": 25,
-    "d": 23,
-    "a": 52
+    "h": 55,
+    "d": 24,
+    "a": 21
    },
    "lean": {
-    "lab": "Atlético Madrid -0.5",
-    "pct": 52,
+    "lab": "Lillestrom +0.5/1",
+    "pct": 51,
     "side": "away",
-    "h": -0.5,
-    "team": "Atlético Madrid",
-    "line": "0.5",
-    "giver": true
+    "h": 0.75,
+    "team": "Lillestrom",
+    "line": "0.5/1",
+    "giver": false
    },
    "elo": null,
    "hcs": [],
    "ous": [
-    "3.5"
+    "2.5"
    ],
    "nopick": true
   },
   {
    "v": 5,
-   "sp": "soccer_uefa_champs_league",
-   "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+   "sp": "soccer_uefa_europa_league",
+   "id": "41c7087b2fc732932a7f4fb1fbe9c949",
    "t": "03:00",
-   "d": "พุธ",
-   "ts": 1796846400,
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
    "flag": "🏆",
-   "lg": "แชมเปียนส์ลีก",
-   "rk": 5,
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
    "h": {
-    "n": "RC Lens",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/3pxoum1598797195.png/small"
+    "n": "Lyon",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png/small"
    },
    "a": {
-    "n": "Bodø/Glimt",
+    "n": "Union Saint-Gilloise",
     "l": ""
    },
-   "hc": "RC Lens ต่อ 0.5",
+   "hc": "เสมอ",
    "ou": {
-    "lab": "สูง 3/3.5",
-    "line": "3/3.5",
-    "pct": 51,
-    "weak": true,
-    "s": "over",
-    "x": 3.25
-   },
-   "hp": null,
-   "pr": {
-    "h": 39,
-    "d": 24,
-    "a": 37
-   },
-   "lean": {
-    "lab": "RC Lens 0",
-    "pct": 51,
-    "side": "home",
-    "h": 0.0,
-    "team": "RC Lens",
-    "line": "0",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "0.5"
-   ],
-   "ous": [
-    "3.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_uefa_champs_league",
-   "id": "035ff956c73ea2a9700fef5aaa880268",
-   "t": "03:00",
-   "d": "พุธ",
-   "ts": 1796846400,
-   "flag": "🏆",
-   "lg": "แชมเปียนส์ลีก",
-   "rk": 5,
-   "h": {
-    "n": "Borussia Dortmund",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/tqo8ge1716960353.png/small"
-   },
-   "a": {
-    "n": "Inter Milan",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/ryhu6d1617113103.png/small"
-   },
-   "hc": "Inter Milan ต่อ 0.5",
-   "ou": {
-    "lab": "ต่ำ 3/3.5",
-    "line": "3/3.5",
-    "pct": 51,
-    "weak": true,
-    "s": "under",
-    "x": 3.25
-   },
-   "hp": null,
-   "pr": {
-    "h": 35,
-    "d": 26,
-    "a": 39
-   },
-   "lean": {
-    "lab": "Inter Milan 0",
-    "pct": 53,
-    "side": "away",
-    "h": -0.0,
-    "team": "Inter Milan",
-    "line": "0",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "0.5"
-   ],
-   "ous": [
-    "3.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_uefa_champs_league",
-   "id": "1acb765b628f5ee04071df556d5fe842",
-   "t": "03:00",
-   "d": "พุธ",
-   "ts": 1796846400,
-   "flag": "🏆",
-   "lg": "แชมเปียนส์ลีก",
-   "rk": 5,
-   "h": {
-    "n": "LASK",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/oox26l1683556395.png/small"
-   },
-   "a": {
-    "n": "Fenerbahce",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/twxxvs1448199691.png/small"
-   },
-   "hc": "Fenerbahce ต่อ 0.5",
-   "ou": {
-    "lab": "สูง 3/3.5",
-    "line": "3/3.5",
-    "pct": 50,
-    "weak": true,
-    "s": "over",
-    "x": 3.25
-   },
-   "hp": null,
-   "pr": {
-    "h": 34,
-    "d": 26,
-    "a": 40
-   },
-   "lean": {
-    "lab": "LASK +0/0.5",
+    "lab": "สูง 2.5",
+    "line": "2.5",
     "pct": 52,
-    "side": "home",
+    "weak": true,
+    "s": "over",
+    "x": 2.5
+   },
+   "hp": null,
+   "pr": {
+    "h": 40,
+    "d": 27,
+    "a": 33
+   },
+   "lean": {
+    "lab": "Union Saint-Gilloise +0/0.5",
+    "pct": 54,
+    "side": "away",
     "h": 0.25,
-    "team": "LASK",
+    "team": "Union Saint-Gilloise",
     "line": "0/0.5",
     "giver": false
    },
    "elo": null,
    "hcs": [
-    "0.5"
+    "เสมอ"
    ],
    "ous": [
-    "3.5"
+    "2.5"
    ],
    "nopick": true
   },
   {
    "v": 5,
-   "sp": "soccer_uefa_champs_league",
-   "id": "2de9daab886f1298c62e23c7439b5a81",
+   "sp": "soccer_uefa_europa_league",
+   "id": "ab3c975c1f43f7ba6b479dc06b2d2394",
    "t": "03:00",
-   "d": "พุธ",
-   "ts": 1796846400,
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
    "flag": "🏆",
-   "lg": "แชมเปียนส์ลีก",
-   "rk": 5,
+   "lg": "ยูโรปาลีก",
+   "rk": 6,
    "h": {
-    "n": "VfB Stuttgart",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/yppyux1473454085.png/small"
+    "n": "Salzburg",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/01l4jm1781541633.png/small"
    },
    "a": {
-    "n": "Lille",
-    "l": ""
+    "n": "Sparta Prague",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/j00qct1718287150.png/small"
    },
-   "hc": "VfB Stuttgart ต่อ 0.5",
+   "hc": "เสมอ",
    "ou": {
-    "lab": "ต่ำ 3/3.5",
-    "line": "3/3.5",
-    "pct": 52,
+    "lab": "สูง 3",
+    "line": "3",
+    "pct": 51,
     "weak": true,
-    "s": "under",
-    "x": 3.25
+    "s": "over",
+    "x": 3.0
    },
    "hp": null,
    "pr": {
     "h": 48,
-    "d": 25,
-    "a": 27
+    "d": 24,
+    "a": 28
    },
    "lean": {
-    "lab": "Lille +0.5",
+    "lab": "Sparta Prague +0.5",
     "pct": 52,
     "side": "away",
     "h": 0.5,
-    "team": "Lille",
+    "team": "Sparta Prague",
     "line": "0.5",
     "giver": false
    },
    "elo": null,
    "hcs": [
-    "0.5"
+    "เสมอ"
    ],
    "ous": [
     "3.5"
@@ -985,23 +1550,74 @@
   },
   {
    "v": 5,
-   "sp": "soccer_efl_champ",
-   "id": "2135c982bba3ab1c80689ae647fdd117",
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "53c0f3973337086defe6726f48f1cd98",
    "t": "03:00",
-   "d": "พุธ",
-   "ts": 1796846400,
-   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "lg": "แชมเปี้ยนชิป อังกฤษ",
-   "rk": 8,
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
    "h": {
-    "n": "Southampton",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/ggqtd01621593274.png/small"
+    "n": "AGF Aarhus",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/vxuuts1473535487.png/small"
    },
    "a": {
-    "n": "Burnley",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/ql7nl31686893820.png/small"
+    "n": "FC Twente Enschede",
+    "l": ""
    },
-   "hc": "Southampton ต่อ 1.5",
+   "hc": "FC Twente Enschede ต่อ 0/0.5",
+   "ou": {
+    "lab": "สูง 3",
+    "line": "3",
+    "pct": 50,
+    "weak": true,
+    "s": "over",
+    "x": 3.0
+   },
+   "hp": null,
+   "pr": {
+    "h": 30,
+    "d": 26,
+    "a": 44
+   },
+   "lean": {
+    "lab": "FC Twente Enschede -0/0.5",
+    "pct": 51,
+    "side": "away",
+    "h": -0.25,
+    "team": "FC Twente Enschede",
+    "line": "0/0.5",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "0/0.5"
+   ],
+   "ous": [
+    "3"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "a2614561a38a29c8859dcae8f942833f",
+   "t": "03:00",
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
+   "h": {
+    "n": "Sint Truiden",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/qww8ap1534620441.png/small"
+   },
+   "a": {
+    "n": "Ajax",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/zg9tii1755495289.png/small"
+   },
+   "hc": "Ajax ต่อ 0.5",
    "ou": {
     "lab": "สูง 3",
     "line": "3",
@@ -1012,116 +1628,16 @@
    },
    "hp": null,
    "pr": {
-    "h": 57,
-    "d": 23,
-    "a": 20
+    "h": 27,
+    "d": 25,
+    "a": 48
    },
    "lean": {
-    "lab": "Burnley +1",
+    "lab": "Sint Truiden +0.5",
     "pct": 52,
-    "side": "away",
-    "h": 1.0,
-    "team": "Burnley",
-    "line": "1",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "1.5"
-   ],
-   "ous": [],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_spain_segunda_division",
-   "id": "6ddce5902e5c5ac846dabd4f66559755",
-   "t": "03:00",
-   "d": "พุธ",
-   "ts": 1796846400,
-   "flag": "🇪🇸",
-   "lg": "ลาลีกา 2",
-   "rk": 16,
-   "h": {
-    "n": "Andorra CF",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/zm3git1735192524.png/small"
-   },
-   "a": {
-    "n": "Mallorca",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/ssptsx1473503730.png/small"
-   },
-   "hc": "เสมอ",
-   "ou": {
-    "lab": "สูง 2/2.5",
-    "line": "2/2.5",
-    "pct": 51,
-    "weak": true,
-    "s": "over",
-    "x": 2.25
-   },
-   "hp": null,
-   "pr": {
-    "h": 33,
-    "d": 30,
-    "a": 37
-   },
-   "lean": {
-    "lab": "Mallorca 0",
-    "pct": 51,
-    "side": "away",
-    "h": -0.0,
-    "team": "Mallorca",
-    "line": "0",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "เสมอ"
-   ],
-   "ous": [
-    "2.25"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_spain_segunda_division",
-   "id": "ee045bffefafab558d9717376f658ba9",
-   "t": "03:00",
-   "d": "พุธ",
-   "ts": 1796846400,
-   "flag": "🇪🇸",
-   "lg": "ลาลีกา 2",
-   "rk": 16,
-   "h": {
-    "n": "Granada CF",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/f9iss11677472689.png/small"
-   },
-   "a": {
-    "n": "Tenerife",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/utuqys1420503958.png/small"
-   },
-   "hc": "Granada CF ต่อ 0.5",
-   "ou": {
-    "lab": "ต่ำ 2/2.5",
-    "line": "2/2.5",
-    "pct": 52,
-    "weak": true,
-    "s": "under",
-    "x": 2.25
-   },
-   "hp": null,
-   "pr": {
-    "h": 49,
-    "d": 28,
-    "a": 23
-   },
-   "lean": {
-    "lab": "Tenerife +0.5",
-    "pct": 50,
-    "side": "away",
+    "side": "home",
     "h": 0.5,
-    "team": "Tenerife",
+    "team": "Sint Truiden",
     "line": "0.5",
     "giver": false
    },
@@ -1130,1308 +1646,265 @@
     "0.5"
    ],
    "ous": [
-    "2.25"
+    "3"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "916533f9980236a56456f6d2c6fe7b83",
+   "t": "03:00",
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
+   "h": {
+    "n": "Hajduk Split",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/23mvtk1579955412.png/small"
+   },
+   "a": {
+    "n": "FC Nordsjaelland",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/p2hof41579460164.png/small"
+   },
+   "hc": "เสมอ",
+   "ou": {
+    "lab": "ต่ำ 2.5/3",
+    "line": "2.5/3",
+    "pct": 52,
+    "weak": true,
+    "s": "under",
+    "x": 2.75
+   },
+   "hp": null,
+   "pr": {
+    "h": 41,
+    "d": 28,
+    "a": 32
+   },
+   "lean": {
+    "lab": "FC Nordsjaelland +0/0.5",
+    "pct": 53,
+    "side": "away",
+    "h": 0.25,
+    "team": "FC Nordsjaelland",
+    "line": "0/0.5",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "เสมอ"
+   ],
+   "ous": [
+    "2.5"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "e0d66b08ece6e41c8f1ee2690db3947f",
+   "t": "03:00",
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
+   "h": {
+    "n": "FC Thun",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/sovjgl1699462359.png/small"
+   },
+   "a": {
+    "n": "Gent",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/48e27o1750703124.png/small"
+   },
+   "hc": "Gent ต่อ 0.5",
+   "ou": {
+    "lab": "สูง 2.5/3",
+    "line": "2.5/3",
+    "pct": 50,
+    "weak": true,
+    "s": "over",
+    "x": 2.75
+   },
+   "hp": null,
+   "pr": {
+    "h": 27,
+    "d": 25,
+    "a": 49
+   },
+   "lean": {
+    "lab": "FC Thun +0.5",
+    "pct": 52,
+    "side": "home",
+    "h": 0.5,
+    "team": "FC Thun",
+    "line": "0.5",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "0.5"
+   ],
+   "ous": [
+    "2.75"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "c636bad74fdae8e9249d04dff17986f7",
+   "t": "03:00",
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
+   "h": {
+    "n": "KF Egnatia",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/4tufos1639086825.png/small"
+   },
+   "a": {
+    "n": "FK Kauno Žalgiris",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/yf8m3t1714153414.png/small"
+   },
+   "hc": "KF Egnatia ต่อ 0.5/1",
+   "ou": {
+    "lab": "ต่ำ 2.5/3",
+    "line": "2.5/3",
+    "pct": 52,
+    "weak": true,
+    "s": "under",
+    "x": 2.75
+   },
+   "hp": null,
+   "pr": {
+    "h": 55,
+    "d": 25,
+    "a": 20
+   },
+   "lean": {
+    "lab": "FK Kauno Žalgiris +0.5/1",
+    "pct": 51,
+    "side": "away",
+    "h": 0.75,
+    "team": "FK Kauno Žalgiris",
+    "line": "0.5/1",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "0.5/1"
+   ],
+   "ous": [
+    "2.75"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_uefa_europa_conference_league",
+   "id": "487f146cdc481d4c4c0c0673d4d419a1",
+   "t": "03:00",
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
+   "flag": "🏆",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "rk": 7,
+   "h": {
+    "n": "Mjällby AIF",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/ruwqxv1430239112.png/small"
+   },
+   "a": {
+    "n": "Pafos FC",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/xom9xf1579036010.png/small"
+   },
+   "hc": "เสมอ",
+   "ou": {
+    "lab": "สูง 2.5",
+    "line": "2.5",
+    "pct": 50,
+    "weak": true,
+    "s": "over",
+    "x": 2.5
+   },
+   "hp": null,
+   "pr": {
+    "h": 39,
+    "d": 28,
+    "a": 33
+   },
+   "lean": {
+    "lab": "Mjällby AIF 0",
+    "pct": 54,
+    "side": "home",
+    "h": 0.0,
+    "team": "Mjällby AIF",
+    "line": "0",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "เสมอ"
+   ],
+   "ous": [
+    "2.5"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_england_league1",
+   "id": "dc71c589c63b5d49f80d1ebb5e37cc37",
+   "t": "03:00",
+   "d": "พฤหัสบดี",
+   "ts": 1796932800,
+   "flag": "⚽",
+   "lg": "League 1",
+   "rk": 99,
+   "h": {
+    "n": "Leicester City",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/xtxwtu1448813356.png/small"
+   },
+   "a": {
+    "n": "Sheffield Wednesday",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/m3km7p1781284189.png/small"
+   },
+   "hc": "Leicester City ต่อ 1.5",
+   "ou": {
+    "lab": "สูง 3",
+    "line": "3",
+    "pct": 52,
+    "weak": true,
+    "s": "over",
+    "x": 3.0
+   },
+   "hp": null,
+   "pr": {
+    "h": 54,
+    "d": 24,
+    "a": 22
+   },
+   "lean": {
+    "lab": "Leicester City -0.5/1",
+    "pct": 51,
+    "side": "home",
+    "h": -0.75,
+    "team": "Leicester City",
+    "line": "0.5/1",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [],
+   "ous": [
+    "3.5"
    ],
    "nopick": true
   }
  ],
  "history": [
-  {
-   "id": "219b1f7a6a968c14cb9777d7b994cdb9",
-   "ts": 1796499900,
-   "d": "06/12",
-   "hn": "Strasbourg",
-   "an": "Lorient",
-   "lg": "ลีกเอิง ฝรั่งเศส",
-   "sp": "soccer_france_ligue_one",
-   "res": 1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 53,
-   "gh": 0,
-   "ga": 2
-  },
-  {
-   "id": "219b1f7a6a968c14cb9777d7b994cdb9",
-   "ts": 1796499900,
-   "d": "06/12",
-   "hn": "Strasbourg",
-   "an": "Lorient",
-   "lg": "ลีกเอิง ฝรั่งเศส",
-   "sp": "soccer_france_ligue_one",
-   "res": -1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -0.25,
-   "team": "Strasbourg",
-   "giver": true,
-   "lt": "0/0.5",
-   "pct": 52,
-   "gh": 0,
-   "ga": 2
-  },
-  {
-   "id": "0914c4bf6d6a0d17ddd946b34b4e8912",
-   "ts": 1796500800,
-   "d": "06/12",
-   "hn": "Brentford",
-   "an": "Manchester City",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "sp": "soccer_epl",
-   "res": -1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 53,
-   "gh": 1,
-   "ga": 1
-  },
-  {
-   "id": "0914c4bf6d6a0d17ddd946b34b4e8912",
-   "ts": 1796500800,
-   "d": "06/12",
-   "hn": "Brentford",
-   "an": "Manchester City",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "sp": "soccer_epl",
-   "res": -0.5,
-   "k": "hp",
-   "side": "away",
-   "h": -0.25,
-   "team": "Manchester City",
-   "giver": true,
-   "lt": "0/0.5",
-   "pct": 53,
-   "gh": 1,
-   "ga": 1
-  },
-  {
-   "id": "388c70bbc3bc49af4a2245b4caebd730",
-   "ts": 1796556600,
-   "d": "06/12",
-   "hn": "Genoa",
-   "an": "Torino",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": -1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 2.25,
-   "lt": "2/2.5",
-   "pct": 54,
-   "gh": 2,
-   "ga": 2
-  },
-  {
-   "id": "388c70bbc3bc49af4a2245b4caebd730",
-   "ts": 1796556600,
-   "d": "06/12",
-   "hn": "Genoa",
-   "an": "Torino",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": 0.5,
-   "k": "up",
-   "side": "away",
-   "h": 0.25,
-   "team": "Torino",
-   "giver": false,
-   "lt": "0/0.5",
-   "pct": 51,
-   "gh": 2,
-   "ga": 2
-  },
-  {
-   "id": "b8725d38e30dcd0b3f19e689a65387d9",
-   "ts": 1796565600,
-   "d": "06/12",
-   "hn": "Everton",
-   "an": "Fulham",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "sp": "soccer_epl",
-   "res": -1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 52,
-   "gh": 2,
-   "ga": 2
-  },
-  {
-   "id": "b8725d38e30dcd0b3f19e689a65387d9",
-   "ts": 1796565600,
-   "d": "06/12",
-   "hn": "Everton",
-   "an": "Fulham",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "sp": "soccer_epl",
-   "res": 0.5,
-   "k": "up",
-   "side": "away",
-   "h": 0.25,
-   "team": "Fulham",
-   "giver": false,
-   "lt": "0/0.5",
-   "pct": 53,
-   "gh": 2,
-   "ga": 2
-  },
-  {
-   "id": "e6ead961d2200d2a81bb31c2e3e4b09b",
-   "ts": 1796565600,
-   "d": "06/12",
-   "hn": "Newcastle United",
-   "an": "Sunderland",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "sp": "soccer_epl",
-   "res": 1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 51,
-   "gh": 0,
-   "ga": 1
-  },
-  {
-   "id": "e6ead961d2200d2a81bb31c2e3e4b09b",
-   "ts": 1796565600,
-   "d": "06/12",
-   "hn": "Newcastle United",
-   "an": "Sunderland",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "sp": "soccer_epl",
-   "res": 1.0,
-   "k": "up",
-   "side": "away",
-   "h": 0.75,
-   "team": "Sunderland",
-   "giver": false,
-   "lt": "0.5/1",
-   "pct": 52,
-   "gh": 0,
-   "ga": 1
-  },
-  {
-   "id": "7b643abf36a551631acaae1f1a8e01f6",
-   "ts": 1796565600,
-   "d": "06/12",
-   "hn": "Lazio",
-   "an": "Atalanta BC",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": -1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 3.25,
-   "lt": "3/3.5",
-   "pct": 51,
-   "gh": 2,
-   "ga": 2
-  },
-  {
-   "id": "7b643abf36a551631acaae1f1a8e01f6",
-   "ts": 1796565600,
-   "d": "06/12",
-   "hn": "Lazio",
-   "an": "Atalanta BC",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": -1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -0.5,
-   "team": "Lazio",
-   "giver": true,
-   "lt": "0.5",
-   "pct": 50,
-   "gh": 2,
-   "ga": 2
-  },
-  {
-   "id": "f518a80f5839eb0ed1dbb7a3a786b5ce",
-   "ts": 1796565600,
-   "d": "06/12",
-   "hn": "Troyes",
-   "an": "Lyon",
-   "lg": "ลีกเอิง ฝรั่งเศส",
-   "sp": "soccer_france_ligue_one",
-   "res": 1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 51,
-   "gh": 1,
-   "ga": 2
-  },
-  {
-   "id": "f518a80f5839eb0ed1dbb7a3a786b5ce",
-   "ts": 1796565600,
-   "d": "06/12",
-   "hn": "Troyes",
-   "an": "Lyon",
-   "lg": "ลีกเอิง ฝรั่งเศส",
-   "sp": "soccer_france_ligue_one",
-   "res": -1.0,
-   "k": "up",
-   "side": "home",
-   "h": 0.5,
-   "team": "Troyes",
-   "giver": false,
-   "lt": "0.5",
-   "pct": 52,
-   "gh": 1,
-   "ga": 2
-  },
-  {
-   "id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
-   "ts": 1796567400,
-   "d": "06/12",
-   "hn": "FC Schalke 04",
-   "an": "Borussia Dortmund",
-   "lg": "บุนเดสลีกา เยอรมัน",
-   "sp": "soccer_germany_bundesliga",
-   "res": 1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 51,
-   "gh": 0,
-   "ga": 1
-  },
-  {
-   "id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
-   "ts": 1796567400,
-   "d": "06/12",
-   "hn": "FC Schalke 04",
-   "an": "Borussia Dortmund",
-   "lg": "บุนเดสลีกา เยอรมัน",
-   "sp": "soccer_germany_bundesliga",
-   "res": 1.0,
-   "k": "hp",
-   "side": "away",
-   "h": -0.5,
-   "team": "Borussia Dortmund",
-   "giver": true,
-   "lt": "0.5",
-   "pct": 60,
-   "gh": 0,
-   "ga": 1
-  },
-  {
-   "id": "3160c4ebce077755037d4ff63025fca5",
-   "ts": 1796573700,
-   "d": "06/12",
-   "hn": "Rennes",
-   "an": "Brest",
-   "lg": "ลีกเอิง ฝรั่งเศส",
-   "sp": "soccer_france_ligue_one",
-   "res": 1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 50,
-   "gh": 4,
-   "ga": 3
-  },
-  {
-   "id": "3160c4ebce077755037d4ff63025fca5",
-   "ts": 1796573700,
-   "d": "06/12",
-   "hn": "Rennes",
-   "an": "Brest",
-   "lg": "ลีกเอิง ฝรั่งเศส",
-   "sp": "soccer_france_ligue_one",
-   "res": -1.0,
-   "k": "up",
-   "side": "away",
-   "h": 0.5,
-   "team": "Brest",
-   "giver": false,
-   "lt": "0.5",
-   "pct": 52,
-   "gh": 4,
-   "ga": 3
-  },
-  {
-   "id": "cd691e8b28d5b604d02299341205b52c",
-   "ts": 1796574600,
-   "d": "06/12",
-   "hn": "Tottenham Hotspur",
-   "an": "Arsenal",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "sp": "soccer_epl",
-   "res": -1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 51,
-   "gh": 1,
-   "ga": 1
-  },
-  {
-   "id": "cd691e8b28d5b604d02299341205b52c",
-   "ts": 1796574600,
-   "d": "06/12",
-   "hn": "Tottenham Hotspur",
-   "an": "Arsenal",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "sp": "soccer_epl",
-   "res": 1.0,
-   "k": "up",
-   "side": "home",
-   "h": 0.5,
-   "team": "Tottenham Hotspur",
-   "giver": false,
-   "lt": "0.5",
-   "pct": 50,
-   "gh": 1,
-   "ga": 1
-  },
-  {
-   "id": "a1b1684ab8d51cc6692d6337106459ce",
-   "ts": 1796574600,
-   "d": "06/12",
-   "hn": "Elversberg",
-   "an": "VfB Stuttgart",
-   "lg": "บุนเดสลีกา เยอรมัน",
-   "sp": "soccer_germany_bundesliga",
-   "res": -1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 3.5,
-   "lt": "3.5",
-   "pct": 50,
-   "gh": 5,
-   "ga": 2
-  },
-  {
-   "id": "a1b1684ab8d51cc6692d6337106459ce",
-   "ts": 1796574600,
-   "d": "06/12",
-   "hn": "Elversberg",
-   "an": "VfB Stuttgart",
-   "lg": "บุนเดสลีกา เยอรมัน",
-   "sp": "soccer_germany_bundesliga",
-   "res": 1.0,
-   "k": "up",
-   "side": "home",
-   "h": 0.5,
-   "team": "Elversberg",
-   "giver": false,
-   "lt": "0.5",
-   "pct": 52,
-   "gh": 5,
-   "ga": 2
-  },
-  {
-   "id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
-   "ts": 1796576400,
-   "d": "07/12",
-   "hn": "Juventus",
-   "an": "Udinese",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": 1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 53,
-   "gh": 4,
-   "ga": 0
-  },
-  {
-   "id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
-   "ts": 1796576400,
-   "d": "07/12",
-   "hn": "Juventus",
-   "an": "Udinese",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": 1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -1.0,
-   "team": "Juventus",
-   "giver": true,
-   "lt": "1",
-   "pct": 66,
-   "gh": 4,
-   "ga": 0
-  },
-  {
-   "id": "c392b1fa1b32963c5daf3a415a0dfc2a",
-   "ts": 1796586300,
-   "d": "07/12",
-   "hn": "AC Milan",
-   "an": "Parma",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": 1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 50,
-   "gh": 1,
-   "ga": 0
-  },
-  {
-   "id": "c392b1fa1b32963c5daf3a415a0dfc2a",
-   "ts": 1796586300,
-   "d": "07/12",
-   "hn": "AC Milan",
-   "an": "Parma",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": -1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -1.75,
-   "team": "AC Milan",
-   "giver": true,
-   "lt": "1.5/2",
-   "pct": 79,
-   "gh": 1,
-   "ga": 0
-  },
-  {
-   "id": "2c07c0c3ca22cd045e140f4054b91323",
-   "ts": 1796586300,
-   "d": "07/12",
-   "hn": "Marseille",
-   "an": "Nice",
-   "lg": "ลีกเอิง ฝรั่งเศส",
-   "sp": "soccer_france_ligue_one",
-   "res": -1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 53,
-   "gh": 1,
-   "ga": 0
-  },
-  {
-   "id": "2c07c0c3ca22cd045e140f4054b91323",
-   "ts": 1796586300,
-   "d": "07/12",
-   "hn": "Marseille",
-   "an": "Nice",
-   "lg": "ลีกเอิง ฝรั่งเศส",
-   "sp": "soccer_france_ligue_one",
-   "res": -1.0,
-   "k": "up",
-   "side": "away",
-   "h": 0.5,
-   "team": "Nice",
-   "giver": false,
-   "lt": "0.5",
-   "pct": 53,
-   "gh": 1,
-   "ga": 0
-  },
-  {
-   "id": "151b28716c53b3d5493e572e3825abb9",
-   "ts": 1796662800,
-   "d": "08/12",
-   "hn": "Kasimpasa SK",
-   "an": "Goztepe",
-   "lg": "ซูเปอร์ลีก ตุรกี",
-   "sp": "soccer_turkey_super_league",
-   "res": -1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 52,
-   "gh": 1,
-   "ga": 1
-  },
-  {
-   "id": "151b28716c53b3d5493e572e3825abb9",
-   "ts": 1796662800,
-   "d": "08/12",
-   "hn": "Kasimpasa SK",
-   "an": "Goztepe",
-   "lg": "ซูเปอร์ลีก ตุรกี",
-   "sp": "soccer_turkey_super_league",
-   "res": 0.0,
-   "k": "hp",
-   "side": "away",
-   "h": -0.0,
-   "team": "Goztepe",
-   "giver": false,
-   "lt": "0",
-   "pct": 52,
-   "gh": 1,
-   "ga": 1
-  },
-  {
-   "id": "b179b898dfd55412a2e75dfe42752adc",
-   "ts": 1796664600,
-   "d": "08/12",
-   "hn": "Venezia",
-   "an": "Sassuolo",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": 1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 52,
-   "gh": 2,
-   "ga": 1
-  },
-  {
-   "id": "b179b898dfd55412a2e75dfe42752adc",
-   "ts": 1796664600,
-   "d": "08/12",
-   "hn": "Venezia",
-   "an": "Sassuolo",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": -1.0,
-   "k": "up",
-   "side": "away",
-   "h": 0.25,
-   "team": "Sassuolo",
-   "giver": false,
-   "lt": "0/0.5",
-   "pct": 51,
-   "gh": 2,
-   "ga": 1
-  },
-  {
-   "id": "e14f8c52d44db0f33abb0c108145fb09",
-   "ts": 1796672700,
-   "d": "08/12",
-   "hn": "Fiorentina",
-   "an": "Cagliari",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": -1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 52,
-   "gh": 3,
-   "ga": 1
-  },
-  {
-   "id": "e14f8c52d44db0f33abb0c108145fb09",
-   "ts": 1796672700,
-   "d": "08/12",
-   "hn": "Fiorentina",
-   "an": "Cagliari",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": 1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -0.75,
-   "team": "Fiorentina",
-   "giver": true,
-   "lt": "0.5/1",
-   "pct": 51,
-   "gh": 3,
-   "ga": 1
-  },
-  {
-   "id": "dce7c3c907eb304c1884dc9f87ecda2f",
-   "ts": 1796673600,
-   "d": "08/12",
-   "hn": "Sevilla",
-   "an": "Málaga",
-   "lg": "ลาลีกา สเปน",
-   "sp": "soccer_spain_la_liga",
-   "res": 1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 54,
-   "gh": 6,
-   "ga": 1
-  },
-  {
-   "id": "dce7c3c907eb304c1884dc9f87ecda2f",
-   "ts": 1796673600,
-   "d": "08/12",
-   "hn": "Sevilla",
-   "an": "Málaga",
-   "lg": "ลาลีกา สเปน",
-   "sp": "soccer_spain_la_liga",
-   "res": 1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -1.0,
-   "team": "Sevilla",
-   "giver": true,
-   "lt": "1",
-   "pct": 65,
-   "gh": 6,
-   "ga": 1
-  },
-  {
-   "id": "9035077cf66552dd82691284970bad78",
-   "ts": 1796673600,
-   "d": "08/12",
-   "hn": "Hibernian",
-   "an": "Rangers",
-   "lg": "พรีเมียร์ชิพ สกอตแลนด์",
-   "sp": "soccer_spl",
-   "res": 0.5,
-   "k": "ou",
-   "s": "over",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 52,
-   "gh": 1,
-   "ga": 2
-  },
-  {
-   "id": "9035077cf66552dd82691284970bad78",
-   "ts": 1796673600,
-   "d": "08/12",
-   "hn": "Hibernian",
-   "an": "Rangers",
-   "lg": "พรีเมียร์ชิพ สกอตแลนด์",
-   "sp": "soccer_spl",
-   "res": 0.0,
-   "k": "up",
-   "side": "home",
-   "h": 1.0,
-   "team": "Hibernian",
-   "giver": false,
-   "lt": "1",
-   "pct": 50,
-   "gh": 1,
-   "ga": 2
-  },
-  {
-   "id": "87f25622dfe85003e75251c017542c00",
-   "ts": 1796674500,
-   "d": "08/12",
-   "hn": "Alverca",
-   "an": "Moreirense FC",
-   "lg": "พรีเมร่าลีกา โปรตุเกส",
-   "sp": "soccer_portugal_primeira_liga",
-   "res": -1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 2.25,
-   "lt": "2/2.5",
-   "pct": 50,
-   "gh": 4,
-   "ga": 2
-  },
-  {
-   "id": "87f25622dfe85003e75251c017542c00",
-   "ts": 1796674500,
-   "d": "08/12",
-   "hn": "Alverca",
-   "an": "Moreirense FC",
-   "lg": "พรีเมร่าลีกา โปรตุเกส",
-   "sp": "soccer_portugal_primeira_liga",
-   "res": 1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -0.5,
-   "team": "Alverca",
-   "giver": true,
-   "lt": "0.5",
-   "pct": 51,
-   "gh": 4,
-   "ga": 2
-  },
-  {
-   "id": "0da97ff00aab5214a380b8f0b487e59f",
-   "ts": 1796729400,
-   "d": "08/12",
-   "hn": "Benevento",
-   "an": "Padova",
-   "lg": "เซเรีย บี",
-   "sp": "soccer_italy_serie_b",
-   "res": -1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 52,
-   "gh": 3,
-   "ga": 1
-  },
-  {
-   "id": "0da97ff00aab5214a380b8f0b487e59f",
-   "ts": 1796729400,
-   "d": "08/12",
-   "hn": "Benevento",
-   "an": "Padova",
-   "lg": "เซเรีย บี",
-   "sp": "soccer_italy_serie_b",
-   "res": 1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -1.0,
-   "team": "Benevento",
-   "giver": true,
-   "lt": "1",
-   "pct": 64,
-   "gh": 3,
-   "ga": 1
-  },
-  {
-   "id": "5b4e1e4f77c3839a764c7143d4b87b00",
-   "ts": 1796738400,
-   "d": "08/12",
-   "hn": "Carrarese",
-   "an": "Pisa",
-   "lg": "เซเรีย บี",
-   "sp": "soccer_italy_serie_b",
-   "res": 1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 51,
-   "gh": 2,
-   "ga": 0
-  },
-  {
-   "id": "5b4e1e4f77c3839a764c7143d4b87b00",
-   "ts": 1796738400,
-   "d": "08/12",
-   "hn": "Carrarese",
-   "an": "Pisa",
-   "lg": "เซเรีย บี",
-   "sp": "soccer_italy_serie_b",
-   "res": 1.0,
-   "k": "hp",
-   "side": "home",
-   "h": 0.0,
-   "team": "Carrarese",
-   "giver": false,
-   "lt": "0",
-   "pct": 50,
-   "gh": 2,
-   "ga": 0
-  },
-  {
-   "id": "ba59a38c920baa3a944056d346f645ba",
-   "ts": 1796738400,
-   "d": "08/12",
-   "hn": "Vicenza",
-   "an": "Mantova",
-   "lg": "เซเรีย บี",
-   "sp": "soccer_italy_serie_b",
-   "res": 1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 52,
-   "gh": 1,
-   "ga": 4
-  },
-  {
-   "id": "ba59a38c920baa3a944056d346f645ba",
-   "ts": 1796738400,
-   "d": "08/12",
-   "hn": "Vicenza",
-   "an": "Mantova",
-   "lg": "เซเรีย บี",
-   "sp": "soccer_italy_serie_b",
-   "res": 1.0,
-   "k": "hp",
-   "side": "away",
-   "h": -0.25,
-   "team": "Mantova",
-   "giver": true,
-   "lt": "0/0.5",
-   "pct": 53,
-   "gh": 1,
-   "ga": 4
-  },
-  {
-   "id": "275521b30cc4a1ffe23c19a8eb9788de",
-   "ts": 1796746500,
-   "d": "08/12",
-   "hn": "Ascoli",
-   "an": "Juve Stabia",
-   "lg": "เซเรีย บี",
-   "sp": "soccer_italy_serie_b",
-   "res": -1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 50,
-   "gh": 3,
-   "ga": 3
-  },
-  {
-   "id": "275521b30cc4a1ffe23c19a8eb9788de",
-   "ts": 1796746500,
-   "d": "08/12",
-   "hn": "Ascoli",
-   "an": "Juve Stabia",
-   "lg": "เซเรีย บี",
-   "sp": "soccer_italy_serie_b",
-   "res": -1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -0.5,
-   "team": "Ascoli",
-   "giver": true,
-   "lt": "0.5",
-   "pct": 52,
-   "gh": 3,
-   "ga": 3
-  },
-  {
-   "id": "0e4ac9baa85b97d437b08b2f6a66e633",
-   "ts": 1796751900,
-   "d": "09/12",
-   "hn": "Villarreal",
-   "an": "Sabah FK",
-   "lg": "แชมเปียนส์ลีก",
-   "sp": "soccer_uefa_champs_league",
-   "res": 1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 4.0,
-   "lt": "4",
-   "pct": 50,
-   "gh": 4,
-   "ga": 2
-  },
-  {
-   "id": "0e4ac9baa85b97d437b08b2f6a66e633",
-   "ts": 1796751900,
-   "d": "09/12",
-   "hn": "Villarreal",
-   "an": "Sabah FK",
-   "lg": "แชมเปียนส์ลีก",
-   "sp": "soccer_uefa_champs_league",
-   "res": -0.5,
-   "k": "hp",
-   "side": "home",
-   "h": -2.25,
-   "team": "Villarreal",
-   "giver": true,
-   "lt": "2/2.5",
-   "pct": 81,
-   "gh": 4,
-   "ga": 2
-  },
-  {
-   "id": "85c1782488b30523109ebc391efbd6b0",
-   "ts": 1796751900,
-   "d": "09/12",
-   "hn": "Viking FK",
-   "an": "Feyenoord",
-   "lg": "แชมเปียนส์ลีก",
-   "sp": "soccer_uefa_champs_league",
-   "res": 1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 3.5,
-   "lt": "3.5",
-   "pct": 52,
-   "gh": 3,
-   "ga": 2
-  },
-  {
-   "id": "85c1782488b30523109ebc391efbd6b0",
-   "ts": 1796751900,
-   "d": "09/12",
-   "hn": "Viking FK",
-   "an": "Feyenoord",
-   "lg": "แชมเปียนส์ลีก",
-   "sp": "soccer_uefa_champs_league",
-   "res": 1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -0.25,
-   "team": "Viking FK",
-   "giver": true,
-   "lt": "0/0.5",
-   "pct": 51,
-   "gh": 3,
-   "ga": 2
-  },
-  {
-   "id": "c864cc38ea603d8823b22046dbe99870",
-   "ts": 1796754600,
-   "d": "09/12",
-   "hn": "Sampdoria",
-   "an": "Modena",
-   "lg": "เซเรีย บี",
-   "sp": "soccer_italy_serie_b",
-   "res": -1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 2.25,
-   "lt": "2/2.5",
-   "pct": 51,
-   "gh": 1,
-   "ga": 0
-  },
-  {
-   "id": "c864cc38ea603d8823b22046dbe99870",
-   "ts": 1796754600,
-   "d": "09/12",
-   "hn": "Sampdoria",
-   "an": "Modena",
-   "lg": "เซเรีย บี",
-   "sp": "soccer_italy_serie_b",
-   "res": -1.0,
-   "k": "hp",
-   "side": "away",
-   "h": -0.25,
-   "team": "Modena",
-   "giver": true,
-   "lt": "0/0.5",
-   "pct": 52,
-   "gh": 1,
-   "ga": 0
-  },
-  {
-   "id": "7b254149312cc44f3a7bb00d93b9de60",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Huddersfield Town",
-   "an": "Newcastle United U21",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": 1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 3.75,
-   "lt": "3.5/4",
-   "pct": 50,
-   "gh": 3,
-   "ga": 0
-  },
-  {
-   "id": "7b254149312cc44f3a7bb00d93b9de60",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Huddersfield Town",
-   "an": "Newcastle United U21",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": 1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -1.5,
-   "team": "Huddersfield Town",
-   "giver": true,
-   "lt": "1.5",
-   "pct": 77,
-   "gh": 3,
-   "ga": 0
-  },
-  {
-   "id": "6d51fd9a2adeb876f4c395bee1823d66",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Oxford United",
-   "an": "Brentford U21",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": -1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 3.75,
-   "lt": "3.5/4",
-   "pct": 50,
-   "gh": 5,
-   "ga": 1
-  },
-  {
-   "id": "6d51fd9a2adeb876f4c395bee1823d66",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Oxford United",
-   "an": "Brentford U21",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": 1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -1.75,
-   "team": "Oxford United",
-   "giver": true,
-   "lt": "1.5/2",
-   "pct": 71,
-   "gh": 5,
-   "ga": 1
-  },
-  {
-   "id": "047640fe7214b39bb312f93e2a97df7b",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Accrington Stanley",
-   "an": "Tranmere Rovers",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": -0.5,
-   "k": "ou",
-   "s": "under",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 51,
-   "gh": 0,
-   "ga": 3
-  },
-  {
-   "id": "047640fe7214b39bb312f93e2a97df7b",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Accrington Stanley",
-   "an": "Tranmere Rovers",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": 1.0,
-   "k": "up",
-   "side": "away",
-   "h": 0.25,
-   "team": "Tranmere Rovers",
-   "giver": false,
-   "lt": "0/0.5",
-   "pct": 51,
-   "gh": 0,
-   "ga": 3
-  },
-  {
-   "id": "ceecd27a2ab38741f101f00e08929b87",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Cambridge United",
-   "an": "Exeter City",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": 1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 50,
-   "gh": 1,
-   "ga": 0
-  },
-  {
-   "id": "ceecd27a2ab38741f101f00e08929b87",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Cambridge United",
-   "an": "Exeter City",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": 0.0,
-   "k": "up",
-   "side": "away",
-   "h": 1.0,
-   "team": "Exeter City",
-   "giver": false,
-   "lt": "1",
-   "pct": 51,
-   "gh": 1,
-   "ga": 0
-  },
-  {
-   "id": "0abd5a11bda674eb79845b51115f85c9",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Milton Keynes Dons",
-   "an": "Chelsea U21",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": 1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 3.5,
-   "lt": "3.5",
-   "pct": 51,
-   "gh": 4,
-   "ga": 1
-  },
-  {
-   "id": "0abd5a11bda674eb79845b51115f85c9",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Milton Keynes Dons",
-   "an": "Chelsea U21",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": -1.0,
-   "k": "up",
-   "side": "away",
-   "h": 0.75,
-   "team": "Chelsea U21",
-   "giver": false,
-   "lt": "0.5/1",
-   "pct": 51,
-   "gh": 4,
-   "ga": 1
-  },
-  {
-   "id": "707781020925de4f21af1dc400a0acc4",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Chesterfield FC",
-   "an": "Oldham Athletic",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": 1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 51,
-   "gh": 0,
-   "ga": 1
-  },
-  {
-   "id": "707781020925de4f21af1dc400a0acc4",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Chesterfield FC",
-   "an": "Oldham Athletic",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": -1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -0.75,
-   "team": "Chesterfield FC",
-   "giver": true,
-   "lt": "0.5/1",
-   "pct": 53,
-   "gh": 0,
-   "ga": 1
-  },
-  {
-   "id": "c2a308ee315ea2734a03eef04925b1b0",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Wigan Athletic",
-   "an": "Doncaster Rovers",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": 1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 51,
-   "gh": 0,
-   "ga": 2
-  },
-  {
-   "id": "c2a308ee315ea2734a03eef04925b1b0",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Wigan Athletic",
-   "an": "Doncaster Rovers",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": -1.0,
-   "k": "hp",
-   "side": "home",
-   "h": 0.0,
-   "team": "Wigan Athletic",
-   "giver": false,
-   "lt": "0",
-   "pct": 52,
-   "gh": 0,
-   "ga": 2
-  },
-  {
-   "id": "20c8eb1de3dd1a0f4821b6fa2bc073d9",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Stevenage",
-   "an": "Gillingham",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": 1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 51,
-   "gh": 4,
-   "ga": 2
-  },
-  {
-   "id": "20c8eb1de3dd1a0f4821b6fa2bc073d9",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Stevenage",
-   "an": "Gillingham",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": 1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -0.5,
-   "team": "Stevenage",
-   "giver": true,
-   "lt": "0.5",
-   "pct": 52,
-   "gh": 4,
-   "ga": 2
-  },
-  {
-   "id": "ae1b827eb3cfd0e40ccb0dfb8f838b3a",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Stockport County FC",
-   "an": "Port Vale",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": 1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 52,
-   "gh": 4,
-   "ga": 1
-  },
-  {
-   "id": "ae1b827eb3cfd0e40ccb0dfb8f838b3a",
-   "ts": 1796756400,
-   "d": "09/12",
-   "hn": "Stockport County FC",
-   "an": "Port Vale",
-   "lg": "EFL Trophy",
-   "sp": "soccer_england_efl_trophy",
-   "res": 1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -0.75,
-   "team": "Stockport County FC",
-   "giver": true,
-   "lt": "0.5/1",
-   "pct": 52,
-   "gh": 4,
-   "ga": 1
-  },
   {
    "id": "0caf97948825217f19ff31c985270449",
    "ts": 1796758200,
@@ -3016,12 +2489,14 @@
    "an": "Gwangju FC",
    "lg": "เคลีก",
    "sp": "soccer_korea_kleague1",
-   "res": null,
+   "res": 1.0,
    "k": "ou",
    "s": "under",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 52
+   "pct": 52,
+   "gh": 1,
+   "ga": 1
   },
   {
    "id": "6b005c6f652c952cf103cebe389a3de4",
@@ -3031,14 +2506,16 @@
    "an": "Gwangju FC",
    "lg": "เคลีก",
    "sp": "soccer_korea_kleague1",
-   "res": null,
+   "res": 0.0,
    "k": "hp",
    "side": "away",
    "h": -0.0,
    "team": "Gwangju FC",
    "giver": false,
    "lt": "0",
-   "pct": 51
+   "pct": 51,
+   "gh": 1,
+   "ga": 1
   },
   {
    "id": "8742d72bd33f03a724809542a766f7d4",
@@ -3624,12 +3101,14 @@
    "an": "Inter Milan",
    "lg": "แชมเปียนส์ลีก",
    "sp": "soccer_uefa_champs_league",
-   "res": null,
+   "res": 0.5,
    "k": "ou",
    "s": "under",
    "x": 3.25,
    "lt": "3/3.5",
-   "pct": 51
+   "pct": 51,
+   "gh": 2,
+   "ga": 1
   },
   {
    "id": "035ff956c73ea2a9700fef5aaa880268",
@@ -3639,14 +3118,16 @@
    "an": "Inter Milan",
    "lg": "แชมเปียนส์ลีก",
    "sp": "soccer_uefa_champs_league",
-   "res": null,
+   "res": -1.0,
    "k": "hp",
    "side": "away",
    "h": -0.0,
    "team": "Inter Milan",
    "giver": false,
    "lt": "0",
-   "pct": 53
+   "pct": 53,
+   "gh": 2,
+   "ga": 1
   },
   {
    "id": "1acb765b628f5ee04071df556d5fe842",
@@ -3827,145 +3308,1161 @@
    "pct": 50,
    "gh": 0,
    "ga": 2
+  },
+  {
+   "id": "b3f4039b0bac5f0400daf22d80df8cd6",
+   "ts": 1796905800,
+   "d": "10/12",
+   "hn": "Abha Club",
+   "an": "Al-Riyadh",
+   "lg": "Saudi Pro League",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.5,
+   "lt": "2.5",
+   "pct": 51
+  },
+  {
+   "id": "b3f4039b0bac5f0400daf22d80df8cd6",
+   "ts": 1796905800,
+   "d": "10/12",
+   "hn": "Abha Club",
+   "an": "Al-Riyadh",
+   "lg": "Saudi Pro League",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 0.25,
+   "team": "Al-Riyadh",
+   "giver": false,
+   "lt": "0/0.5",
+   "pct": 52
+  },
+  {
+   "id": "23101ed4cd6c3b550acd301eae463335",
+   "ts": 1796913900,
+   "d": "10/12",
+   "hn": "Al-Faisaly KSA FC",
+   "an": "Al-Khaleej",
+   "lg": "Saudi Pro League",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 50
+  },
+  {
+   "id": "23101ed4cd6c3b550acd301eae463335",
+   "ts": 1796913900,
+   "d": "10/12",
+   "hn": "Al-Faisaly KSA FC",
+   "an": "Al-Khaleej",
+   "lg": "Saudi Pro League",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": 0.0,
+   "team": "Al-Faisaly KSA FC",
+   "giver": false,
+   "lt": "0",
+   "pct": 51
+  },
+  {
+   "id": "3c293caf5f59afaaa0c7c75137297798",
+   "ts": 1796916600,
+   "d": "10/12",
+   "hn": "FC Kairat",
+   "an": "Universitatea Craiova",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 2.25,
+   "lt": "2/2.5",
+   "pct": 50
+  },
+  {
+   "id": "3c293caf5f59afaaa0c7c75137297798",
+   "ts": 1796916600,
+   "d": "10/12",
+   "hn": "FC Kairat",
+   "an": "Universitatea Craiova",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "up",
+   "side": "home",
+   "h": 0.25,
+   "team": "FC Kairat",
+   "giver": false,
+   "lt": "0/0.5",
+   "pct": 53
+  },
+  {
+   "id": "d115e2ef1c31b1cda93b3381fede1184",
+   "ts": 1796923800,
+   "d": "11/12",
+   "hn": "Diriyah Club",
+   "an": "Al-Fayha",
+   "lg": "Saudi Pro League",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 53
+  },
+  {
+   "id": "d115e2ef1c31b1cda93b3381fede1184",
+   "ts": 1796923800,
+   "d": "11/12",
+   "hn": "Diriyah Club",
+   "an": "Al-Fayha",
+   "lg": "Saudi Pro League",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 0.75,
+   "team": "Al-Fayha",
+   "giver": false,
+   "lt": "0.5/1",
+   "pct": 53
+  },
+  {
+   "id": "e318db33dadbd04eb494dc55eb3b9765",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Getafe",
+   "an": "Inter Club d'Escaldes",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 50
+  },
+  {
+   "id": "e318db33dadbd04eb494dc55eb3b9765",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Getafe",
+   "an": "Inter Club d'Escaldes",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -1.75,
+   "team": "Getafe",
+   "giver": true,
+   "lt": "1.5/2",
+   "pct": 81
+  },
+  {
+   "id": "0a39ca511dc2a00eddcfdbdef9235655",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Hapoel Be'er Sheva",
+   "an": "Juventus",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 3.25,
+   "lt": "3/3.5",
+   "pct": 50
+  },
+  {
+   "id": "0a39ca511dc2a00eddcfdbdef9235655",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Hapoel Be'er Sheva",
+   "an": "Juventus",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -1.5,
+   "team": "Juventus",
+   "giver": true,
+   "lt": "1.5",
+   "pct": 74
+  },
+  {
+   "id": "d7f2662c36686eba478012abd04ebb5d",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Lincoln Red Imps FC",
+   "an": "FC Midtjylland",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 3.25,
+   "lt": "3/3.5",
+   "pct": 51
+  },
+  {
+   "id": "d7f2662c36686eba478012abd04ebb5d",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Lincoln Red Imps FC",
+   "an": "FC Midtjylland",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -1.75,
+   "team": "FC Midtjylland",
+   "giver": true,
+   "lt": "1.5/2",
+   "pct": 73
+  },
+  {
+   "id": "161d35ff6d6df7a6b38137769b10291a",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Trabzonspor",
+   "an": "FK Jablonec",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 53
+  },
+  {
+   "id": "161d35ff6d6df7a6b38137769b10291a",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Trabzonspor",
+   "an": "FK Jablonec",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -1.25,
+   "team": "Trabzonspor",
+   "giver": true,
+   "lt": "1/1.5",
+   "pct": 67
+  },
+  {
+   "id": "29b7977e60b22e9a6f53559a55d5c4e9",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "AZ Alkmaar",
+   "an": "SK Sturm Graz",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 3.25,
+   "lt": "3/3.5",
+   "pct": 52
+  },
+  {
+   "id": "29b7977e60b22e9a6f53559a55d5c4e9",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "AZ Alkmaar",
+   "an": "SK Sturm Graz",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -1.25,
+   "team": "AZ Alkmaar",
+   "giver": true,
+   "lt": "1/1.5",
+   "pct": 66
+  },
+  {
+   "id": "23d7ab98be2847a627ca6657665ce228",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Riga FC",
+   "an": "Atalanta BC",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 51
+  },
+  {
+   "id": "23d7ab98be2847a627ca6657665ce228",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Riga FC",
+   "an": "Atalanta BC",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -1.0,
+   "team": "Atalanta BC",
+   "giver": true,
+   "lt": "1",
+   "pct": 65
+  },
+  {
+   "id": "62756acb4634f1b47e135cca1ca7f96e",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Anderlecht",
+   "an": "TSG Hoffenheim",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 3.25,
+   "lt": "3/3.5",
+   "pct": 52
+  },
+  {
+   "id": "62756acb4634f1b47e135cca1ca7f96e",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Anderlecht",
+   "an": "TSG Hoffenheim",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -0.0,
+   "team": "TSG Hoffenheim",
+   "giver": false,
+   "lt": "0",
+   "pct": 51
+  },
+  {
+   "id": "2e5ea90c709ce99730ba75eede871274",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Marseille",
+   "an": "Celta Vigo",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.5,
+   "lt": "2.5",
+   "pct": 52
+  },
+  {
+   "id": "2e5ea90c709ce99730ba75eede871274",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Marseille",
+   "an": "Celta Vigo",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 0.25,
+   "team": "Celta Vigo",
+   "giver": false,
+   "lt": "0/0.5",
+   "pct": 53
+  },
+  {
+   "id": "b6223a8630a2bb549b8b0b92db3a673d",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Omonoia FC",
+   "an": "Celtic",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 51
+  },
+  {
+   "id": "b6223a8630a2bb549b8b0b92db3a673d",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Omonoia FC",
+   "an": "Celtic",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -0.25,
+   "team": "Celtic",
+   "giver": true,
+   "lt": "0/0.5",
+   "pct": 50
+  },
+  {
+   "id": "7a3ee787c3b9e721e3198a75f1c73f6c",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Jagiellonia Białystok",
+   "an": "Crystal Palace",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 50
+  },
+  {
+   "id": "7a3ee787c3b9e721e3198a75f1c73f6c",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Jagiellonia Białystok",
+   "an": "Crystal Palace",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -0.75,
+   "team": "Crystal Palace",
+   "giver": true,
+   "lt": "0.5/1",
+   "pct": 51
+  },
+  {
+   "id": "8db8757f07e81f9737b3023f4f23a6c7",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Rennes",
+   "an": "Dinamo Zagreb",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 53
+  },
+  {
+   "id": "8db8757f07e81f9737b3023f4f23a6c7",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "Rennes",
+   "an": "Dinamo Zagreb",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 0.75,
+   "team": "Dinamo Zagreb",
+   "giver": false,
+   "lt": "0.5/1",
+   "pct": 52
+  },
+  {
+   "id": "edbdd61fe8779811320eb3fccbaa7c04",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "FC Ararat-Armenia",
+   "an": "NEC Nijmegen",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 3.25,
+   "lt": "3/3.5",
+   "pct": 51
+  },
+  {
+   "id": "edbdd61fe8779811320eb3fccbaa7c04",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "FC Ararat-Armenia",
+   "an": "NEC Nijmegen",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "up",
+   "side": "home",
+   "h": 1.25,
+   "team": "FC Ararat-Armenia",
+   "giver": false,
+   "lt": "1/1.5",
+   "pct": 51
+  },
+  {
+   "id": "4458dae1c0484d55d68e30a7c4a3ab2e",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "FC Copenhagen",
+   "an": "FC Lugano",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 52
+  },
+  {
+   "id": "4458dae1c0484d55d68e30a7c4a3ab2e",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "FC Copenhagen",
+   "an": "FC Lugano",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "FC Lugano",
+   "giver": false,
+   "lt": "0.5",
+   "pct": 50
+  },
+  {
+   "id": "5b40390c4ab04aac6ef0c8d56c7ea3e8",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "KuPS Kuopio",
+   "an": "PFC CSKA Sofia",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 51
+  },
+  {
+   "id": "5b40390c4ab04aac6ef0c8d56c7ea3e8",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "KuPS Kuopio",
+   "an": "PFC CSKA Sofia",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -0.5,
+   "team": "PFC CSKA Sofia",
+   "giver": true,
+   "lt": "0.5",
+   "pct": 53
+  },
+  {
+   "id": "ff290d105ac20027e8c132d11dda88b3",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "SC Freiburg",
+   "an": "Panathinaikos FC",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 52
+  },
+  {
+   "id": "ff290d105ac20027e8c132d11dda88b3",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "SC Freiburg",
+   "an": "Panathinaikos FC",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 0.75,
+   "team": "Panathinaikos FC",
+   "giver": false,
+   "lt": "0.5/1",
+   "pct": 52
+  },
+  {
+   "id": "b7d81ec1a9b52d428c59941a59e294de",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "SK Brann",
+   "an": "SC Braga",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 53
+  },
+  {
+   "id": "b7d81ec1a9b52d428c59941a59e294de",
+   "ts": 1796924700,
+   "d": "11/12",
+   "hn": "SK Brann",
+   "an": "SC Braga",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "up",
+   "side": "home",
+   "h": 0.75,
+   "team": "SK Brann",
+   "giver": false,
+   "lt": "0.5/1",
+   "pct": 53
+  },
+  {
+   "id": "1d860010d70f018a5ea87b50f00d44de",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Benfica",
+   "an": "OFI Crete",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 3.75,
+   "lt": "3.5/4",
+   "pct": 53
+  },
+  {
+   "id": "1d860010d70f018a5ea87b50f00d44de",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Benfica",
+   "an": "OFI Crete",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -2.5,
+   "team": "Benfica",
+   "giver": true,
+   "lt": "2.5",
+   "pct": 84
+  },
+  {
+   "id": "e0e928315b7daa85f25d40219a120598",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Real Sociedad",
+   "an": "Torreense",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 3.75,
+   "lt": "3.5/4",
+   "pct": 52
+  },
+  {
+   "id": "e0e928315b7daa85f25d40219a120598",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Real Sociedad",
+   "an": "Torreense",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -2.25,
+   "team": "Real Sociedad",
+   "giver": true,
+   "lt": "2/2.5",
+   "pct": 83
+  },
+  {
+   "id": "d62405187df08a62c8248b1e99618f92",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Bournemouth",
+   "an": "Viktoria Plzeň",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 3.5,
+   "lt": "3.5",
+   "pct": 52
+  },
+  {
+   "id": "d62405187df08a62c8248b1e99618f92",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Bournemouth",
+   "an": "Viktoria Plzeň",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -1.75,
+   "team": "Bournemouth",
+   "giver": true,
+   "lt": "1.5/2",
+   "pct": 75
+  },
+  {
+   "id": "01a9f8664d7b121d0754ff42b160d224",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Hearts",
+   "an": "FK Borac Banja Luka",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 51
+  },
+  {
+   "id": "01a9f8664d7b121d0754ff42b160d224",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Hearts",
+   "an": "FK Borac Banja Luka",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -1.0,
+   "team": "Hearts",
+   "giver": true,
+   "lt": "1",
+   "pct": 65
+  },
+  {
+   "id": "53e8fe5cddc0274fa5b093aa1c31b239",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "AC Milan",
+   "an": "Sunderland",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 2.5,
+   "lt": "2.5",
+   "pct": 51
+  },
+  {
+   "id": "53e8fe5cddc0274fa5b093aa1c31b239",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "AC Milan",
+   "an": "Sunderland",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -0.5,
+   "team": "AC Milan",
+   "giver": true,
+   "lt": "0.5",
+   "pct": 53
+  },
+  {
+   "id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Lech Poznań",
+   "an": "Ferencváros TC",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 50
+  },
+  {
+   "id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Lech Poznań",
+   "an": "Ferencváros TC",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -0.0,
+   "team": "Ferencváros TC",
+   "giver": false,
+   "lt": "0",
+   "pct": 53
+  },
+  {
+   "id": "6e75fd0183488ce2a880e4f6d750f38a",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "PFC Levski Sofia",
+   "an": "Lillestrom",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.5,
+   "lt": "2.5",
+   "pct": 51
+  },
+  {
+   "id": "6e75fd0183488ce2a880e4f6d750f38a",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "PFC Levski Sofia",
+   "an": "Lillestrom",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 0.75,
+   "team": "Lillestrom",
+   "giver": false,
+   "lt": "0.5/1",
+   "pct": 51
+  },
+  {
+   "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Lyon",
+   "an": "Union Saint-Gilloise",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.5,
+   "lt": "2.5",
+   "pct": 52
+  },
+  {
+   "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Lyon",
+   "an": "Union Saint-Gilloise",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 0.25,
+   "team": "Union Saint-Gilloise",
+   "giver": false,
+   "lt": "0/0.5",
+   "pct": 54
+  },
+  {
+   "id": "ab3c975c1f43f7ba6b479dc06b2d2394",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Salzburg",
+   "an": "Sparta Prague",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 51
+  },
+  {
+   "id": "ab3c975c1f43f7ba6b479dc06b2d2394",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Salzburg",
+   "an": "Sparta Prague",
+   "lg": "ยูโรปาลีก",
+   "sp": "soccer_uefa_europa_league",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "Sparta Prague",
+   "giver": false,
+   "lt": "0.5",
+   "pct": 52
+  },
+  {
+   "id": "53c0f3973337086defe6726f48f1cd98",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "AGF Aarhus",
+   "an": "FC Twente Enschede",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 50
+  },
+  {
+   "id": "53c0f3973337086defe6726f48f1cd98",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "AGF Aarhus",
+   "an": "FC Twente Enschede",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -0.25,
+   "team": "FC Twente Enschede",
+   "giver": true,
+   "lt": "0/0.5",
+   "pct": 51
+  },
+  {
+   "id": "a2614561a38a29c8859dcae8f942833f",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Sint Truiden",
+   "an": "Ajax",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 52
+  },
+  {
+   "id": "a2614561a38a29c8859dcae8f942833f",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Sint Truiden",
+   "an": "Ajax",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "up",
+   "side": "home",
+   "h": 0.5,
+   "team": "Sint Truiden",
+   "giver": false,
+   "lt": "0.5",
+   "pct": 52
+  },
+  {
+   "id": "916533f9980236a56456f6d2c6fe7b83",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Hajduk Split",
+   "an": "FC Nordsjaelland",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 52
+  },
+  {
+   "id": "916533f9980236a56456f6d2c6fe7b83",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Hajduk Split",
+   "an": "FC Nordsjaelland",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 0.25,
+   "team": "FC Nordsjaelland",
+   "giver": false,
+   "lt": "0/0.5",
+   "pct": 53
+  },
+  {
+   "id": "e0d66b08ece6e41c8f1ee2690db3947f",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "FC Thun",
+   "an": "Gent",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 50
+  },
+  {
+   "id": "e0d66b08ece6e41c8f1ee2690db3947f",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "FC Thun",
+   "an": "Gent",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "up",
+   "side": "home",
+   "h": 0.5,
+   "team": "FC Thun",
+   "giver": false,
+   "lt": "0.5",
+   "pct": 52
+  },
+  {
+   "id": "c636bad74fdae8e9249d04dff17986f7",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "KF Egnatia",
+   "an": "FK Kauno Žalgiris",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 52
+  },
+  {
+   "id": "c636bad74fdae8e9249d04dff17986f7",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "KF Egnatia",
+   "an": "FK Kauno Žalgiris",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 0.75,
+   "team": "FK Kauno Žalgiris",
+   "giver": false,
+   "lt": "0.5/1",
+   "pct": 51
+  },
+  {
+   "id": "487f146cdc481d4c4c0c0673d4d419a1",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Mjällby AIF",
+   "an": "Pafos FC",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.5,
+   "lt": "2.5",
+   "pct": 50
+  },
+  {
+   "id": "487f146cdc481d4c4c0c0673d4d419a1",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Mjällby AIF",
+   "an": "Pafos FC",
+   "lg": "คอนเฟอเรนซ์ลีก",
+   "sp": "soccer_uefa_europa_conference_league",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": 0.0,
+   "team": "Mjällby AIF",
+   "giver": false,
+   "lt": "0",
+   "pct": 54
+  },
+  {
+   "id": "dc71c589c63b5d49f80d1ebb5e37cc37",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Leicester City",
+   "an": "Sheffield Wednesday",
+   "lg": "League 1",
+   "sp": "soccer_england_league1",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 52
+  },
+  {
+   "id": "dc71c589c63b5d49f80d1ebb5e37cc37",
+   "ts": 1796932800,
+   "d": "11/12",
+   "hn": "Leicester City",
+   "an": "Sheffield Wednesday",
+   "lg": "League 1",
+   "sp": "soccer_england_league1",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -0.75,
+   "team": "Leicester City",
+   "giver": true,
+   "lt": "0.5/1",
+   "pct": 51
   }
  ],
  "snap": {
-  "0da97ff00aab5214a380b8f0b487e59f": {
-   "ts": 1796729400,
-   "ou": 52,
-   "hp": 64
-  },
-  "5b4e1e4f77c3839a764c7143d4b87b00": {
-   "ts": 1796738400,
-   "ou": 51
-  },
-  "ba59a38c920baa3a944056d346f645ba": {
-   "ts": 1796738400,
-   "ou": 52
-  },
-  "275521b30cc4a1ffe23c19a8eb9788de": {
-   "ts": 1796746500,
-   "ou": 52
-  },
-  "85c1782488b30523109ebc391efbd6b0": {
-   "ts": 1796751900,
-   "ou": 51
-  },
-  "0e4ac9baa85b97d437b08b2f6a66e633": {
-   "ts": 1796751900,
-   "ou": 50,
-   "hp": 81
-  },
-  "c864cc38ea603d8823b22046dbe99870": {
-   "ts": 1796754600,
-   "ou": 51
-  },
-  "047640fe7214b39bb312f93e2a97df7b": {
-   "ts": 1796756400,
-   "ou": 51
-  },
-  "6d51fd9a2adeb876f4c395bee1823d66": {
-   "ts": 1796756400,
-   "ou": 50,
-   "hp": 71
-  },
-  "ceecd27a2ab38741f101f00e08929b87": {
-   "ts": 1796756400,
-   "ou": 51
-  },
-  "0abd5a11bda674eb79845b51115f85c9": {
-   "ts": 1796756400,
-   "ou": 51
-  },
-  "707781020925de4f21af1dc400a0acc4": {
-   "ts": 1796756400,
-   "ou": 50
-  },
-  "c2a308ee315ea2734a03eef04925b1b0": {
-   "ts": 1796756400,
-   "ou": 51
-  },
-  "20c8eb1de3dd1a0f4821b6fa2bc073d9": {
-   "ts": 1796756400,
-   "ou": 51
-  },
-  "7b254149312cc44f3a7bb00d93b9de60": {
-   "ts": 1796756400,
-   "ou": 50,
-   "hp": 77
-  },
-  "ae1b827eb3cfd0e40ccb0dfb8f838b3a": {
-   "ts": 1796756400,
-   "ou": 53
-  },
-  "0caf97948825217f19ff31c985270449": {
-   "ts": 1796758200,
-   "ou": 52,
-   "hp": 67
-  },
-  "efdccc2a1cc95b14be2d59c1097e90e4": {
-   "ts": 1796759100,
-   "ou": 50
-  },
-  "eb5f38fa6074b27a098b8c534dba4347": {
-   "ts": 1796759100,
-   "ou": 53
-  },
-  "cfcc80c16b9b15c3e694cf8468b177b0": {
-   "ts": 1796759100,
-   "ou": 53
-  },
-  "2015587e6e21c65fdda2bdf16ffe276b": {
-   "ts": 1796759100,
-   "ou": 53
-  },
-  "3b759854643eef665dffbb113e1cd755": {
-   "ts": 1796759100,
-   "ou": 50
-  },
-  "e3164a93436757388aeb19b97fe7a967": {
-   "ts": 1796759100,
-   "ou": 51
-  },
-  "9aeb221243f84003c1857479e76c7c09": {
-   "ts": 1796760000,
-   "ou": 50
-  },
-  "c9c3058395e023c35505d79c505f7c23": {
-   "ts": 1796760000,
-   "ou": 52,
-   "hp": 63
-  },
-  "c37eddcccf96c6e365db48d92361243e": {
-   "ts": 1796760000,
-   "ou": 50
-  },
-  "2f13c5da1a2d2a94e4ceb59feca66992": {
-   "ts": 1796760000,
-   "ou": 50
-  },
-  "87632464088d5ba058a6778feb2dc1a7": {
-   "ts": 1796760000,
-   "ou": 51,
-   "hp": 80
-  },
-  "be2b45def43d95fa2344420b4290e22c": {
-   "ts": 1796760000,
-   "ou": 52
-  },
-  "afc6d69dfe736e86d3cab235f91c2c27": {
-   "ts": 1796760000,
-   "ou": 53
-  },
-  "3bda297b51104eabf24efdd5e7760345": {
-   "ts": 1796760000,
-   "ou": 53,
-   "hp": 63
-  },
-  "2d1a4524f5a01ba0fc111de996203378": {
-   "ts": 1796760000,
-   "ou": 52
-  },
   "8742d72bd33f03a724809542a766f7d4": {
    "ts": 1796838300,
    "ou": 53
@@ -4059,6 +4556,180 @@
   "9b44608d967ca29142c356fe549387d8": {
    "ts": 1796842800,
    "ou": 53
+  },
+  "b3f4039b0bac5f0400daf22d80df8cd6": {
+   "ts": 1796905800,
+   "ou": 51
+  },
+  "23101ed4cd6c3b550acd301eae463335": {
+   "ts": 1796913900,
+   "ou": 50
+  },
+  "3c293caf5f59afaaa0c7c75137297798": {
+   "ts": 1796916600,
+   "ou": 50
+  },
+  "d115e2ef1c31b1cda93b3381fede1184": {
+   "ts": 1796923800,
+   "ou": 53
+  },
+  "29b7977e60b22e9a6f53559a55d5c4e9": {
+   "ts": 1796924700,
+   "ou": 52,
+   "hp": 66
+  },
+  "62756acb4634f1b47e135cca1ca7f96e": {
+   "ts": 1796924700,
+   "ou": 52
+  },
+  "2e5ea90c709ce99730ba75eede871274": {
+   "ts": 1796924700,
+   "ou": 52
+  },
+  "b6223a8630a2bb549b8b0b92db3a673d": {
+   "ts": 1796924700,
+   "ou": 51
+  },
+  "7a3ee787c3b9e721e3198a75f1c73f6c": {
+   "ts": 1796924700,
+   "ou": 50
+  },
+  "8db8757f07e81f9737b3023f4f23a6c7": {
+   "ts": 1796924700,
+   "ou": 53
+  },
+  "edbdd61fe8779811320eb3fccbaa7c04": {
+   "ts": 1796924700,
+   "ou": 51
+  },
+  "0a39ca511dc2a00eddcfdbdef9235655": {
+   "ts": 1796924700,
+   "ou": 50,
+   "hp": 74
+  },
+  "d53edd76832cb10e01dc73412241d3f4": {
+   "ts": 1796924700,
+   "ou": 52,
+   "hp": 61
+  },
+  "23d7ab98be2847a627ca6657665ce228": {
+   "ts": 1796924700,
+   "ou": 51,
+   "hp": 65
+  },
+  "4458dae1c0484d55d68e30a7c4a3ab2e": {
+   "ts": 1796924700,
+   "ou": 52
+  },
+  "9ed3808ef7c272c73b32dd262d26ce22": {
+   "ts": 1796924700,
+   "ou": 52,
+   "hp": 64
+  },
+  "d7f2662c36686eba478012abd04ebb5d": {
+   "ts": 1796924700,
+   "ou": 51,
+   "hp": 73
+  },
+  "161d35ff6d6df7a6b38137769b10291a": {
+   "ts": 1796924700,
+   "ou": 53,
+   "hp": 67
+  },
+  "e318db33dadbd04eb494dc55eb3b9765": {
+   "ts": 1796924700,
+   "ou": 50,
+   "hp": 81
+  },
+  "5b40390c4ab04aac6ef0c8d56c7ea3e8": {
+   "ts": 1796924700,
+   "ou": 51
+  },
+  "ff290d105ac20027e8c132d11dda88b3": {
+   "ts": 1796924700,
+   "ou": 52
+  },
+  "b7d81ec1a9b52d428c59941a59e294de": {
+   "ts": 1796924700,
+   "ou": 53
+  },
+  "53e8fe5cddc0274fa5b093aa1c31b239": {
+   "ts": 1796932800,
+   "ou": 51
+  },
+  "125a811d4892638eccd0ef01051664c9": {
+   "ts": 1796932800,
+   "ou": 52,
+   "hp": 64
+  },
+  "1d860010d70f018a5ea87b50f00d44de": {
+   "ts": 1796932800,
+   "ou": 53,
+   "hp": 84
+  },
+  "d62405187df08a62c8248b1e99618f92": {
+   "ts": 1796932800,
+   "ou": 52,
+   "hp": 75
+  },
+  "6c9201a6b009c1ef18018ccbaf9c8e58": {
+   "ts": 1796932800,
+   "ou": 50
+  },
+  "6e75fd0183488ce2a880e4f6d750f38a": {
+   "ts": 1796932800,
+   "ou": 51
+  },
+  "41c7087b2fc732932a7f4fb1fbe9c949": {
+   "ts": 1796932800,
+   "ou": 52
+  },
+  "e0e928315b7daa85f25d40219a120598": {
+   "ts": 1796932800,
+   "ou": 52,
+   "hp": 83
+  },
+  "ab3c975c1f43f7ba6b479dc06b2d2394": {
+   "ts": 1796932800,
+   "ou": 51
+  },
+  "53c0f3973337086defe6726f48f1cd98": {
+   "ts": 1796932800,
+   "ou": 50
+  },
+  "4251855bfa310239e70cc7bfd980448e": {
+   "ts": 1796932800,
+   "ou": 51,
+   "hp": 64
+  },
+  "a2614561a38a29c8859dcae8f942833f": {
+   "ts": 1796932800,
+   "ou": 52
+  },
+  "916533f9980236a56456f6d2c6fe7b83": {
+   "ts": 1796932800,
+   "ou": 52
+  },
+  "e0d66b08ece6e41c8f1ee2690db3947f": {
+   "ts": 1796932800,
+   "ou": 50
+  },
+  "01a9f8664d7b121d0754ff42b160d224": {
+   "ts": 1796932800,
+   "ou": 51,
+   "hp": 65
+  },
+  "c636bad74fdae8e9249d04dff17986f7": {
+   "ts": 1796932800,
+   "ou": 52
+  },
+  "487f146cdc481d4c4c0c0673d4d419a1": {
+   "ts": 1796932800,
+   "ou": 50
+  },
+  "dc71c589c63b5d49f80d1ebb5e37cc37": {
+   "ts": 1796932800,
+   "ou": 52
   }
  },
  "tn": {
@@ -4201,7 +4872,9 @@
   "cesena fc": "เชเซน่า เอฟซี",
   "andorra cf": "อันดอร์รา ซีเอฟ",
   "cd castellon": "ซีดี กาสเตญอน",
-  "tenerife": "เตเนริเฟ่"
+  "tenerife": "เตเนริเฟ่",
+  "al-khaleej": "อัล-คาลีจ",
+  "al-fayha": "อัล-ไฟย์ฮา"
  },
  "logos": {
   "Brentford": "https://r2.thesportsdb.com/images/media/team/badge/grv1aw1546453779.png/small",
@@ -4470,9 +5143,149 @@
   "CD Castellón": "https://r2.thesportsdb.com/images/media/team/badge/ywibjw1733456820.png/small",
   "SD Eibar": "https://r2.thesportsdb.com/images/media/team/badge/hccive1680933599.png/small",
   "Granada CF": "https://r2.thesportsdb.com/images/media/team/badge/f9iss11677472689.png/small",
-  "Tenerife": "https://r2.thesportsdb.com/images/media/team/badge/utuqys1420503958.png/small"
+  "Tenerife": "https://r2.thesportsdb.com/images/media/team/badge/utuqys1420503958.png/small",
+  "FK Borac Banja Luka": "https://r2.thesportsdb.com/images/media/team/badge/wj4g311579090126.png/small",
+  "Dinamo Zagreb": "https://r2.thesportsdb.com/images/media/team/badge/zcb6f61784988620.png/small",
+  "FC Lugano": "https://r2.thesportsdb.com/images/media/team/badge/2kh2if1567615581.png/small",
+  "Al-Riyadh": "",
+  "Al-Khaleej": "",
+  "Al-Fayha": "",
+  "Sheffield Wednesday": "https://r2.thesportsdb.com/images/media/team/badge/m3km7p1781284189.png/small"
  },
  "sent": {
+  "date": "10/12/69",
+  "steps": [
+   {
+    "n": 3,
+    "icon": "⚡",
+    "lines": [
+     {
+      "t": "00.45",
+      "x": "ยูเวนตุส -1.5",
+      "id": "0a39ca511dc2a00eddcfdbdef9235655",
+      "k": "hp"
+     },
+     {
+      "t": "03.00",
+      "x": "ฮาร์ตส์ -1",
+      "id": "01a9f8664d7b121d0754ff42b160d224",
+      "k": "hp"
+     },
+     {
+      "t": "03.00",
+      "x": "ยูนียง แซงต์ จีลัวส์ +0/0.5",
+      "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+      "k": "up"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "icon": "🔥",
+    "lines": [
+     {
+      "t": "22.30",
+      "x": "ไครัต +0/0.5",
+      "id": "3c293caf5f59afaaa0c7c75137297798",
+      "k": "up"
+     },
+     {
+      "t": "00.45",
+      "x": "ยูเวนตุส -1.5",
+      "id": "0a39ca511dc2a00eddcfdbdef9235655",
+      "k": "hp"
+     },
+     {
+      "t": "00.45",
+      "x": "อตาลันต้า -1",
+      "id": "23d7ab98be2847a627ca6657665ce228",
+      "k": "hp"
+     },
+     {
+      "t": "03.00",
+      "x": "ฮาร์ตส์ -1",
+      "id": "01a9f8664d7b121d0754ff42b160d224",
+      "k": "hp"
+     },
+     {
+      "t": "03.00",
+      "x": "ยูนียง แซงต์ จีลัวส์ +0/0.5",
+      "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+      "k": "up"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "icon": "💣",
+    "lines": [
+     {
+      "t": "22.30",
+      "x": "ไครัต +0/0.5",
+      "id": "3c293caf5f59afaaa0c7c75137297798",
+      "k": "up"
+     },
+     {
+      "t": "00.45",
+      "x": "ยูเวนตุส -1.5",
+      "id": "0a39ca511dc2a00eddcfdbdef9235655",
+      "k": "hp"
+     },
+     {
+      "t": "00.45",
+      "x": "อตาลันต้า -1",
+      "id": "23d7ab98be2847a627ca6657665ce228",
+      "k": "hp"
+     },
+     {
+      "t": "00.45",
+      "x": "ตราบซอนสปอร์ สูง 3",
+      "id": "161d35ff6d6df7a6b38137769b10291a",
+      "k": "ou"
+     },
+     {
+      "t": "03.00",
+      "x": "ฮาร์ตส์ -1",
+      "id": "01a9f8664d7b121d0754ff42b160d224",
+      "k": "hp"
+     },
+     {
+      "t": "03.00",
+      "x": "ยูนียง แซงต์ จีลัวส์ +0/0.5",
+      "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+      "k": "up"
+     },
+     {
+      "t": "03.00",
+      "x": "มเยลบี้ 0",
+      "id": "487f146cdc481d4c4c0c0673d4d419a1",
+      "k": "hp"
+     }
+    ]
+   }
+  ],
+  "star": [
+   {
+    "medal": "🥇",
+    "x": "ฮาร์ตส์ -1",
+    "id": "01a9f8664d7b121d0754ff42b160d224",
+    "k": "hp"
+   },
+   {
+    "medal": "🥈",
+    "x": "ยูเวนตุส -1.5",
+    "id": "0a39ca511dc2a00eddcfdbdef9235655",
+    "k": "hp"
+   },
+   {
+    "medal": "🥉",
+    "x": "ยูนียง แซงต์ จีลัวส์ +0/0.5",
+    "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+    "k": "up"
+   }
+  ]
+ },
+ "prev": {
   "date": "9/12/69",
   "steps": [
    {
@@ -4605,273 +5418,7 @@
    }
   ]
  },
- "prev": {
-  "date": "8/12/69",
-  "steps": [
-   {
-    "n": 3,
-    "icon": "⚡",
-    "lines": [
-     {
-      "t": "18.30",
-      "x": "Benevento -1",
-      "id": "0da97ff00aab5214a380b8f0b487e59f",
-      "k": "hp"
-     },
-     {
-      "t": "03.00",
-      "x": "โรม -1",
-      "id": "c9c3058395e023c35505d79c505f7c23",
-      "k": "hp"
-     },
-     {
-      "t": "03.00",
-      "x": "มิดเดิลสโบรช์ +0/0.5",
-      "id": "2d1a4524f5a01ba0fc111de996203378",
-      "k": "up"
-     }
-    ]
-   },
-   {
-    "n": 5,
-    "icon": "🔥",
-    "lines": [
-     {
-      "t": "18.30",
-      "x": "Benevento -1",
-      "id": "0da97ff00aab5214a380b8f0b487e59f",
-      "k": "hp"
-     },
-     {
-      "t": "02.45",
-      "x": "มิลล์วอลล์ 0",
-      "id": "3b759854643eef665dffbb113e1cd755",
-      "k": "hp"
-     },
-     {
-      "t": "02.45",
-      "x": "Swansea City ต่ำ 3",
-      "id": "eb5f38fa6074b27a098b8c534dba4347",
-      "k": "ou"
-     },
-     {
-      "t": "03.00",
-      "x": "โรม -1",
-      "id": "c9c3058395e023c35505d79c505f7c23",
-      "k": "hp"
-     },
-     {
-      "t": "03.00",
-      "x": "มิดเดิลสโบรช์ +0/0.5",
-      "id": "2d1a4524f5a01ba0fc111de996203378",
-      "k": "up"
-     }
-    ]
-   },
-   {
-    "n": 7,
-    "icon": "💣",
-    "lines": [
-     {
-      "t": "18.30",
-      "x": "Benevento -1",
-      "id": "0da97ff00aab5214a380b8f0b487e59f",
-      "k": "hp"
-     },
-     {
-      "t": "02.45",
-      "x": "มิลล์วอลล์ 0",
-      "id": "3b759854643eef665dffbb113e1cd755",
-      "k": "hp"
-     },
-     {
-      "t": "02.45",
-      "x": "Swansea City ต่ำ 3",
-      "id": "eb5f38fa6074b27a098b8c534dba4347",
-      "k": "ou"
-     },
-     {
-      "t": "02.45",
-      "x": "West Bromwich Albion ต่ำ 3/3.5",
-      "id": "cfcc80c16b9b15c3e694cf8468b177b0",
-      "k": "ou"
-     },
-     {
-      "t": "03.00",
-      "x": "โรม -1",
-      "id": "c9c3058395e023c35505d79c505f7c23",
-      "k": "hp"
-     },
-     {
-      "t": "03.00",
-      "x": "เบอร์มิงแฮม -1",
-      "id": "3bda297b51104eabf24efdd5e7760345",
-      "k": "hp"
-     },
-     {
-      "t": "03.00",
-      "x": "มิดเดิลสโบรช์ +0/0.5",
-      "id": "2d1a4524f5a01ba0fc111de996203378",
-      "k": "up"
-     }
-    ]
-   }
-  ],
-  "star": [
-   {
-    "medal": "🥇",
-    "x": "Benevento -1",
-    "id": "0da97ff00aab5214a380b8f0b487e59f",
-    "k": "hp"
-   },
-   {
-    "medal": "🥈",
-    "x": "โรม -1",
-    "id": "c9c3058395e023c35505d79c505f7c23",
-    "k": "hp"
-   },
-   {
-    "medal": "🥉",
-    "x": "มิดเดิลสโบรช์ +0/0.5",
-    "id": "2d1a4524f5a01ba0fc111de996203378",
-    "k": "up"
-   }
-  ]
- },
  "days": [
-  {
-   "date": "3/12/69",
-   "steps": [
-    {
-     "n": 3,
-     "icon": "⚡",
-     "lines": [
-      {
-       "t": "10.00",
-       "x": "ฮุสตัน ไดนาโม +0.5",
-       "id": "a6702828a0bbc145fc7bbe318f0896a5",
-       "k": "up"
-      },
-      {
-       "t": "21.45",
-       "x": "อับฮา +0.5/1",
-       "id": "b830563e091ad5d2e3799ec51202825a",
-       "k": "up"
-      },
-      {
-       "t": "03.00",
-       "x": "สเปอร์ส สูง 2.5",
-       "id": "0c1ccc010b185ada698661a21316696c",
-       "k": "ou"
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "icon": "🔥",
-     "lines": [
-      {
-       "t": "10.00",
-       "x": "ฮุสตัน ไดนาโม +0.5",
-       "id": "a6702828a0bbc145fc7bbe318f0896a5",
-       "k": "up"
-      },
-      {
-       "t": "21.45",
-       "x": "อับฮา +0.5/1",
-       "id": "b830563e091ad5d2e3799ec51202825a",
-       "k": "up"
-      },
-      {
-       "t": "01.00",
-       "x": "เรอัล อาบีลา +1",
-       "id": "ee2694d85c3e4d110f15ae68cb0a2c18",
-       "k": "up"
-      },
-      {
-       "t": "03.00",
-       "x": "สเปอร์ส สูง 2.5",
-       "id": "0c1ccc010b185ada698661a21316696c",
-       "k": "ou"
-      },
-      {
-       "t": "03.00",
-       "x": "ซาราโกซา 0",
-       "id": "5403b4481ae6ed13304f38dddf4282d1",
-       "k": "hp"
-      }
-     ]
-    },
-    {
-     "n": 7,
-     "icon": "💣",
-     "lines": [
-      {
-       "t": "10.00",
-       "x": "ฮุสตัน ไดนาโม +0.5",
-       "id": "a6702828a0bbc145fc7bbe318f0896a5",
-       "k": "up"
-      },
-      {
-       "t": "21.40",
-       "x": "อัล-ชาบับ ต่ำ 3",
-       "id": "a8ddd8ea1a2ef2bac6ca6bae934e61a9",
-       "k": "ou"
-      },
-      {
-       "t": "21.45",
-       "x": "อับฮา +0.5/1",
-       "id": "b830563e091ad5d2e3799ec51202825a",
-       "k": "up"
-      },
-      {
-       "t": "01.00",
-       "x": "เรอัล อาบีลา +1",
-       "id": "ee2694d85c3e4d110f15ae68cb0a2c18",
-       "k": "up"
-      },
-      {
-       "t": "03.00",
-       "x": "สเปอร์ส สูง 2.5",
-       "id": "0c1ccc010b185ada698661a21316696c",
-       "k": "ou"
-      },
-      {
-       "t": "03.00",
-       "x": "ซาราโกซา 0",
-       "id": "5403b4481ae6ed13304f38dddf4282d1",
-       "k": "hp"
-      },
-      {
-       "t": "03.00",
-       "x": "สุขภาพแคลิฟอร์เนีย สูง 2.5/3",
-       "id": "028b7319a04e5cdba2c60b3f2e89a1b2",
-       "k": "ou"
-      }
-     ]
-    }
-   ],
-   "star": [
-    {
-     "medal": "🥇",
-     "x": "ฮุสตัน ไดนาโม +0.5",
-     "id": "a6702828a0bbc145fc7bbe318f0896a5",
-     "k": "up"
-    },
-    {
-     "medal": "🥈",
-     "x": "สเปอร์ส สูง 2.5",
-     "id": "0c1ccc010b185ada698661a21316696c",
-     "k": "ou"
-    },
-    {
-     "medal": "🥉",
-     "x": "อับฮา +0.5/1",
-     "id": "b830563e091ad5d2e3799ec51202825a",
-     "k": "up"
-    }
-   ]
-  },
   {
    "date": "4/12/69",
    "steps": [
@@ -5501,9 +6048,147 @@
      "k": "ou"
     }
    ]
+  },
+  {
+   "date": "10/12/69",
+   "steps": [
+    {
+     "n": 3,
+     "icon": "⚡",
+     "lines": [
+      {
+       "t": "00.45",
+       "x": "ยูเวนตุส -1.5",
+       "id": "0a39ca511dc2a00eddcfdbdef9235655",
+       "k": "hp"
+      },
+      {
+       "t": "03.00",
+       "x": "ฮาร์ตส์ -1",
+       "id": "01a9f8664d7b121d0754ff42b160d224",
+       "k": "hp"
+      },
+      {
+       "t": "03.00",
+       "x": "ยูนียง แซงต์ จีลัวส์ +0/0.5",
+       "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+       "k": "up"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "icon": "🔥",
+     "lines": [
+      {
+       "t": "22.30",
+       "x": "ไครัต +0/0.5",
+       "id": "3c293caf5f59afaaa0c7c75137297798",
+       "k": "up"
+      },
+      {
+       "t": "00.45",
+       "x": "ยูเวนตุส -1.5",
+       "id": "0a39ca511dc2a00eddcfdbdef9235655",
+       "k": "hp"
+      },
+      {
+       "t": "00.45",
+       "x": "อตาลันต้า -1",
+       "id": "23d7ab98be2847a627ca6657665ce228",
+       "k": "hp"
+      },
+      {
+       "t": "03.00",
+       "x": "ฮาร์ตส์ -1",
+       "id": "01a9f8664d7b121d0754ff42b160d224",
+       "k": "hp"
+      },
+      {
+       "t": "03.00",
+       "x": "ยูนียง แซงต์ จีลัวส์ +0/0.5",
+       "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+       "k": "up"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "icon": "💣",
+     "lines": [
+      {
+       "t": "22.30",
+       "x": "ไครัต +0/0.5",
+       "id": "3c293caf5f59afaaa0c7c75137297798",
+       "k": "up"
+      },
+      {
+       "t": "00.45",
+       "x": "ยูเวนตุส -1.5",
+       "id": "0a39ca511dc2a00eddcfdbdef9235655",
+       "k": "hp"
+      },
+      {
+       "t": "00.45",
+       "x": "อตาลันต้า -1",
+       "id": "23d7ab98be2847a627ca6657665ce228",
+       "k": "hp"
+      },
+      {
+       "t": "00.45",
+       "x": "ตราบซอนสปอร์ สูง 3",
+       "id": "161d35ff6d6df7a6b38137769b10291a",
+       "k": "ou"
+      },
+      {
+       "t": "03.00",
+       "x": "ฮาร์ตส์ -1",
+       "id": "01a9f8664d7b121d0754ff42b160d224",
+       "k": "hp"
+      },
+      {
+       "t": "03.00",
+       "x": "ยูนียง แซงต์ จีลัวส์ +0/0.5",
+       "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+       "k": "up"
+      },
+      {
+       "t": "03.00",
+       "x": "มเยลบี้ 0",
+       "id": "487f146cdc481d4c4c0c0673d4d419a1",
+       "k": "hp"
+      }
+     ]
+    }
+   ],
+   "star": [
+    {
+     "medal": "🥇",
+     "x": "ฮาร์ตส์ -1",
+     "id": "01a9f8664d7b121d0754ff42b160d224",
+     "k": "hp"
+    },
+    {
+     "medal": "🥈",
+     "x": "ยูเวนตุส -1.5",
+     "id": "0a39ca511dc2a00eddcfdbdef9235655",
+     "k": "hp"
+    },
+    {
+     "medal": "🥉",
+     "x": "ยูนียง แซงต์ จีลัวส์ +0/0.5",
+     "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+     "k": "up"
+    }
+   ]
   }
  ],
  "sums": [
+  {
+   "date": "10/12/69",
+   "text": "⚽️สรุปผลบอลวันที่ 10/12/69⚽️\n\n⚡ สเต็ป 3\n⏰00.45 ยูเวนตุส -1.5⏳\n⏰03.00 ฮาร์ตส์ -1⏳\n⏰03.00 ยูนียง แซงต์ จีลัวส์ +0/0.5⏳\n————————————\n🔥 สเต็ป 5\n⏰22.30 ไครัต +0/0.5⏳\n⏰00.45 ยูเวนตุส -1.5⏳\n⏰00.45 อตาลันต้า -1⏳\n⏰03.00 ฮาร์ตส์ -1⏳\n⏰03.00 ยูนียง แซงต์ จีลัวส์ +0/0.5⏳\n————————————\n💣 สเต็ป 7\n⏰22.30 ไครัต +0/0.5⏳\n⏰00.45 ยูเวนตุส -1.5⏳\n⏰00.45 อตาลันต้า -1⏳\n⏰00.45 ตราบซอนสปอร์ สูง 3⏳\n⏰03.00 ฮาร์ตส์ -1⏳\n⏰03.00 ยูนียง แซงต์ จีลัวส์ +0/0.5⏳\n⏰03.00 มเยลบี้ 0⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 ฮาร์ตส์ -1⏳\n🥈 ยูเวนตุส -1.5⏳\n🥉 ยูนียง แซงต์ จีลัวส์ +0/0.5⏳",
+   "pending": 18
+  },
   {
    "date": "9/12/69",
    "text": "⚽️สรุปผลบอลวันที่ 9/12/69⚽️\n\n⚡ สเต็ป 3\n⏰00.45 เรอัล เบติส สูง 3❌\n⏰02.00 อาเรซโซ +0/0.5✅\n⏰02.00 เอมโปลี 0⏳\n————————————\n🔥 สเต็ป 5\n⏰00.45 เรอัล เบติส สูง 3❌\n⏰00.45 ชัคตาร์ โดเนตสก์ -0.5/1✅\n⏰02.00 อาเรซโซ +0/0.5✅\n⏰02.00 เอมโปลี 0⏳\n⏰02.00 ปาแลร์โม่ -0.5⏳\n————————————\n💣 สเต็ป 7\n⏰00.45 เรอัล เบติส สูง 3❌\n⏰00.45 ชัคตาร์ โดเนตสก์ -0.5/1✅\n⏰02.00 อาเรซโซ +0/0.5✅\n⏰02.00 เอมโปลี 0⏳\n⏰02.00 ปาแลร์โม่ -0.5⏳\n⏰02.00 คาตันซาโร ต่ำ 2.5✅\n⏰02.45 เพรสตัน +0/0.5⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 อาเรซโซ +0/0.5✅\n🥈 เอมโปลี 0⏳\n🥉 เรอัล เบติส สูง 3❌",
@@ -5511,18 +6196,18 @@
   },
   {
    "date": "8/12/69",
-   "text": "⚽️สรุปผลบอลวันที่ 8/12/69⚽️\n\n⚡ สเต็ป 3\n⏰18.30 Benevento -1✅\n⏰03.00 โรม -1❌\n⏰03.00 มิดเดิลสโบรช์ +0/0.5✅\n————————————\n🔥 สเต็ป 5\n⏰18.30 Benevento -1✅\n⏰02.45 มิลล์วอลล์ 0➗\n⏰02.45 Swansea City ต่ำ 3✅\n⏰03.00 โรม -1❌\n⏰03.00 มิดเดิลสโบรช์ +0/0.5✅\n————————————\n💣 สเต็ป 7\n⏰18.30 Benevento -1✅\n⏰02.45 มิลล์วอลล์ 0➗\n⏰02.45 Swansea City ต่ำ 3✅\n⏰02.45 West Bromwich Albion ต่ำ 3/3.5✅\n⏰03.00 โรม -1❌\n⏰03.00 เบอร์มิงแฮม -1❌\n⏰03.00 มิดเดิลสโบรช์ +0/0.5✅\n————————————\n⭐ ตัวเน้นสุด\n🥇 Benevento -1✅\n🥈 โรม -1❌\n🥉 มิดเดิลสโบรช์ +0/0.5✅",
-   "pending": 0
+   "text": "⚽️สรุปผลบอลวันที่ 8/12/69⚽️\n\n⚡ สเต็ป 3\n⏰18.30 Benevento -1⏳\n⏰03.00 โรม -1❌\n⏰03.00 มิดเดิลสโบรช์ +0/0.5✅\n————————————\n🔥 สเต็ป 5\n⏰18.30 Benevento -1⏳\n⏰02.45 มิลล์วอลล์ 0➗\n⏰02.45 Swansea City ต่ำ 3✅\n⏰03.00 โรม -1❌\n⏰03.00 มิดเดิลสโบรช์ +0/0.5✅\n————————————\n💣 สเต็ป 7\n⏰18.30 Benevento -1⏳\n⏰02.45 มิลล์วอลล์ 0➗\n⏰02.45 Swansea City ต่ำ 3✅\n⏰02.45 West Bromwich Albion ต่ำ 3/3.5✅\n⏰03.00 โรม -1❌\n⏰03.00 เบอร์มิงแฮม -1❌\n⏰03.00 มิดเดิลสโบรช์ +0/0.5✅\n————————————\n⭐ ตัวเน้นสุด\n🥇 Benevento -1⏳\n🥈 โรม -1❌\n🥉 มิดเดิลสโบรช์ +0/0.5✅",
+   "pending": 4
   },
   {
    "date": "7/12/69",
-   "text": "⚽️สรุปผลบอลวันที่ 7/12/69⚽️\n\n⚡ สเต็ป 3\n⏰00.00 Kasimpasa SK ต่ำ 2.5/3❌\n⏰00.30 เวเนเซีย สูง 2.5✅\n⏰03.00 เซบีย่า -1✅\n————————————\n⭐ ตัวเน้นสุด\n🥇 เซบีย่า -1✅\n🥈 Kasimpasa SK ต่ำ 2.5/3❌\n🥉 เวเนเซีย สูง 2.5✅",
-   "pending": 0
+   "text": "⚽️สรุปผลบอลวันที่ 7/12/69⚽️\n\n⚡ สเต็ป 3\n⏰00.00 Kasimpasa SK ต่ำ 2.5/3⏳\n⏰00.30 เวเนเซีย สูง 2.5⏳\n⏰03.00 เซบีย่า -1⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 เซบีย่า -1⏳\n🥈 Kasimpasa SK ต่ำ 2.5/3⏳\n🥉 เวเนเซีย สูง 2.5⏳",
+   "pending": 6
   },
   {
    "date": "6/12/69",
-   "text": "⚽️สรุปผลบอลวันที่ 6/12/69⚽️\n\n⚡ สเต็ป 3\n⏰18.30 เจนัว ต่ำ 2/2.5❌\n⏰21.30 ดอร์ทมุนด์ -0.5✅\n⏰00.00 ยูเวนตุส -1✅\n————————————\n🔥 สเต็ป 5\n⏰18.30 เจนัว ต่ำ 2/2.5❌\n⏰21.00 ลาซิโอ สูง 3❌\n⏰21.00 ฟูแล่ม +0/0.5✅\n⏰21.30 ดอร์ทมุนด์ -0.5✅\n⏰00.00 ยูเวนตุส -1✅\n————————————\n💣 สเต็ป 7\n⏰18.30 เจนัว ต่ำ 2/2.5❌\n⏰21.00 ลาซิโอ สูง 3❌\n⏰21.00 ฟูแล่ม +0/0.5✅\n⏰21.00 ซันเดอร์แลนด์ +0.5/1✅\n⏰21.30 ดอร์ทมุนด์ -0.5✅\n⏰00.00 ยูเวนตุส -1✅\n⏰02.45 เอซี มิลาน -1.5/2❌\n————————————\n⭐ ตัวเน้นสุด\n🥇 ดอร์ทมุนด์ -0.5✅\n🥈 ยูเวนตุส -1✅\n🥉 เจนัว ต่ำ 2/2.5❌",
-   "pending": 0
+   "text": "⚽️สรุปผลบอลวันที่ 6/12/69⚽️\n\n⚡ สเต็ป 3\n⏰18.30 เจนัว ต่ำ 2/2.5⏳\n⏰21.30 ดอร์ทมุนด์ -0.5⏳\n⏰00.00 ยูเวนตุส -1⏳\n————————————\n🔥 สเต็ป 5\n⏰18.30 เจนัว ต่ำ 2/2.5⏳\n⏰21.00 ลาซิโอ สูง 3⏳\n⏰21.00 ฟูแล่ม +0/0.5⏳\n⏰21.30 ดอร์ทมุนด์ -0.5⏳\n⏰00.00 ยูเวนตุส -1⏳\n————————————\n💣 สเต็ป 7\n⏰18.30 เจนัว ต่ำ 2/2.5⏳\n⏰21.00 ลาซิโอ สูง 3⏳\n⏰21.00 ฟูแล่ม +0/0.5⏳\n⏰21.00 ซันเดอร์แลนด์ +0.5/1⏳\n⏰21.30 ดอร์ทมุนด์ -0.5⏳\n⏰00.00 ยูเวนตุส -1⏳\n⏰02.45 เอซี มิลาน -1.5/2⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 ดอร์ทมุนด์ -0.5⏳\n🥈 ยูเวนตุส -1⏳\n🥉 เจนัว ต่ำ 2/2.5⏳",
+   "pending": 18
   },
   {
    "date": "5/12/69",
@@ -5533,11 +6218,6 @@
    "date": "4/12/69",
    "text": "⚽️สรุปผลบอลวันที่ 4/12/69⚽️\n\n⚡ สเต็ป 3\n⏰02.30 บาเยิร์น ต่ำ 4/4.5⏳\n⏰02.45 เปแอสเช สูง 3/3.5⏳\n⏰03.00 อาลาเบส สูง 2/2.5⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 เปแอสเช สูง 3/3.5⏳\n🥈 บาเยิร์น ต่ำ 4/4.5⏳\n🥉 อาลาเบส สูง 2/2.5⏳",
    "pending": 6
-  },
-  {
-   "date": "3/12/69",
-   "text": "⚽️สรุปผลบอลวันที่ 3/12/69⚽️\n\n⚡ สเต็ป 3\n⏰10.00 ฮุสตัน ไดนาโม +0.5⏳\n⏰21.45 อับฮา +0.5/1⏳\n⏰03.00 สเปอร์ส สูง 2.5⏳\n————————————\n🔥 สเต็ป 5\n⏰10.00 ฮุสตัน ไดนาโม +0.5⏳\n⏰21.45 อับฮา +0.5/1⏳\n⏰01.00 เรอัล อาบีลา +1⏳\n⏰03.00 สเปอร์ส สูง 2.5⏳\n⏰03.00 ซาราโกซา 0⏳\n————————————\n💣 สเต็ป 7\n⏰10.00 ฮุสตัน ไดนาโม +0.5⏳\n⏰21.40 อัล-ชาบับ ต่ำ 3⏳\n⏰21.45 อับฮา +0.5/1⏳\n⏰01.00 เรอัล อาบีลา +1⏳\n⏰03.00 สเปอร์ส สูง 2.5⏳\n⏰03.00 ซาราโกซา 0⏳\n⏰03.00 สุขภาพแคลิฟอร์เนีย สูง 2.5/3⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 ฮุสตัน ไดนาโม +0.5⏳\n🥈 สเปอร์ส สูง 2.5⏳\n🥉 อับฮา +0.5/1⏳",
-   "pending": 18
   }
  ],
  "summary": {
@@ -5547,10 +6227,10 @@
  },
  "summary_sent": null,
  "diag": {
-  "espn": "42/46",
-  "espn_events": 43,
-  "t": 1796865638,
-  "mode": "settle",
+  "espn": "0/4",
+  "espn_events": 48,
+  "t": 1796880118,
+  "mode": "full",
   "event": "workflow_dispatch"
  }
 }
