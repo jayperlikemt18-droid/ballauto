@@ -1,6 +1,6 @@
 {
- "ts": 1796952094,
- "updated": "ศุกร์ 11/12 08:21 น.",
+ "ts": 1796966496,
+ "updated": "ศุกร์ 11/12 12:21 น.",
  "date": "11/12/69",
  "matches": [
   {
@@ -76,7 +76,7 @@
    "ou": {
     "lab": "สูง 3",
     "line": "3",
-    "pct": 54,
+    "pct": 52,
     "weak": true,
     "s": "over",
     "x": 3.0
@@ -84,8 +84,8 @@
    "hp": null,
    "pr": {
     "h": 31,
-    "d": 25,
-    "a": 44
+    "d": 26,
+    "a": 43
    },
    "lean": {
     "lab": "Frosinone -0/0.5",
@@ -134,7 +134,7 @@
    },
    "hp": null,
    "pr": {
-    "h": 24,
+    "h": 23,
     "d": 25,
     "a": 51
    },
@@ -178,7 +178,7 @@
    "ou": {
     "lab": "ต่ำ 2.5",
     "line": "2.5",
-    "pct": 51,
+    "pct": 50,
     "weak": true,
     "s": "under",
     "x": 2.5
@@ -206,45 +206,60 @@
     "2.5"
    ],
    "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_efl_champ",
+   "id": "b33fa812848bb6e14c4524862fbeb6c0",
+   "t": "03:00",
+   "d": "ศุกร์",
+   "ts": 1797019200,
+   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "lg": "แชมเปี้ยนชิป อังกฤษ",
+   "rk": 8,
+   "h": {
+    "n": "Bolton Wanderers",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/yvxxrv1448808301.png/small"
+   },
+   "a": {
+    "n": "Wrexham AFC",
+    "l": ""
+   },
+   "hc": "เสมอ",
+   "ou": {
+    "lab": "ต่ำ 2.5",
+    "line": "2.5",
+    "pct": 52,
+    "weak": true,
+    "s": "under",
+    "x": 2.5
+   },
+   "hp": null,
+   "pr": {
+    "h": 35,
+    "d": 28,
+    "a": 37
+   },
+   "lean": {
+    "lab": "Wrexham AFC 0",
+    "pct": 51,
+    "side": "away",
+    "h": -0.0,
+    "team": "Wrexham AFC",
+    "line": "0",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "เสมอ"
+   ],
+   "ous": [
+    "2.5"
+   ],
+   "nopick": true
   }
  ],
  "history": [
-  {
-   "id": "3bda297b51104eabf24efdd5e7760345",
-   "ts": 1796760000,
-   "d": "09/12",
-   "hn": "Birmingham City",
-   "an": "Watford",
-   "lg": "แชมเปี้ยนชิป อังกฤษ",
-   "sp": "soccer_efl_champ",
-   "res": -1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 53,
-   "gh": 3,
-   "ga": 3
-  },
-  {
-   "id": "3bda297b51104eabf24efdd5e7760345",
-   "ts": 1796760000,
-   "d": "09/12",
-   "hn": "Birmingham City",
-   "an": "Watford",
-   "lg": "แชมเปี้ยนชิป อังกฤษ",
-   "sp": "soccer_efl_champ",
-   "res": -1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -1.0,
-   "team": "Birmingham City",
-   "giver": true,
-   "lt": "1",
-   "pct": 63,
-   "gh": 3,
-   "ga": 3
-  },
   {
    "id": "87632464088d5ba058a6778feb2dc1a7",
    "ts": 1796760000,
@@ -2810,7 +2825,7 @@
    "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 54
+   "pct": 52
   },
   {
    "id": "1b63a3566be0565c98f62582f98a34e3",
@@ -2874,7 +2889,7 @@
    "s": "under",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "47bfe91f9fbf172b58a05ba2416f2f32",
@@ -2891,6 +2906,38 @@
    "team": "Elche CF",
    "giver": false,
    "lt": "0.5",
+   "pct": 51
+  },
+  {
+   "id": "b33fa812848bb6e14c4524862fbeb6c0",
+   "ts": 1797019200,
+   "d": "12/12",
+   "hn": "Bolton Wanderers",
+   "an": "Wrexham AFC",
+   "lg": "แชมเปี้ยนชิป อังกฤษ",
+   "sp": "soccer_efl_champ",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 2.5,
+   "lt": "2.5",
+   "pct": 52
+  },
+  {
+   "id": "b33fa812848bb6e14c4524862fbeb6c0",
+   "ts": 1797019200,
+   "d": "12/12",
+   "hn": "Bolton Wanderers",
+   "an": "Wrexham AFC",
+   "lg": "แชมเปี้ยนชิป อังกฤษ",
+   "sp": "soccer_efl_champ",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -0.0,
+   "team": "Wrexham AFC",
+   "giver": false,
+   "lt": "0",
    "pct": 51
   }
  ],
@@ -3085,6 +3132,10 @@
   "47bfe91f9fbf172b58a05ba2416f2f32": {
    "ts": 1797019200,
    "ou": 51
+  },
+  "b33fa812848bb6e14c4524862fbeb6c0": {
+   "ts": 1797019200,
+   "ou": 52
   }
  },
  "tn": {
@@ -4472,8 +4523,8 @@
   },
   {
    "date": "8/12/69",
-   "text": "⚽️สรุปผลบอลวันที่ 8/12/69⚽️\n\n⚡ สเต็ป 3\n⏰18.30 Benevento -1⏳\n⏰03.00 โรม -1⏳\n⏰03.00 มิดเดิลสโบรช์ +0/0.5✅\n————————————\n🔥 สเต็ป 5\n⏰18.30 Benevento -1⏳\n⏰02.45 มิลล์วอลล์ 0⏳\n⏰02.45 Swansea City ต่ำ 3⏳\n⏰03.00 โรม -1⏳\n⏰03.00 มิดเดิลสโบรช์ +0/0.5✅\n————————————\n💣 สเต็ป 7\n⏰18.30 Benevento -1⏳\n⏰02.45 มิลล์วอลล์ 0⏳\n⏰02.45 Swansea City ต่ำ 3⏳\n⏰02.45 West Bromwich Albion ต่ำ 3/3.5⏳\n⏰03.00 โรม -1⏳\n⏰03.00 เบอร์มิงแฮม -1❌\n⏰03.00 มิดเดิลสโบรช์ +0/0.5✅\n————————————\n⭐ ตัวเน้นสุด\n🥇 Benevento -1⏳\n🥈 โรม -1⏳\n🥉 มิดเดิลสโบรช์ +0/0.5✅",
-   "pending": 13
+   "text": "⚽️สรุปผลบอลวันที่ 8/12/69⚽️\n\n⚡ สเต็ป 3\n⏰18.30 Benevento -1⏳\n⏰03.00 โรม -1⏳\n⏰03.00 มิดเดิลสโบรช์ +0/0.5✅\n————————————\n🔥 สเต็ป 5\n⏰18.30 Benevento -1⏳\n⏰02.45 มิลล์วอลล์ 0⏳\n⏰02.45 Swansea City ต่ำ 3⏳\n⏰03.00 โรม -1⏳\n⏰03.00 มิดเดิลสโบรช์ +0/0.5✅\n————————————\n💣 สเต็ป 7\n⏰18.30 Benevento -1⏳\n⏰02.45 มิลล์วอลล์ 0⏳\n⏰02.45 Swansea City ต่ำ 3⏳\n⏰02.45 West Bromwich Albion ต่ำ 3/3.5⏳\n⏰03.00 โรม -1⏳\n⏰03.00 เบอร์มิงแฮม -1⏳\n⏰03.00 มิดเดิลสโบรช์ +0/0.5✅\n————————————\n⭐ ตัวเน้นสุด\n🥇 Benevento -1⏳\n🥈 โรม -1⏳\n🥉 มิดเดิลสโบรช์ +0/0.5✅",
+   "pending": 14
   },
   {
    "date": "7/12/69",
@@ -4498,9 +4549,7 @@
  },
  "summary_sent": null,
  "diag": {
-  "espn": "66/80",
-  "espn_events": 48,
-  "t": 1796952094,
+  "t": 1796966496,
   "mode": "full",
   "event": "workflow_dispatch"
  }
