@@ -1,6 +1,6 @@
 {
- "ts": 1796966496,
- "updated": "ศุกร์ 11/12 12:21 น.",
+ "ts": 1797001457,
+ "updated": "ศุกร์ 11/12 22:04 น.",
  "date": "11/12/69",
  "matches": [
   {
@@ -23,11 +23,11 @@
    },
    "hc": "Hamburger SV ต่อ 0/0.5",
    "ou": {
-    "lab": "ต่ำ 2.5/3",
+    "lab": "สูง 2.5/3",
     "line": "2.5/3",
-    "pct": 52,
+    "pct": 51,
     "weak": true,
-    "s": "under",
+    "s": "over",
     "x": 2.75
    },
    "hp": null,
@@ -76,7 +76,7 @@
    "ou": {
     "lab": "สูง 3",
     "line": "3",
-    "pct": 52,
+    "pct": 50,
     "weak": true,
     "s": "over",
     "x": 3.0
@@ -85,16 +85,16 @@
    "pr": {
     "h": 31,
     "d": 26,
-    "a": 43
+    "a": 42
    },
    "lean": {
-    "lab": "Frosinone -0/0.5",
+    "lab": "Udinese +0/0.5",
     "pct": 50,
-    "side": "away",
-    "h": -0.25,
-    "team": "Frosinone",
+    "side": "home",
+    "h": 0.25,
+    "team": "Udinese",
     "line": "0/0.5",
-    "giver": true
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -127,7 +127,7 @@
    "ou": {
     "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
-    "pct": 51,
+    "pct": 52,
     "weak": true,
     "s": "under",
     "x": 2.75
@@ -136,11 +136,11 @@
    "pr": {
     "h": 23,
     "d": 25,
-    "a": 51
+    "a": 52
    },
    "lean": {
     "lab": "Toulouse -0.5",
-    "pct": 52,
+    "pct": 51,
     "side": "away",
     "h": -0.5,
     "team": "Toulouse",
@@ -178,7 +178,7 @@
    "ou": {
     "lab": "ต่ำ 2.5",
     "line": "2.5",
-    "pct": 50,
+    "pct": 51,
     "weak": true,
     "s": "under",
     "x": 2.5
@@ -227,18 +227,18 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "ต่ำ 2.5",
-    "line": "2.5",
-    "pct": 52,
+    "lab": "ต่ำ 2/2.5",
+    "line": "2/2.5",
+    "pct": 51,
     "weak": true,
     "s": "under",
-    "x": 2.5
+    "x": 2.25
    },
    "hp": null,
    "pr": {
     "h": 35,
-    "d": 28,
-    "a": 37
+    "d": 30,
+    "a": 35
    },
    "lean": {
     "lab": "Wrexham AFC 0",
@@ -2790,10 +2790,10 @@
    "sp": "soccer_germany_bundesliga",
    "res": null,
    "k": "ou",
-   "s": "under",
+   "s": "over",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "dd58d91fd38ea068041fc37be366c5eb",
@@ -2825,7 +2825,7 @@
    "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 52
+   "pct": 50
   },
   {
    "id": "1b63a3566be0565c98f62582f98a34e3",
@@ -2836,11 +2836,11 @@
    "lg": "เซเรีย อา อิตาลี",
    "sp": "soccer_italy_serie_a",
    "res": null,
-   "k": "hp",
-   "side": "away",
-   "h": -0.25,
-   "team": "Frosinone",
-   "giver": true,
+   "k": "up",
+   "side": "home",
+   "h": 0.25,
+   "team": "Udinese",
+   "giver": false,
    "lt": "0/0.5",
    "pct": 50
   },
@@ -2857,7 +2857,7 @@
    "s": "under",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "04006bf5491b1c28063fcc8f2dfeda90",
@@ -2874,7 +2874,7 @@
    "team": "Toulouse",
    "giver": true,
    "lt": "0.5",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "47bfe91f9fbf172b58a05ba2416f2f32",
@@ -2889,7 +2889,7 @@
    "s": "under",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "47bfe91f9fbf172b58a05ba2416f2f32",
@@ -2919,9 +2919,9 @@
    "res": null,
    "k": "ou",
    "s": "under",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 52
+   "x": 2.25,
+   "lt": "2/2.5",
+   "pct": 51
   },
   {
    "id": "b33fa812848bb6e14c4524862fbeb6c0",
@@ -2942,14 +2942,6 @@
   }
  ],
  "snap": {
-  "b3f4039b0bac5f0400daf22d80df8cd6": {
-   "ts": 1796905800,
-   "ou": 51
-  },
-  "23101ed4cd6c3b550acd301eae463335": {
-   "ts": 1796913900,
-   "ou": 50
-  },
   "3c293caf5f59afaaa0c7c75137297798": {
    "ts": 1796916600,
    "ou": 50
@@ -3280,7 +3272,8 @@
   "cd castellon": "ซีดี กาสเตญอน",
   "tenerife": "เตเนริเฟ่",
   "al-khaleej": "อัล-คาลีจ",
-  "al-fayha": "อัล-ไฟย์ฮา"
+  "al-fayha": "อัล-ไฟย์ฮา",
+  "wrexham afc": "เร็กซ์แฮม เอเอฟซี"
  },
  "logos": {
   "Brentford": "https://r2.thesportsdb.com/images/media/team/badge/grv1aw1546453779.png/small",
@@ -4549,8 +4542,8 @@
  },
  "summary_sent": null,
  "diag": {
-  "t": 1796966496,
+  "t": 1797001457,
   "mode": "full",
-  "event": "workflow_dispatch"
+  "event": "schedule"
  }
 }
