@@ -176,7 +176,8 @@ textarea { width: 100%; min-height: 200px; background: var(--tile); color: var(-
     var ms = D.matches.filter(function (m) { return (!F.lg || m.lg === F.lg) && (!F.only || best(m) || SEL[key(m)] === 1); });
     if (F.only) ms = ms.slice().sort(function (a, b) { return (big(a) - big(b)) || (((best(b) || manual(b) || { pct: 0 }).pct) - ((best(a) || manual(a) || { pct: 0 }).pct)); }).slice(0, 7);
     D.matches.forEach(function (m) { m.pk = pkOf(m); });
-    list.innerHTML = ms.length ? cards(ms) : '<p class="note">ตอนนี้ยังไม่มีคู่เด็ด ลองกด "ทุกคู่"</p>';
+    if (stale()) ms = [];
+    list.innerHTML = ms.length ? cards(ms) : '<p class="note">' + (stale() ? 'ยังไม่มีชุดของวันที่ ' + fdToday() + ' รอระบบคัดคู่รอบ 08.20 / 12.20' : 'ตอนนี้ยังไม่มีคู่เด็ด ลองกด "ทุกคู่"') + '</p>';
     Array.prototype.forEach.call(document.getElementById("chips").children, function (c) { c.classList.toggle("on", c.getAttribute("data-k") === (F.only ? "only" : (F.lg || "all"))); });
   }
   function sel(picks, n) {
@@ -184,7 +185,13 @@ textarea { width: 100%; min-height: 200px; background: var(--tile); color: var(-
     picks.forEach(function (m) { var k = m.pk.k; if (chosen.length < n && (cnt[k] || 0) < cap) { chosen.push(m); cnt[k] = (cnt[k] || 0) + 1; } else rest.push(m); });
     return chosen.concat(rest).slice(0, n);
   }
+  function stale() { return !!(D && D.date && D.date !== fdToday()); }
   function recompute() {
+    if (stale()) {
+      OUT = null; text = ""; ta.value = "ยังไม่มีชุดของวันที่ " + fdToday() + "\nระบบจะคัดคู่ให้เองรอบ 08.20 หรือ 12.20\n(ชุดเก่าของวันที่ " + D.date + " ซ่อนไว้ กันสับสน)";
+      document.getElementById("steps").innerHTML = '<div class="row"><span class="off">รอรอบคัดคู่ของวันนี้</span></div>';
+      return;
+    }
     D.matches.forEach(function (m) { m.pk = pkOf(m); });
     var picks = D.matches.filter(function (m) { return !!m.pk; }).sort(function (a, b) { return (big(a) - big(b)) || (b.pk.pct - a.pk.pct); });
     var rows = "", out = ["⚽️บอลวันที่ " + D.date + "⚽️", ""];
