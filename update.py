@@ -722,6 +722,9 @@ def _swap(m, t):
     return t.replace(m["h"]["n"], tn(m["h"]["n"])).replace(m["a"]["n"], tn(m["a"]["n"]))
 
 
+PARAMS = {}
+
+
 def best_pick(m):
     """ตรงกับหน้าเว็บ: เทียบที่โอกาสผ่านราคาจริง ต่อรอง(-) / รอง(+) / สูง-ต่ำ"""
     cs = []
@@ -729,10 +732,13 @@ def best_pick(m):
     if ou and ou["pct"] >= 52:
         g = m["hc"].split(" ต่อ ")[0] if m.get("hc") and " ต่อ " in m["hc"] else m["h"]["n"]
         cs.append((ou["pct"], "%s %s" % (tn(g), ou["lab"]), "ou"))
+        PARAMS[(m["id"], "ou")] = {"s": ou["s"], "x": ou["x"]}
     if hp:
         cs.append((hp["cp"] if hp.get("cp") is not None else hp["pct"], _swap(m, hp["lab"]), "hp"))
+        PARAMS[(m["id"], "hp")] = {"side": hp["side"], "h": hp["h"]}
     elif ln and ln["pct"] >= 52:
         cs.append((ln["pct"], _swap(m, ln["lab"]), "up" if ln["h"] > 0 else "hp"))
+        PARAMS[(m["id"], "up" if ln["h"] > 0 else "hp")] = {"side": ln["side"], "h": ln["h"]}
     r = None
     for c in cs:
         if r is None or c[0] > r[0]:
@@ -768,14 +774,14 @@ def build_message(data):
         lines = []
         for _, m, txt, _k in sorted(select(picks, n), key=lambda x: x[1]["ts"]):
             out.append("⏰%s %s" % (m["t"].replace(":", "."), txt))
-            lines.append({"t": m["t"].replace(":", "."), "x": txt, "id": m["id"], "k": _k})
+            lines.append({"t": m["t"].replace(":", "."), "x": txt, "id": m["id"], "k": _k, "p": PARAMS.get((m["id"], _k))})
         st["steps"].append({"n": n, "icon": icon, "lines": lines})
         out.append("————————————")
     if picks:
         out.append("⭐ ตัวเน้นสุด")
         for medal, (_, m, txt, _k) in zip("🥇🥈🥉", select(picks, 3)):
             out.append("%s %s" % (medal, txt))
-            st["star"].append({"medal": medal, "x": txt, "id": m["id"], "k": _k})
+            st["star"].append({"medal": medal, "x": txt, "id": m["id"], "k": _k, "p": PARAMS.get((m["id"], _k))})
         out.append("")
     build_message.struct = st
     return "\n".join(out).rstrip(), len(picks)
@@ -795,10 +801,18 @@ def _mark(r):
 def summary_message(sent, history):
     """สรุปผลของข้อความที่แจกไป หน้าตาเหมือนเดิม แต่ใส่ ✅❌➗ ต่อท้ายแต่ละคู่ (⏳ = ยังไม่มีผล)"""
     res = {(e["id"], e.get("k")): e.get("res") for e in history}
+    ent = {(e["id"], e.get("k")): e for e in history}
     pend = [0]
 
     def mk(l):
         r = res.get((l["id"], l["k"]))
+        p, e = l.get("p"), ent.get((l["id"], l["k"]))
+        # ตัดสินจากราคาที่แจกจริง (ไม่ใช่ราคาที่บันทึกตอนเห็นคู่ครั้งแรก ซึ่งอาจต่างกันเมื่อราคาขยับ)
+        if p and e and e.get("gh") is not None and e.get("ga") is not None:
+            if "s" in p:
+                r = res_total(e["gh"] + e["ga"], p["s"], p["x"])
+            else:
+                r = res_hc((e["gh"] - e["ga"]) if p["side"] == "home" else (e["ga"] - e["gh"]), p["h"])
         if r is None:
             pend[0] += 1
             return "⏳"
