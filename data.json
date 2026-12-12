@@ -1,8 +1,59 @@
 {
- "ts": 1797038495,
- "updated": "เสาร์ 12/12 08:21 น.",
+ "ts": 1797052884,
+ "updated": "เสาร์ 12/12 12:21 น.",
  "date": "12/12/69",
  "matches": [
+  {
+   "v": 5,
+   "sp": "soccer_spain_la_liga",
+   "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+   "t": "20:00",
+   "d": "เสาร์",
+   "ts": 1797080400,
+   "flag": "🇪🇸",
+   "lg": "ลาลีกา สเปน",
+   "rk": 4,
+   "h": {
+    "n": "Levante",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/xwtxsx1473503739.png/small"
+   },
+   "a": {
+    "n": "Alavés",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/0aaifo1734673843.png/small"
+   },
+   "hc": "เสมอ",
+   "ou": {
+    "lab": "ต่ำ 2.5/3",
+    "line": "2.5/3",
+    "pct": 52,
+    "weak": true,
+    "s": "under",
+    "x": 2.75
+   },
+   "hp": null,
+   "pr": {
+    "h": 34,
+    "d": 28,
+    "a": 38
+   },
+   "lean": {
+    "lab": "Alavés 0",
+    "pct": 52,
+    "side": "away",
+    "h": -0.0,
+    "team": "Alavés",
+    "line": "0",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "เสมอ"
+   ],
+   "ous": [
+    "2.75"
+   ],
+   "nopick": true
+  },
   {
    "v": 5,
    "sp": "soccer_italy_serie_a",
@@ -25,7 +76,7 @@
    "ou": {
     "lab": "สูง 2/2.5",
     "line": "2/2.5",
-    "pct": 52,
+    "pct": 51,
     "weak": true,
     "s": "over",
     "x": 2.25
@@ -53,65 +104,6 @@
     "2.25"
    ],
    "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_germany_bundesliga",
-   "id": "86f732609723b7b8d7aceda97a57073f",
-   "t": "21:30",
-   "d": "เสาร์",
-   "ts": 1797085800,
-   "flag": "🇩🇪",
-   "lg": "บุนเดสลีกา เยอรมัน",
-   "rk": 1,
-   "h": {
-    "n": "VfB Stuttgart",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/yppyux1473454085.png/small"
-   },
-   "a": {
-    "n": "Union Berlin",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/q0o5001599679795.png/small"
-   },
-   "hc": "VfB Stuttgart ต่อ 1.5",
-   "ou": {
-    "lab": "ต่ำ 3.5",
-    "line": "3.5",
-    "pct": 51,
-    "weak": true,
-    "s": "under",
-    "x": 3.5
-   },
-   "hp": {
-    "lab": "VfB Stuttgart -1/1.5",
-    "pct": 67,
-    "cp": 51,
-    "team": "VfB Stuttgart",
-    "giver": true,
-    "lt": "1/1.5",
-    "side": "home",
-    "h": -1.25
-   },
-   "pr": {
-    "h": 67,
-    "d": 18,
-    "a": 15
-   },
-   "lean": {
-    "lab": "VfB Stuttgart -1/1.5",
-    "pct": 51,
-    "side": "home",
-    "h": -1.25,
-    "team": "VfB Stuttgart",
-    "line": "1/1.5",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "1.5"
-   ],
-   "ous": [
-    "3.5"
-   ]
   },
   {
    "v": 5,
@@ -170,7 +162,68 @@
    ],
    "ous": [
     "3.5"
-   ]
+   ],
+   "lock": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_germany_bundesliga",
+   "id": "86f732609723b7b8d7aceda97a57073f",
+   "t": "21:30",
+   "d": "เสาร์",
+   "ts": 1797085800,
+   "flag": "🇩🇪",
+   "lg": "บุนเดสลีกา เยอรมัน",
+   "rk": 1,
+   "h": {
+    "n": "VfB Stuttgart",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/yppyux1473454085.png/small"
+   },
+   "a": {
+    "n": "Union Berlin",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/q0o5001599679795.png/small"
+   },
+   "hc": "VfB Stuttgart ต่อ 1.5",
+   "ou": {
+    "lab": "ต่ำ 3.5",
+    "line": "3.5",
+    "pct": 51,
+    "weak": true,
+    "s": "under",
+    "x": 3.5
+   },
+   "hp": {
+    "lab": "VfB Stuttgart -1/1.5",
+    "pct": 67,
+    "cp": 51,
+    "team": "VfB Stuttgart",
+    "giver": true,
+    "lt": "1/1.5",
+    "side": "home",
+    "h": -1.25
+   },
+   "pr": {
+    "h": 67,
+    "d": 18,
+    "a": 15
+   },
+   "lean": {
+    "lab": "VfB Stuttgart -1/1.5",
+    "pct": 51,
+    "side": "home",
+    "h": -1.25,
+    "team": "VfB Stuttgart",
+    "line": "1/1.5",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "1.5"
+   ],
+   "ous": [
+    "3.5"
+   ],
+   "lock": true
   },
   {
    "v": 5,
@@ -203,7 +256,7 @@
    "pr": {
     "h": 25,
     "d": 23,
-    "a": 53
+    "a": 52
    },
    "lean": {
     "lab": "RB Leipzig -0.5",
@@ -398,25 +451,25 @@
    "ou": {
     "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
-    "pct": 51,
+    "pct": 50,
     "weak": true,
     "s": "under",
     "x": 2.75
    },
    "hp": null,
    "pr": {
-    "h": 48,
+    "h": 49,
     "d": 26,
     "a": 26
    },
    "lean": {
-    "lab": "Leeds United +0.5",
+    "lab": "Liverpool -0.5",
     "pct": 50,
-    "side": "away",
-    "h": 0.5,
-    "team": "Leeds United",
+    "side": "home",
+    "h": -0.5,
+    "team": "Liverpool",
     "line": "0.5",
-    "giver": false
+    "giver": true
    },
    "elo": null,
    "hcs": [
@@ -424,6 +477,57 @@
    ],
    "ous": [
     "2.75"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_spain_la_liga",
+   "id": "b98705db1a69c7166527803c3fb333fb",
+   "t": "22:15",
+   "d": "เสาร์",
+   "ts": 1797088500,
+   "flag": "🇪🇸",
+   "lg": "ลาลีกา สเปน",
+   "rk": 4,
+   "h": {
+    "n": "Villarreal",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/vrypqy1473503073.png/small"
+   },
+   "a": {
+    "n": "Rayo Vallecano",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/nzhu941655595465.png/small"
+   },
+   "hc": "Villarreal ต่อ 1",
+   "ou": {
+    "lab": "ต่ำ 3/3.5",
+    "line": "3/3.5",
+    "pct": 51,
+    "weak": true,
+    "s": "under",
+    "x": 3.25
+   },
+   "hp": null,
+   "pr": {
+    "h": 59,
+    "d": 22,
+    "a": 19
+   },
+   "lean": {
+    "lab": "Rayo Vallecano +1",
+    "pct": 52,
+    "side": "away",
+    "h": 1.0,
+    "team": "Rayo Vallecano",
+    "line": "1",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "1"
+   ],
+   "ous": [
+    "3.25"
    ],
    "nopick": true
   },
@@ -484,7 +588,8 @@
    ],
    "ous": [
     "3.25"
-   ]
+   ],
+   "lock": true
   },
   {
    "v": 5,
@@ -520,11 +625,11 @@
     "a": 36
    },
    "lean": {
-    "lab": "Sassuolo 0",
+    "lab": "Lecce 0",
     "pct": 50,
-    "side": "away",
-    "h": -0.0,
-    "team": "Sassuolo",
+    "side": "home",
+    "h": 0.0,
+    "team": "Lecce",
     "line": "0",
     "giver": false
    },
@@ -536,6 +641,65 @@
     "2.5"
    ],
    "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_spain_la_liga",
+   "id": "a0779dbc294bff027431b9ab20c1ef45",
+   "t": "00:30",
+   "d": "เสาร์",
+   "ts": 1797096600,
+   "flag": "🇪🇸",
+   "lg": "ลาลีกา สเปน",
+   "rk": 4,
+   "h": {
+    "n": "Málaga",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/upqyvr1473502952.png/small"
+   },
+   "a": {
+    "n": "Barcelona",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png/small"
+   },
+   "hc": "Barcelona ต่อ 2.5",
+   "ou": {
+    "lab": "สูง 4",
+    "line": "4",
+    "pct": 51,
+    "weak": true,
+    "s": "over",
+    "x": 4.0
+   },
+   "hp": {
+    "lab": "Barcelona -2.5",
+    "pct": 85,
+    "cp": 51,
+    "team": "Barcelona",
+    "giver": true,
+    "lt": "2.5",
+    "side": "away",
+    "h": -2.5
+   },
+   "pr": {
+    "h": 6,
+    "d": 9,
+    "a": 85
+   },
+   "lean": {
+    "lab": "Barcelona -2.5",
+    "pct": 51,
+    "side": "away",
+    "h": -2.5,
+    "team": "Barcelona",
+    "line": "2.5",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "2.5"
+   ],
+   "ous": [
+    "4"
+   ]
   },
   {
    "v": 5,
@@ -557,18 +721,27 @@
    },
    "hc": "Manchester City ต่อ 1",
    "ou": {
-    "lab": "ต่ำ 3/3.5",
+    "lab": "สูง 3/3.5",
     "line": "3/3.5",
     "pct": 50,
     "weak": true,
-    "s": "under",
+    "s": "over",
     "x": 3.25
    },
-   "hp": null,
+   "hp": {
+    "lab": "Manchester City -0.5",
+    "pct": 60,
+    "cp": 59,
+    "team": "Manchester City",
+    "giver": true,
+    "lt": "0.5",
+    "side": "home",
+    "h": -0.5
+   },
    "pr": {
-    "h": 59,
+    "h": 60,
     "d": 21,
-    "a": 20
+    "a": 19
    },
    "lean": {
     "lab": "Chelsea +1",
@@ -585,8 +758,7 @@
    ],
    "ous": [
     "3.25"
-   ],
-   "nopick": true
+   ]
   },
   {
    "v": 5,
@@ -661,16 +833,25 @@
    "ou": {
     "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
-    "pct": 53,
+    "pct": 52,
     "weak": true,
     "s": "under",
     "x": 2.75
    },
-   "hp": null,
+   "hp": {
+    "lab": "Como -0.5",
+    "pct": 60,
+    "cp": 60,
+    "team": "Como",
+    "giver": true,
+    "lt": "0.5",
+    "side": "home",
+    "h": -0.5
+   },
    "pr": {
-    "h": 59,
+    "h": 60,
     "d": 24,
-    "a": 17
+    "a": 16
    },
    "lean": {
     "lab": "Bologna +1",
@@ -687,8 +868,7 @@
    ],
    "ous": [
     "2.75"
-   ],
-   "nopick": true
+   ]
   },
   {
    "v": 5,
@@ -712,7 +892,7 @@
    "ou": {
     "lab": "สูง 2.5/3",
     "line": "2.5/3",
-    "pct": 51,
+    "pct": 52,
     "weak": true,
     "s": "over",
     "x": 2.75
@@ -872,7 +1052,7 @@
    },
    "hp": null,
    "pr": {
-    "h": 41,
+    "h": 40,
     "d": 26,
     "a": 33
    },
@@ -893,153 +1073,68 @@
     "3"
    ],
    "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_spain_la_liga",
+   "id": "52a005e23716872fc40b6471bdfcc80f",
+   "t": "03:00",
+   "d": "เสาร์",
+   "ts": 1797105600,
+   "flag": "🇪🇸",
+   "lg": "ลาลีกา สเปน",
+   "rk": 4,
+   "h": {
+    "n": "Real Betis",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/2oqulv1663245386.png/small"
+   },
+   "a": {
+    "n": "Real Racing Club de Santander",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/97kkiq1536575158.png/small"
+   },
+   "hc": "Real Betis ต่อ 1/1.5",
+   "ou": {
+    "lab": "สูง 3.5/4",
+    "line": "3.5/4",
+    "pct": 50,
+    "weak": true,
+    "s": "over",
+    "x": 3.75
+   },
+   "hp": {
+    "lab": "Real Betis -1",
+    "pct": 63,
+    "cp": 56,
+    "team": "Real Betis",
+    "giver": true,
+    "lt": "1",
+    "side": "home",
+    "h": -1.0
+   },
+   "pr": {
+    "h": 63,
+    "d": 19,
+    "a": 18
+   },
+   "lean": {
+    "lab": "Real Racing Club de Santander +1/1.5",
+    "pct": 51,
+    "side": "away",
+    "h": 1.25,
+    "team": "Real Racing Club de Santander",
+    "line": "1/1.5",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "1/1.5"
+   ],
+   "ous": [
+    "3.75"
+   ]
   }
  ],
  "history": [
-  {
-   "id": "76c28d54d1a9c7270b272ca9de1889ac",
-   "ts": 1796845500,
-   "d": "10/12",
-   "hn": "Lincoln City",
-   "an": "Stoke City",
-   "lg": "แชมเปี้ยนชิป อังกฤษ",
-   "sp": "soccer_efl_champ",
-   "res": -0.5,
-   "k": "ou",
-   "s": "over",
-   "x": 2.25,
-   "lt": "2/2.5",
-   "pct": 50,
-   "gh": 2,
-   "ga": 0
-  },
-  {
-   "id": "76c28d54d1a9c7270b272ca9de1889ac",
-   "ts": 1796845500,
-   "d": "10/12",
-   "hn": "Lincoln City",
-   "an": "Stoke City",
-   "lg": "แชมเปี้ยนชิป อังกฤษ",
-   "sp": "soccer_efl_champ",
-   "res": 1.0,
-   "k": "up",
-   "side": "home",
-   "h": 0.25,
-   "team": "Lincoln City",
-   "giver": false,
-   "lt": "0/0.5",
-   "pct": 51,
-   "gh": 2,
-   "ga": 0
-  },
-  {
-   "id": "de1026d5bb95fdd396613d0fd3d06826",
-   "ts": 1796845500,
-   "d": "10/12",
-   "hn": "Preston North End",
-   "an": "Portsmouth",
-   "lg": "แชมเปี้ยนชิป อังกฤษ",
-   "sp": "soccer_efl_champ",
-   "res": 1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 2.25,
-   "lt": "2/2.5",
-   "pct": 51,
-   "gh": 0,
-   "ga": 1
-  },
-  {
-   "id": "de1026d5bb95fdd396613d0fd3d06826",
-   "ts": 1796845500,
-   "d": "10/12",
-   "hn": "Preston North End",
-   "an": "Portsmouth",
-   "lg": "แชมเปี้ยนชิป อังกฤษ",
-   "sp": "soccer_efl_champ",
-   "res": 1.0,
-   "k": "hp",
-   "side": "away",
-   "h": -0.0,
-   "team": "Portsmouth",
-   "giver": false,
-   "lt": "0",
-   "pct": 53,
-   "gh": 0,
-   "ga": 1
-  },
-  {
-   "id": "d4ac366d8f949adc772695474ea5487e",
-   "ts": 1796846400,
-   "d": "10/12",
-   "hn": "Liverpool",
-   "an": "Porto",
-   "lg": "แชมเปียนส์ลีก",
-   "sp": "soccer_uefa_champs_league",
-   "res": 0.0,
-   "k": "ou",
-   "s": "over",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 52,
-   "gh": 1,
-   "ga": 2
-  },
-  {
-   "id": "d4ac366d8f949adc772695474ea5487e",
-   "ts": 1796846400,
-   "d": "10/12",
-   "hn": "Liverpool",
-   "an": "Porto",
-   "lg": "แชมเปียนส์ลีก",
-   "sp": "soccer_uefa_champs_league",
-   "res": -1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -1.0,
-   "team": "Liverpool",
-   "giver": true,
-   "lt": "1",
-   "pct": 64,
-   "gh": 1,
-   "ga": 2
-  },
-  {
-   "id": "4b57693f7dc96b6d9400cf9146d085e5",
-   "ts": 1796846400,
-   "d": "10/12",
-   "hn": "CD Castellón",
-   "an": "SD Eibar",
-   "lg": "ลาลีกา 2",
-   "sp": "soccer_spain_segunda_division",
-   "res": 1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 53,
-   "gh": 2,
-   "ga": 0
-  },
-  {
-   "id": "4b57693f7dc96b6d9400cf9146d085e5",
-   "ts": 1796846400,
-   "d": "10/12",
-   "hn": "CD Castellón",
-   "an": "SD Eibar",
-   "lg": "ลาลีกา 2",
-   "sp": "soccer_spain_segunda_division",
-   "res": 1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -1.0,
-   "team": "CD Castellón",
-   "giver": true,
-   "lt": "1",
-   "pct": 63,
-   "gh": 2,
-   "ga": 0
-  },
   {
    "id": "90941f0ac4b961cf3e119d5dce65ccfa",
    "ts": 1796846400,
@@ -2985,6 +3080,38 @@
    "ga": 0
   },
   {
+   "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+   "ts": 1797080400,
+   "d": "12/12",
+   "hn": "Levante",
+   "an": "Alavés",
+   "lg": "ลาลีกา สเปน",
+   "sp": "soccer_spain_la_liga",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 52
+  },
+  {
+   "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+   "ts": 1797080400,
+   "d": "12/12",
+   "hn": "Levante",
+   "an": "Alavés",
+   "lg": "ลาลีกา สเปน",
+   "sp": "soccer_spain_la_liga",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -0.0,
+   "team": "Alavés",
+   "giver": false,
+   "lt": "0",
+   "pct": 52
+  },
+  {
    "id": "e7d99229906cb5415e41b96f3e1319bc",
    "ts": 1797084000,
    "d": "12/12",
@@ -2997,7 +3124,7 @@
    "s": "over",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "e7d99229906cb5415e41b96f3e1319bc",
@@ -3221,7 +3348,7 @@
    "s": "under",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "6531f078db2bf0b53d3ea3c067f0ea9d",
@@ -3232,13 +3359,45 @@
    "lg": "พรีเมียร์ลีก อังกฤษ",
    "sp": "soccer_epl",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 0.5,
-   "team": "Leeds United",
-   "giver": false,
+   "k": "hp",
+   "side": "home",
+   "h": -0.5,
+   "team": "Liverpool",
+   "giver": true,
    "lt": "0.5",
    "pct": 50
+  },
+  {
+   "id": "b98705db1a69c7166527803c3fb333fb",
+   "ts": 1797088500,
+   "d": "12/12",
+   "hn": "Villarreal",
+   "an": "Rayo Vallecano",
+   "lg": "ลาลีกา สเปน",
+   "sp": "soccer_spain_la_liga",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 3.25,
+   "lt": "3/3.5",
+   "pct": 51
+  },
+  {
+   "id": "b98705db1a69c7166527803c3fb333fb",
+   "ts": 1797088500,
+   "d": "12/12",
+   "hn": "Villarreal",
+   "an": "Rayo Vallecano",
+   "lg": "ลาลีกา สเปน",
+   "sp": "soccer_spain_la_liga",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 1.0,
+   "team": "Rayo Vallecano",
+   "giver": false,
+   "lt": "1",
+   "pct": 52
   },
   {
    "id": "8355d2b362515c39c6512b7ae68a9ee1",
@@ -3297,12 +3456,44 @@
    "sp": "soccer_italy_serie_a",
    "res": null,
    "k": "hp",
-   "side": "away",
-   "h": -0.0,
-   "team": "Sassuolo",
+   "side": "home",
+   "h": 0.0,
+   "team": "Lecce",
    "giver": false,
    "lt": "0",
    "pct": 50
+  },
+  {
+   "id": "a0779dbc294bff027431b9ab20c1ef45",
+   "ts": 1797096600,
+   "d": "13/12",
+   "hn": "Málaga",
+   "an": "Barcelona",
+   "lg": "ลาลีกา สเปน",
+   "sp": "soccer_spain_la_liga",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 4.0,
+   "lt": "4",
+   "pct": 51
+  },
+  {
+   "id": "a0779dbc294bff027431b9ab20c1ef45",
+   "ts": 1797096600,
+   "d": "13/12",
+   "hn": "Málaga",
+   "an": "Barcelona",
+   "lg": "ลาลีกา สเปน",
+   "sp": "soccer_spain_la_liga",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -2.5,
+   "team": "Barcelona",
+   "giver": true,
+   "lt": "2.5",
+   "pct": 85
   },
   {
    "id": "6f104e29ae14ebba34d3b1059afbb51b",
@@ -3314,7 +3505,7 @@
    "sp": "soccer_epl",
    "res": null,
    "k": "ou",
-   "s": "under",
+   "s": "over",
    "x": 3.25,
    "lt": "3/3.5",
    "pct": 50
@@ -3328,13 +3519,13 @@
    "lg": "พรีเมียร์ลีก อังกฤษ",
    "sp": "soccer_epl",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 1.0,
-   "team": "Chelsea",
-   "giver": false,
-   "lt": "1",
-   "pct": 51
+   "k": "hp",
+   "side": "home",
+   "h": -0.5,
+   "team": "Manchester City",
+   "giver": true,
+   "lt": "0.5",
+   "pct": 60
   },
   {
    "id": "0ee7d2de961840b4b4d87dbb1ba3655f",
@@ -3381,7 +3572,7 @@
    "s": "under",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 53
+   "pct": 52
   },
   {
    "id": "2b8890e5bd604e0c0a81a306d2e26db5",
@@ -3392,13 +3583,13 @@
    "lg": "เซเรีย อา อิตาลี",
    "sp": "soccer_italy_serie_a",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 1.0,
-   "team": "Bologna",
-   "giver": false,
-   "lt": "1",
-   "pct": 52
+   "k": "hp",
+   "side": "home",
+   "h": -0.5,
+   "team": "Como",
+   "giver": true,
+   "lt": "0.5",
+   "pct": 60
   },
   {
    "id": "937d5d2a271843f9e36240ad5adde19d",
@@ -3413,7 +3604,7 @@
    "s": "over",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "937d5d2a271843f9e36240ad5adde19d",
@@ -3527,6 +3718,38 @@
    "giver": false,
    "lt": "0/0.5",
    "pct": 53
+  },
+  {
+   "id": "52a005e23716872fc40b6471bdfcc80f",
+   "ts": 1797105600,
+   "d": "13/12",
+   "hn": "Real Betis",
+   "an": "Real Racing Club de Santander",
+   "lg": "ลาลีกา สเปน",
+   "sp": "soccer_spain_la_liga",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 3.75,
+   "lt": "3.5/4",
+   "pct": 50
+  },
+  {
+   "id": "52a005e23716872fc40b6471bdfcc80f",
+   "ts": 1797105600,
+   "d": "13/12",
+   "hn": "Real Betis",
+   "an": "Real Racing Club de Santander",
+   "lg": "ลาลีกา สเปน",
+   "sp": "soccer_spain_la_liga",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -1.0,
+   "team": "Real Betis",
+   "giver": true,
+   "lt": "1",
+   "pct": 63
   }
  ],
  "snap": {
@@ -3595,7 +3818,8 @@
   },
   "6f104e29ae14ebba34d3b1059afbb51b": {
    "ts": 1797096600,
-   "ou": 50
+   "ou": 50,
+   "hp": 60
   },
   "0ee7d2de961840b4b4d87dbb1ba3655f": {
    "ts": 1797096600,
@@ -3603,7 +3827,8 @@
   },
   "2b8890e5bd604e0c0a81a306d2e26db5": {
    "ts": 1797104700,
-   "ou": 53
+   "ou": 53,
+   "hp": 60
   },
   "937d5d2a271843f9e36240ad5adde19d": {
    "ts": 1797104700,
@@ -3620,6 +3845,24 @@
   "bec1ad503aced23244a12656112a1292": {
    "ts": 1797104700,
    "ou": 53
+  },
+  "1f5686124b17d6802d5f8ed5cbbfa1b1": {
+   "ts": 1797080400,
+   "ou": 52
+  },
+  "b98705db1a69c7166527803c3fb333fb": {
+   "ts": 1797088500,
+   "ou": 51
+  },
+  "a0779dbc294bff027431b9ab20c1ef45": {
+   "ts": 1797096600,
+   "ou": 51,
+   "hp": 85
+  },
+  "52a005e23716872fc40b6471bdfcc80f": {
+   "ts": 1797105600,
+   "ou": 50,
+   "hp": 63
   }
  },
  "tn": {
@@ -4041,7 +4284,8 @@
   "Al-Riyadh": "",
   "Al-Khaleej": "",
   "Al-Fayha": "",
-  "Sheffield Wednesday": "https://r2.thesportsdb.com/images/media/team/badge/m3km7p1781284189.png/small"
+  "Sheffield Wednesday": "https://r2.thesportsdb.com/images/media/team/badge/m3km7p1781284189.png/small",
+  "Rayo Vallecano": "https://r2.thesportsdb.com/images/media/team/badge/nzhu941655595465.png/small"
  },
  "sent": {
   "date": "12/12/69",
@@ -5034,9 +5278,7 @@
  },
  "summary_sent": null,
  "diag": {
-  "espn": "8/10",
-  "espn_events": 44,
-  "t": 1797038495,
+  "t": 1797052884,
   "mode": "full",
   "event": "workflow_dispatch"
  }
