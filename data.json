@@ -4599,8 +4599,8 @@
  },
  "summary_sent": null,
  "diag": {
-  "t": 1797225621,
+  "t": 1797256852,
   "mode": "settle",
-  "event": "workflow_dispatch"
+  "event": "schedule"
  }
 }
