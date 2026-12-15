@@ -2833,12 +2833,14 @@
    "an": "Al-Qadsiah",
    "lg": "Saudi Pro League",
    "sp": "soccer_saudi_arabia_pro_league",
-   "res": null,
+   "res": 1.0,
    "k": "ou",
    "s": "over",
    "x": 3.25,
    "lt": "3/3.5",
-   "pct": 51
+   "pct": 51,
+   "gh": 1,
+   "ga": 6
   },
   {
    "id": "170e32e5c0094c39ceb17301c4b73875",
@@ -2848,14 +2850,16 @@
    "an": "Al-Qadsiah",
    "lg": "Saudi Pro League",
    "sp": "soccer_saudi_arabia_pro_league",
-   "res": null,
+   "res": 1.0,
    "k": "hp",
    "side": "away",
    "h": -1.25,
    "team": "Al-Qadsiah",
    "giver": true,
    "lt": "1/1.5",
-   "pct": 50
+   "pct": 50,
+   "gh": 1,
+   "ga": 6
   },
   {
    "id": "b5b06a1d5561eae0f11dbedb71a20bf0",
@@ -4670,8 +4674,10 @@
  },
  "summary_sent": null,
  "diag": {
-  "t": 1797327890,
-  "mode": "full",
-  "event": "workflow_dispatch"
+  "espn": "2/2",
+  "espn_events": 10,
+  "t": 1797363142,
+  "mode": "settle",
+  "event": "schedule"
  }
 }
