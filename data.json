@@ -1,52 +1,54 @@
 {
- "ts": 1797398488,
- "updated": "พุธ 16/12 12:21 น.",
+ "ts": 1797421530,
+ "updated": "พุธ 16/12 18:45 น.",
  "date": "16/12/69",
  "matches": [
   {
    "v": 5,
-   "sp": "soccer_japan_j_league",
-   "id": "5cf5b8bf9b3afa4fc78c205a510a5181",
-   "t": "17:00",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "id": "f83e7ae648d3630d3faf7754b8928b19",
+   "t": "21:30",
    "d": "พุธ",
-   "ts": 1797415200,
-   "flag": "🇯🇵",
-   "lg": "เจลีก",
-   "rk": 20,
+   "ts": 1797431400,
+   "flag": "⚽",
+   "lg": "Saudi Pro League",
+   "rk": 99,
    "h": {
-    "n": "Kashima Antlers",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/2s8ady1578238881.png/small"
+    "n": "Al-Fateh",
+    "l": ""
    },
    "a": {
-    "n": "FC Machida Zelvia",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/99zl6k1590070905.png/small"
+    "n": "Al-Kholood",
+    "l": ""
    },
-   "hc": "Kashima Antlers ต่อ 1",
+   "hc": "เสมอ",
    "ou": {
-    "lab": "สูง 2/2.5",
-    "line": "2/2.5",
-    "pct": 53,
+    "lab": "สูง 2.5/3",
+    "line": "2.5/3",
+    "pct": 52,
     "weak": true,
     "s": "over",
-    "x": 2.25
+    "x": 2.75
    },
    "hp": null,
    "pr": {
-    "h": 40,
-    "d": 28,
-    "a": 31
+    "h": 34,
+    "d": 27,
+    "a": 39
    },
    "lean": {
-    "lab": "Kashima Antlers 0",
-    "pct": 51,
-    "side": "home",
-    "h": 0.0,
-    "team": "Kashima Antlers",
+    "lab": "Al-Kholood 0",
+    "pct": 53,
+    "side": "away",
+    "h": -0.0,
+    "team": "Al-Kholood",
     "line": "0",
     "giver": false
    },
    "elo": null,
-   "hcs": [],
+   "hcs": [
+    "เสมอ"
+   ],
    "ous": [
     "2.5"
    ],
@@ -54,50 +56,103 @@
   },
   {
    "v": 5,
-   "sp": "soccer_japan_j_league",
-   "id": "658c3c746551c326fdfd7dedeaa2928e",
-   "t": "17:00",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "id": "3d7902323a983254952cd6eb8ea963f6",
+   "t": "21:45",
    "d": "พุธ",
-   "ts": 1797415200,
-   "flag": "🇯🇵",
-   "lg": "เจลีก",
-   "rk": 20,
+   "ts": 1797432300,
+   "flag": "⚽",
+   "lg": "Saudi Pro League",
+   "rk": 99,
    "h": {
-    "n": "Gamba Osaka",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/tq9edk1638813311.png/small"
+    "n": "Al-Shabab",
+    "l": ""
    },
    "a": {
-    "n": "Kashiwa Reysol",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/mwnejb1578238986.png/small"
+    "n": "Neom",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/4luwe11737685220.png/small"
    },
-   "hc": "Kashiwa Reysol ต่อ 1",
+   "hc": "เสมอ",
    "ou": {
-    "lab": "ต่ำ 2.5/3",
+    "lab": "สูง 2.5/3",
     "line": "2.5/3",
     "pct": 51,
     "weak": true,
-    "s": "under",
+    "s": "over",
     "x": 2.75
    },
    "hp": null,
    "pr": {
-    "h": 27,
-    "d": 25,
-    "a": 48
+    "h": 44,
+    "d": 26,
+    "a": 30
    },
    "lean": {
-    "lab": "Kashiwa Reysol -0.5",
-    "pct": 50,
+    "lab": "Neom +0/0.5",
+    "pct": 52,
     "side": "away",
-    "h": -0.5,
-    "team": "Kashiwa Reysol",
-    "line": "0.5",
+    "h": 0.25,
+    "team": "Neom",
+    "line": "0/0.5",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "เสมอ"
+   ],
+   "ous": [
+    "2.5"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_saudi_arabia_pro_league",
+   "id": "f5a85fcc3536fea2e496c940c45b775b",
+   "t": "23:00",
+   "d": "พุธ",
+   "ts": 1797436800,
+   "flag": "⚽",
+   "lg": "Saudi Pro League",
+   "rk": 99,
+   "h": {
+    "n": "Al-Fayha",
+    "l": ""
+   },
+   "a": {
+    "n": "Al-Nassr",
+    "l": ""
+   },
+   "hc": "Al-Nassr ต่อ 1.5",
+   "ou": {
+    "lab": "ต่ำ 3/3.5",
+    "line": "3/3.5",
+    "pct": 51,
+    "weak": true,
+    "s": "under",
+    "x": 3.25
+   },
+   "hp": null,
+   "pr": {
+    "h": 11,
+    "d": 18,
+    "a": 72
+   },
+   "lean": {
+    "lab": "Al-Nassr -1.5",
+    "pct": 52,
+    "side": "away",
+    "h": -1.5,
+    "team": "Al-Nassr",
+    "line": "1.5",
     "giver": true
    },
    "elo": null,
-   "hcs": [],
+   "hcs": [
+    "1.5"
+   ],
    "ous": [
-    "2.5"
+    "3.5"
    ],
    "nopick": true
   },
@@ -123,20 +178,20 @@
    "ou": {
     "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
-    "pct": 51,
+    "pct": 50,
     "weak": true,
     "s": "under",
     "x": 2.75
    },
    "hp": null,
    "pr": {
-    "h": 17,
+    "h": 15,
     "d": 21,
-    "a": 62
+    "a": 64
    },
    "lean": {
     "lab": "Atromitos Athens +1/1.5",
-    "pct": 53,
+    "pct": 52,
     "side": "home",
     "h": 1.25,
     "team": "Atromitos Athens",
@@ -174,7 +229,7 @@
    "ou": {
     "lab": "สูง 2.5/3",
     "line": "2.5/3",
-    "pct": 51,
+    "pct": 52,
     "weak": true,
     "s": "over",
     "x": 2.75
@@ -221,27 +276,27 @@
    },
    "hc": "Crystal Palace ต่อ 1",
    "ou": {
-    "lab": "ต่ำ 2.5",
+    "lab": "สูง 2.5",
     "line": "2.5",
-    "pct": 52,
+    "pct": 51,
     "weak": true,
-    "s": "under",
+    "s": "over",
     "x": 2.5
    },
    "hp": null,
    "pr": {
     "h": 46,
-    "d": 27,
+    "d": 26,
     "a": 28
    },
    "lean": {
-    "lab": "Crystal Palace -0/0.5",
+    "lab": "Sunderland +0.5",
     "pct": 53,
-    "side": "home",
-    "h": -0.25,
-    "team": "Crystal Palace",
-    "line": "0/0.5",
-    "giver": true
+    "side": "away",
+    "h": 0.5,
+    "team": "Sunderland",
+    "line": "0.5",
+    "giver": false
    },
    "elo": null,
    "hcs": [],
@@ -270,18 +325,18 @@
    },
    "hc": "Liverpool ต่อ 1",
    "ou": {
-    "lab": "สูง 2.5/3",
-    "line": "2.5/3",
+    "lab": "สูง 3",
+    "line": "3",
     "pct": 52,
     "weak": true,
     "s": "over",
-    "x": 2.75
+    "x": 3.0
    },
    "hp": null,
    "pr": {
-    "h": 51,
-    "d": 24,
-    "a": 25
+    "h": 48,
+    "d": 25,
+    "a": 28
    },
    "lean": {
     "lab": "Bournemouth +0.5",
@@ -319,18 +374,18 @@
    },
    "hc": "Napoli ต่อ 1.5",
    "ou": {
-    "lab": "ต่ำ 3",
+    "lab": "สูง 3",
     "line": "3",
-    "pct": 51,
+    "pct": 50,
     "weak": true,
-    "s": "under",
+    "s": "over",
     "x": 3.0
    },
    "hp": null,
    "pr": {
-    "h": 55,
+    "h": 56,
     "d": 22,
-    "a": 23
+    "a": 22
    },
    "lean": {
     "lab": "Napoli -0.5/1",
@@ -350,114 +405,6 @@
   }
  ],
  "history": [
-  {
-   "id": "6c9201a6b009c1ef18018ccbaf9c8e58",
-   "ts": 1796932800,
-   "d": "11/12",
-   "hn": "Lech Poznań",
-   "an": "Ferencváros TC",
-   "lg": "ยูโรปาลีก",
-   "sp": "soccer_uefa_europa_league",
-   "res": 0.5,
-   "k": "ou",
-   "s": "over",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 50,
-   "gh": 2,
-   "ga": 1
-  },
-  {
-   "id": "6c9201a6b009c1ef18018ccbaf9c8e58",
-   "ts": 1796932800,
-   "d": "11/12",
-   "hn": "Lech Poznań",
-   "an": "Ferencváros TC",
-   "lg": "ยูโรปาลีก",
-   "sp": "soccer_uefa_europa_league",
-   "res": -1.0,
-   "k": "hp",
-   "side": "away",
-   "h": -0.0,
-   "team": "Ferencváros TC",
-   "giver": false,
-   "lt": "0",
-   "pct": 53,
-   "gh": 2,
-   "ga": 1
-  },
-  {
-   "id": "6e75fd0183488ce2a880e4f6d750f38a",
-   "ts": 1796932800,
-   "d": "11/12",
-   "hn": "PFC Levski Sofia",
-   "an": "Lillestrom",
-   "lg": "ยูโรปาลีก",
-   "sp": "soccer_uefa_europa_league",
-   "res": -1.0,
-   "k": "ou",
-   "s": "under",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 51,
-   "gh": 3,
-   "ga": 3
-  },
-  {
-   "id": "6e75fd0183488ce2a880e4f6d750f38a",
-   "ts": 1796932800,
-   "d": "11/12",
-   "hn": "PFC Levski Sofia",
-   "an": "Lillestrom",
-   "lg": "ยูโรปาลีก",
-   "sp": "soccer_uefa_europa_league",
-   "res": 1.0,
-   "k": "up",
-   "side": "away",
-   "h": 0.75,
-   "team": "Lillestrom",
-   "giver": false,
-   "lt": "0.5/1",
-   "pct": 51,
-   "gh": 3,
-   "ga": 3
-  },
-  {
-   "id": "41c7087b2fc732932a7f4fb1fbe9c949",
-   "ts": 1796932800,
-   "d": "11/12",
-   "hn": "Lyon",
-   "an": "Union Saint-Gilloise",
-   "lg": "ยูโรปาลีก",
-   "sp": "soccer_uefa_europa_league",
-   "res": 1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 52,
-   "gh": 2,
-   "ga": 2
-  },
-  {
-   "id": "41c7087b2fc732932a7f4fb1fbe9c949",
-   "ts": 1796932800,
-   "d": "11/12",
-   "hn": "Lyon",
-   "an": "Union Saint-Gilloise",
-   "lg": "ยูโรปาลีก",
-   "sp": "soccer_uefa_europa_league",
-   "res": 0.5,
-   "k": "up",
-   "side": "away",
-   "h": 0.25,
-   "team": "Union Saint-Gilloise",
-   "giver": false,
-   "lt": "0/0.5",
-   "pct": 52,
-   "gh": 2,
-   "ga": 2
-  },
   {
    "id": "ab3c975c1f43f7ba6b479dc06b2d2394",
    "ts": 1796932800,
@@ -2863,6 +2810,102 @@
    "pct": 50
   },
   {
+   "id": "f83e7ae648d3630d3faf7754b8928b19",
+   "ts": 1797431400,
+   "d": "16/12",
+   "hn": "Al-Fateh",
+   "an": "Al-Kholood",
+   "lg": "Saudi Pro League",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 52
+  },
+  {
+   "id": "f83e7ae648d3630d3faf7754b8928b19",
+   "ts": 1797431400,
+   "d": "16/12",
+   "hn": "Al-Fateh",
+   "an": "Al-Kholood",
+   "lg": "Saudi Pro League",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -0.0,
+   "team": "Al-Kholood",
+   "giver": false,
+   "lt": "0",
+   "pct": 53
+  },
+  {
+   "id": "3d7902323a983254952cd6eb8ea963f6",
+   "ts": 1797432300,
+   "d": "16/12",
+   "hn": "Al-Shabab",
+   "an": "Neom",
+   "lg": "Saudi Pro League",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 51
+  },
+  {
+   "id": "3d7902323a983254952cd6eb8ea963f6",
+   "ts": 1797432300,
+   "d": "16/12",
+   "hn": "Al-Shabab",
+   "an": "Neom",
+   "lg": "Saudi Pro League",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 0.25,
+   "team": "Neom",
+   "giver": false,
+   "lt": "0/0.5",
+   "pct": 52
+  },
+  {
+   "id": "f5a85fcc3536fea2e496c940c45b775b",
+   "ts": 1797436800,
+   "d": "16/12",
+   "hn": "Al-Fayha",
+   "an": "Al-Nassr",
+   "lg": "Saudi Pro League",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 3.25,
+   "lt": "3/3.5",
+   "pct": 51
+  },
+  {
+   "id": "f5a85fcc3536fea2e496c940c45b775b",
+   "ts": 1797436800,
+   "d": "16/12",
+   "hn": "Al-Fayha",
+   "an": "Al-Nassr",
+   "lg": "Saudi Pro League",
+   "sp": "soccer_saudi_arabia_pro_league",
+   "res": null,
+   "k": "hp",
+   "side": "away",
+   "h": -1.5,
+   "team": "Al-Nassr",
+   "giver": true,
+   "lt": "1.5",
+   "pct": 52
+  },
+  {
    "id": "299d960154a50715d7095f413f6a9770",
    "ts": 1797440400,
    "d": "17/12",
@@ -2875,7 +2918,7 @@
    "s": "under",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "299d960154a50715d7095f413f6a9770",
@@ -2892,7 +2935,7 @@
    "team": "Atromitos Athens",
    "giver": false,
    "lt": "1/1.5",
-   "pct": 53
+   "pct": 52
   },
   {
    "id": "9048f063907ae1419d234874d8a3c76c",
@@ -2907,7 +2950,7 @@
    "s": "over",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "9048f063907ae1419d234874d8a3c76c",
@@ -2936,10 +2979,10 @@
    "sp": "soccer_england_efl_cup",
    "res": null,
    "k": "ou",
-   "s": "under",
+   "s": "over",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "e45828357c52d8ee17b9c1d1ddb82106",
@@ -2950,12 +2993,12 @@
    "lg": "EFL Cup",
    "sp": "soccer_england_efl_cup",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.25,
-   "team": "Crystal Palace",
-   "giver": true,
-   "lt": "0/0.5",
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "Sunderland",
+   "giver": false,
+   "lt": "0.5",
    "pct": 53
   },
   {
@@ -2969,8 +3012,8 @@
    "res": null,
    "k": "ou",
    "s": "over",
-   "x": 2.75,
-   "lt": "2.5/3",
+   "x": 3.0,
+   "lt": "3",
    "pct": 52
   },
   {
@@ -3000,10 +3043,10 @@
    "sp": "soccer_italy_coppa_italia",
    "res": null,
    "k": "ou",
-   "s": "under",
+   "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "d13f28ebaf146721743051a28a78e84e",
@@ -3083,6 +3126,18 @@
   "d13f28ebaf146721743051a28a78e84e": {
    "ts": 1797451200,
    "ou": 52
+  },
+  "f83e7ae648d3630d3faf7754b8928b19": {
+   "ts": 1797431400,
+   "ou": 52
+  },
+  "3d7902323a983254952cd6eb8ea963f6": {
+   "ts": 1797432300,
+   "ou": 51
+  },
+  "f5a85fcc3536fea2e496c940c45b775b": {
+   "ts": 1797436800,
+   "ou": 51
   }
  },
  "tn": {
@@ -3239,7 +3294,10 @@
   "atromitos athens": "อัตโรมิตอส",
   "super league - greece": "ซูเปอร์ลีก กรีซ",
   "pogon szczecin": "ปอโกน เชตชิน",
-  "ekstraklasa - poland": "เอ็กสตราคลาซ่า โปแลนด์"
+  "ekstraklasa - poland": "เอ็กสตราคลาซ่า โปแลนด์",
+  "al-kholood": "อัล-โคโลด",
+  "neom": "นีออม",
+  "al-nassr": "อัล-นาสเซอร์"
  },
  "logos": {
   "Brentford": "https://r2.thesportsdb.com/images/media/team/badge/grv1aw1546453779.png/small",
@@ -3531,7 +3589,11 @@
   "Gamba Osaka": "https://r2.thesportsdb.com/images/media/team/badge/tq9edk1638813311.png/small",
   "Kashiwa Reysol": "https://r2.thesportsdb.com/images/media/team/badge/mwnejb1578238986.png/small",
   "Atromitos Athens": "https://r2.thesportsdb.com/images/media/team/badge/adh2j01602774237.png/small",
-  "Pogoń Szczecin": "https://r2.thesportsdb.com/images/media/team/badge/uxyuwx1448219553.png/small"
+  "Pogoń Szczecin": "https://r2.thesportsdb.com/images/media/team/badge/uxyuwx1448219553.png/small",
+  "Al-Fateh": "",
+  "Al-Kholood": "",
+  "Neom": "https://r2.thesportsdb.com/images/media/team/badge/4luwe11737685220.png/small",
+  "Al-Nassr": ""
  },
  "sent": {
   "date": "16/12/69",
@@ -4829,8 +4891,8 @@
   },
   {
    "date": "10/12/69",
-   "text": "⚽️สรุปผลบอลวันที่ 10/12/69⚽️\n\n⚡ สเต็ป 3\n⏰00.45 ยูเวนตุส -1.5⏳\n⏰03.00 ฮาร์ตส์ -1⏳\n⏰03.00 ยูนียง แซงต์ จีลัวส์ +0/0.5✅\n————————————\n🔥 สเต็ป 5\n⏰22.30 ไครัต +0/0.5⏳\n⏰00.45 ยูเวนตุส -1.5⏳\n⏰00.45 อตาลันต้า -1⏳\n⏰03.00 ฮาร์ตส์ -1⏳\n⏰03.00 ยูนียง แซงต์ จีลัวส์ +0/0.5✅\n————————————\n💣 สเต็ป 7\n⏰22.30 ไครัต +0/0.5⏳\n⏰00.45 ยูเวนตุส -1.5⏳\n⏰00.45 อตาลันต้า -1⏳\n⏰00.45 ตราบซอนสปอร์ สูง 3⏳\n⏰03.00 ฮาร์ตส์ -1⏳\n⏰03.00 ยูนียง แซงต์ จีลัวส์ +0/0.5✅\n⏰03.00 มเยลบี้ 0⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 ฮาร์ตส์ -1⏳\n🥈 ยูเวนตุส -1.5⏳\n🥉 ยูนียง แซงต์ จีลัวส์ +0/0.5✅",
-   "pending": 14
+   "text": "⚽️สรุปผลบอลวันที่ 10/12/69⚽️\n\n⚡ สเต็ป 3\n⏰00.45 ยูเวนตุส -1.5⏳\n⏰03.00 ฮาร์ตส์ -1⏳\n⏰03.00 ยูนียง แซงต์ จีลัวส์ +0/0.5⏳\n————————————\n🔥 สเต็ป 5\n⏰22.30 ไครัต +0/0.5⏳\n⏰00.45 ยูเวนตุส -1.5⏳\n⏰00.45 อตาลันต้า -1⏳\n⏰03.00 ฮาร์ตส์ -1⏳\n⏰03.00 ยูนียง แซงต์ จีลัวส์ +0/0.5⏳\n————————————\n💣 สเต็ป 7\n⏰22.30 ไครัต +0/0.5⏳\n⏰00.45 ยูเวนตุส -1.5⏳\n⏰00.45 อตาลันต้า -1⏳\n⏰00.45 ตราบซอนสปอร์ สูง 3⏳\n⏰03.00 ฮาร์ตส์ -1⏳\n⏰03.00 ยูนียง แซงต์ จีลัวส์ +0/0.5⏳\n⏰03.00 มเยลบี้ 0⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 ฮาร์ตส์ -1⏳\n🥈 ยูเวนตุส -1.5⏳\n🥉 ยูนียง แซงต์ จีลัวส์ +0/0.5⏳",
+   "pending": 18
   }
  ],
  "summary": {
@@ -4840,8 +4902,8 @@
  },
  "summary_sent": null,
  "diag": {
-  "t": 1797398490,
+  "t": 1797421530,
   "mode": "full",
-  "event": "workflow_dispatch"
+  "event": "schedule"
  }
 }
