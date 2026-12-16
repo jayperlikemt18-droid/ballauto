@@ -1,6 +1,6 @@
 {
- "ts": 1797384119,
- "updated": "พุธ 16/12 08:21 น.",
+ "ts": 1797398488,
+ "updated": "พุธ 16/12 12:21 น.",
  "date": "16/12/69",
  "matches": [
   {
@@ -38,7 +38,7 @@
    },
    "lean": {
     "lab": "Kashima Antlers 0",
-    "pct": 53,
+    "pct": 51,
     "side": "home",
     "h": 0.0,
     "team": "Kashima Antlers",
@@ -72,12 +72,12 @@
    },
    "hc": "Kashiwa Reysol ต่อ 1",
    "ou": {
-    "lab": "ต่ำ 3",
-    "line": "3",
-    "pct": 53,
+    "lab": "ต่ำ 2.5/3",
+    "line": "2.5/3",
+    "pct": 51,
     "weak": true,
     "s": "under",
-    "x": 3.0
+    "x": 2.75
    },
    "hp": null,
    "pr": {
@@ -121,11 +121,11 @@
    },
    "hc": "AEK Athens ต่อ 1.5",
    "ou": {
-    "lab": "สูง 2.5/3",
+    "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
-    "pct": 50,
+    "pct": 51,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 2.75
    },
    "hp": null,
@@ -135,13 +135,13 @@
     "a": 62
    },
    "lean": {
-    "lab": "AEK Athens -1",
-    "pct": 54,
-    "side": "away",
-    "h": -1.0,
-    "team": "AEK Athens",
-    "line": "1",
-    "giver": true
+    "lab": "Atromitos Athens +1/1.5",
+    "pct": 53,
+    "side": "home",
+    "h": 1.25,
+    "team": "Atromitos Athens",
+    "line": "1/1.5",
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -174,7 +174,7 @@
    "ou": {
     "lab": "สูง 2.5/3",
     "line": "2.5/3",
-    "pct": 52,
+    "pct": 51,
     "weak": true,
     "s": "over",
     "x": 2.75
@@ -235,13 +235,13 @@
     "a": 28
    },
    "lean": {
-    "lab": "Sunderland +0.5",
-    "pct": 54,
-    "side": "away",
-    "h": 0.5,
-    "team": "Sunderland",
-    "line": "0.5",
-    "giver": false
+    "lab": "Crystal Palace -0/0.5",
+    "pct": 53,
+    "side": "home",
+    "h": -0.25,
+    "team": "Crystal Palace",
+    "line": "0/0.5",
+    "giver": true
    },
    "elo": null,
    "hcs": [],
@@ -270,32 +270,30 @@
    },
    "hc": "Liverpool ต่อ 1",
    "ou": {
-    "lab": "ต่ำ 3",
-    "line": "3",
+    "lab": "สูง 2.5/3",
+    "line": "2.5/3",
     "pct": 52,
     "weak": true,
-    "s": "under",
-    "x": 3.0
+    "s": "over",
+    "x": 2.75
    },
    "hp": null,
    "pr": {
-    "h": 53,
-    "d": 23,
-    "a": 24
+    "h": 51,
+    "d": 24,
+    "a": 25
    },
    "lean": {
-    "lab": "Liverpool -0.5",
-    "pct": 51,
-    "side": "home",
-    "h": -0.5,
-    "team": "Liverpool",
+    "lab": "Bournemouth +0.5",
+    "pct": 52,
+    "side": "away",
+    "h": 0.5,
+    "team": "Bournemouth",
     "line": "0.5",
-    "giver": true
+    "giver": false
    },
    "elo": null,
-   "hcs": [
-    "1"
-   ],
+   "hcs": [],
    "ous": [
     "2.5"
    ],
@@ -323,20 +321,20 @@
    "ou": {
     "lab": "ต่ำ 3",
     "line": "3",
-    "pct": 52,
+    "pct": 51,
     "weak": true,
     "s": "under",
     "x": 3.0
    },
    "hp": null,
    "pr": {
-    "h": 56,
+    "h": 55,
     "d": 22,
-    "a": 22
+    "a": 23
    },
    "lean": {
     "lab": "Napoli -0.5/1",
-    "pct": 50,
+    "pct": 51,
     "side": "home",
     "h": -0.75,
     "team": "Napoli",
@@ -2830,7 +2828,7 @@
    "team": "Kashima Antlers",
    "giver": false,
    "lt": "0",
-   "pct": 53
+   "pct": 51
   },
   {
    "id": "658c3c746551c326fdfd7dedeaa2928e",
@@ -2843,9 +2841,9 @@
    "res": null,
    "k": "ou",
    "s": "under",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 53
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 51
   },
   {
    "id": "658c3c746551c326fdfd7dedeaa2928e",
@@ -2874,10 +2872,10 @@
    "sp": "soccer_greece_super_league",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "299d960154a50715d7095f413f6a9770",
@@ -2888,13 +2886,13 @@
    "lg": "Super League - Greece",
    "sp": "soccer_greece_super_league",
    "res": null,
-   "k": "hp",
-   "side": "away",
-   "h": -1.0,
-   "team": "AEK Athens",
-   "giver": true,
-   "lt": "1",
-   "pct": 54
+   "k": "up",
+   "side": "home",
+   "h": 1.25,
+   "team": "Atromitos Athens",
+   "giver": false,
+   "lt": "1/1.5",
+   "pct": 53
   },
   {
    "id": "9048f063907ae1419d234874d8a3c76c",
@@ -2909,7 +2907,7 @@
    "s": "over",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "9048f063907ae1419d234874d8a3c76c",
@@ -2952,13 +2950,13 @@
    "lg": "EFL Cup",
    "sp": "soccer_england_efl_cup",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 0.5,
-   "team": "Sunderland",
-   "giver": false,
-   "lt": "0.5",
-   "pct": 54
+   "k": "hp",
+   "side": "home",
+   "h": -0.25,
+   "team": "Crystal Palace",
+   "giver": true,
+   "lt": "0/0.5",
+   "pct": 53
   },
   {
    "id": "74cf1b24b3733833e8559ceb41ad061f",
@@ -2970,9 +2968,9 @@
    "sp": "soccer_england_efl_cup",
    "res": null,
    "k": "ou",
-   "s": "under",
-   "x": 3.0,
-   "lt": "3",
+   "s": "over",
+   "x": 2.75,
+   "lt": "2.5/3",
    "pct": 52
   },
   {
@@ -2984,13 +2982,13 @@
    "lg": "EFL Cup",
    "sp": "soccer_england_efl_cup",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.5,
-   "team": "Liverpool",
-   "giver": true,
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "Bournemouth",
+   "giver": false,
    "lt": "0.5",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "d13f28ebaf146721743051a28a78e84e",
@@ -3005,7 +3003,7 @@
    "s": "under",
    "x": 3.0,
    "lt": "3",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "d13f28ebaf146721743051a28a78e84e",
@@ -3022,7 +3020,7 @@
    "team": "Napoli",
    "giver": true,
    "lt": "0.5/1",
-   "pct": 50
+   "pct": 51
   }
  ],
  "snap": {
@@ -4842,9 +4840,7 @@
  },
  "summary_sent": null,
  "diag": {
-  "espn": "14/14",
-  "espn_events": 22,
-  "t": 1797384119,
+  "t": 1797398490,
   "mode": "full",
   "event": "workflow_dispatch"
  }
