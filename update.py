@@ -358,12 +358,29 @@ _GEN = {"united", "city", "real", "town", "athletic", "club", "sporting", "saint
 
 def _tok(name):
     n = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode().lower()
-    return {t for t in re.sub(r"[^a-z0-9]+", " ", n).split() if len(t) >= 4 and t not in _GEN and not t.isdigit()}
+    return {t for t in re.sub(r"[^a-z0-9]+", " ", n).split() if len(t) >= 3 and t not in _GEN and not t.isdigit()}
+
+
+def _tm(x, y):
+    # คำเหมือนกัน หรือขึ้นต้นเหมือนกัน 5 ตัวขึ้นไป (kauno/kaunas, zalgiris)
+    return x == y or (len(x) >= 5 and len(y) >= 5 and x[:5] == y[:5])
 
 
 def _same(a, b):
     ta, tb = _tok(a), _tok(b)
-    return bool(ta and tb and ta & tb)
+    return any(_tm(x, y) for x in ta for y in tb)
+
+
+def _find(e, sc):
+    """หาสกอร์ของคู่ e: ชื่อตรงทั้งสองฝั่งก่อน ถ้าไม่เจอ ยอมรับฝั่งเดียวที่ตรงในเวลาเตะเดียวกัน (ทีมเดียวเล่นสองคู่พร้อมกันไม่ได้)"""
+    near = [x for x in sc if abs(x[0] - e["ts"]) < 4 * 3600]
+    for ts, h, a, gh, ga in near:
+        if _same(e["hn"], h) and _same(e["an"], a):
+            return gh, ga
+    one = [x for x in near if abs(x[0] - e["ts"]) < 2 * 3600 and (_same(e["hn"], x[1]) or _same(e["an"], x[2]))]
+    if len(one) == 1:
+        return one[0][3], one[0][4]
+    return None
 
 
 def espn_scores(days):
@@ -411,10 +428,9 @@ def settle(history):
         days = sorted({datetime.fromtimestamp(e["ts"] + d * 86400, timezone.utc).strftime("%Y%m%d") for e in pend for d in (0,)})
         sc = espn_scores(days)
         for e in pend:
-            for ts, h, a, gh, ga in sc:
-                if abs(ts - e["ts"]) < 4 * 3600 and _same(e["hn"], h) and _same(e["an"], a):
-                    _apply(e, gh, ga)
-                    break
+            r = _find(e, sc)
+            if r:
+                _apply(e, r[0], r[1])
         DIAG["espn"] = "%d/%d" % (sum(1 for e in pend if e.get("res") is not None), len(pend))
         DIAG["espn_events"] = len(sc)
         print("ESPN เช็กผลได้ %d จาก %d" % (sum(1 for e in pend if e.get("res") is not None), len(pend)))
@@ -989,7 +1005,7 @@ def run():
     matches = []
     # ล็อกคู่เด็ดเดิมที่ยังไม่เตะ ไม่เปลี่ยนคู่ที่แจกไปแล้ว
     locked = {m["id"]: m for m in old
-              if m.get("id") and m.get("v") == 5 and not m.get("nopick") and m["ts"] > now.timestamp() and (m.get("hp") or (m.get("ou") and not m["ou"].get("weak")))}
+              if m.get("id") and m.get("v") == 5 and not m.get("nopick") and m["ts"] > now.timestamp() and (m.get("hp") or m.get("ou") or m.get("lean"))}
     # คู่ที่จะคิดใหม่ (ไม่ได้ล็อก) ให้ลบรายการที่ยังไม่มีผลของคู่นั้นในประวัติ จะได้ไม่ค้างตัวเลือกเก่า
     redo = {x[1]["fixture"]["id"] for x in out} - set(locked)
     history = [e for e in history if not (e.get("res") is None and e["id"] in redo)]
