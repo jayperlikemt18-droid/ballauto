@@ -1,6 +1,6 @@
 {
- "ts": 1797571286,
- "updated": "ศุกร์ 18/12 12:21 น.",
+ "ts": 1797597831,
+ "updated": "ศุกร์ 18/12 19:43 น.",
  "date": "18/12/69",
  "matches": [
   {
@@ -25,20 +25,20 @@
    "ou": {
     "lab": "สูง 2.5",
     "line": "2.5",
-    "pct": 53,
+    "pct": 52,
     "weak": true,
     "s": "over",
     "x": 2.5
    },
    "hp": null,
    "pr": {
-    "h": 42,
-    "d": 27,
-    "a": 30
+    "h": 40,
+    "d": 28,
+    "a": 32
    },
    "lean": {
     "lab": "Goztepe +0/0.5",
-    "pct": 51,
+    "pct": 52,
     "side": "away",
     "h": 0.25,
     "team": "Goztepe",
@@ -83,18 +83,18 @@
    },
    "hp": null,
    "pr": {
-    "h": 16,
-    "d": 20,
-    "a": 64
+    "h": 15,
+    "d": 19,
+    "a": 66
    },
    "lean": {
-    "lab": "Kasimpasa SK +1/1.5",
+    "lab": "Fenerbahce -1/1.5",
     "pct": 52,
-    "side": "home",
-    "h": 1.25,
-    "team": "Kasimpasa SK",
+    "side": "away",
+    "h": -1.25,
+    "team": "Fenerbahce",
     "line": "1/1.5",
-    "giver": false
+    "giver": true
    },
    "elo": null,
    "hcs": [
@@ -123,18 +123,18 @@
    },
    "hc": "Lazio ต่อ 0.5",
    "ou": {
-    "lab": "สูง 3.5",
+    "lab": "ต่ำ 3.5",
     "line": "3.5",
-    "pct": 52,
+    "pct": 50,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 3.5
    },
    "hp": null,
    "pr": {
-    "h": 31,
+    "h": 30,
     "d": 24,
-    "a": 45
+    "a": 46
    },
    "lean": {
     "lab": "Lazio -0/0.5",
@@ -183,18 +183,18 @@
    },
    "hp": null,
    "pr": {
-    "h": 53,
-    "d": 25,
-    "a": 22
+    "h": 57,
+    "d": 23,
+    "a": 19
    },
    "lean": {
-    "lab": "Willem II +0.5/1",
-    "pct": 52,
-    "side": "away",
-    "h": 0.75,
-    "team": "Willem II",
+    "lab": "SC Telstar -0.5/1",
+    "pct": 53,
+    "side": "home",
+    "h": -0.75,
+    "team": "SC Telstar",
     "line": "0.5/1",
-    "giver": false
+    "giver": true
    },
    "elo": null,
    "hcs": [],
@@ -225,7 +225,7 @@
    "ou": {
     "lab": "สูง 3.5/4",
     "line": "3.5/4",
-    "pct": 52,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 3.75
@@ -233,7 +233,7 @@
    "hp": null,
    "pr": {
     "h": 73,
-    "d": 16,
+    "d": 15,
     "a": 12
    },
    "lean": {
@@ -283,18 +283,18 @@
    },
    "hp": null,
    "pr": {
-    "h": 11,
+    "h": 10,
     "d": 16,
-    "a": 73
+    "a": 75
    },
    "lean": {
-    "lab": "Inter Milan -1.5",
-    "pct": 53,
-    "side": "away",
-    "h": -1.5,
-    "team": "Inter Milan",
-    "line": "1.5",
-    "giver": true
+    "lab": "Lecce +1.5/2",
+    "pct": 52,
+    "side": "home",
+    "h": 1.75,
+    "team": "Lecce",
+    "line": "1.5/2",
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -327,16 +327,16 @@
    "ou": {
     "lab": "สูง 2/2.5",
     "line": "2/2.5",
-    "pct": 52,
+    "pct": 51,
     "weak": true,
     "s": "over",
     "x": 2.25
    },
    "hp": null,
    "pr": {
-    "h": 49,
-    "d": 27,
-    "a": 24
+    "h": 47,
+    "d": 28,
+    "a": 25
    },
    "lean": {
     "lab": "West Bromwich Albion -0/0.5",
@@ -2817,7 +2817,7 @@
    "s": "over",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 53
+   "pct": 52
   },
   {
    "id": "d1f98c3fc3a70c5b287e38df88abfb23",
@@ -2834,7 +2834,7 @@
    "team": "Goztepe",
    "giver": false,
    "lt": "0/0.5",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "f29d1de5158ec45a01d328bf59624bf1",
@@ -2860,11 +2860,11 @@
    "lg": "ซูเปอร์ลีก ตุรกี",
    "sp": "soccer_turkey_super_league",
    "res": null,
-   "k": "up",
-   "side": "home",
-   "h": 1.25,
-   "team": "Kasimpasa SK",
-   "giver": false,
+   "k": "hp",
+   "side": "away",
+   "h": -1.25,
+   "team": "Fenerbahce",
+   "giver": true,
    "lt": "1/1.5",
    "pct": 52
   },
@@ -2878,10 +2878,10 @@
    "sp": "soccer_italy_serie_a",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 3.5,
    "lt": "3.5",
-   "pct": 52
+   "pct": 50
   },
   {
    "id": "a59c135ff20f24b122d68dc19653f8b5",
@@ -2924,13 +2924,13 @@
    "lg": "เอเรดิวิซี่ เนเธอร์แลนด์",
    "sp": "soccer_netherlands_eredivisie",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 0.75,
-   "team": "Willem II",
-   "giver": false,
+   "k": "hp",
+   "side": "home",
+   "h": -0.75,
+   "team": "SC Telstar",
+   "giver": true,
    "lt": "0.5/1",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "026080c40e97796947786400a5843ec9",
@@ -2945,7 +2945,7 @@
    "s": "over",
    "x": 3.75,
    "lt": "3.5/4",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "026080c40e97796947786400a5843ec9",
@@ -2988,13 +2988,13 @@
    "lg": "เซเรีย อา อิตาลี",
    "sp": "soccer_italy_serie_a",
    "res": null,
-   "k": "hp",
-   "side": "away",
-   "h": -1.5,
-   "team": "Inter Milan",
-   "giver": true,
-   "lt": "1.5",
-   "pct": 53
+   "k": "up",
+   "side": "home",
+   "h": 1.75,
+   "team": "Lecce",
+   "giver": false,
+   "lt": "1.5/2",
+   "pct": 52
   },
   {
    "id": "96cbc54c1ea6c6e96fbd93cfab86b736",
@@ -3009,7 +3009,7 @@
    "s": "over",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "96cbc54c1ea6c6e96fbd93cfab86b736",
@@ -4963,8 +4963,8 @@
  },
  "summary_sent": null,
  "diag": {
-  "t": 1797571286,
+  "t": 1797597831,
   "mode": "full",
-  "event": "workflow_dispatch"
+  "event": "schedule"
  }
 }
