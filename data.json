@@ -1,8 +1,108 @@
 {
- "ts": 1797556900,
- "updated": "ศุกร์ 18/12 08:21 น.",
+ "ts": 1797564991,
+ "updated": "ศุกร์ 18/12 10:36 น.",
  "date": "18/12/69",
  "matches": [
+  {
+   "v": 5,
+   "sp": "soccer_turkey_super_league",
+   "id": "d1f98c3fc3a70c5b287e38df88abfb23",
+   "t": "00:00",
+   "d": "ศุกร์",
+   "ts": 1797613200,
+   "flag": "🇹🇷",
+   "lg": "ซูเปอร์ลีก ตุรกี",
+   "rk": 11,
+   "h": {
+    "n": "Amed SK",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/4fqdgh1783788571.png/small"
+   },
+   "a": {
+    "n": "Goztepe",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/9jwk7o1513952059.png/small"
+   },
+   "hc": "เสมอ",
+   "ou": {
+    "lab": "สูง 2.5",
+    "line": "2.5",
+    "pct": 53,
+    "weak": true,
+    "s": "over",
+    "x": 2.5
+   },
+   "hp": null,
+   "pr": {
+    "h": 42,
+    "d": 27,
+    "a": 30
+   },
+   "lean": {
+    "lab": "Goztepe +0/0.5",
+    "pct": 52,
+    "side": "away",
+    "h": 0.25,
+    "team": "Goztepe",
+    "line": "0/0.5",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "เสมอ"
+   ],
+   "ous": [
+    "2.5"
+   ],
+   "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_turkey_super_league",
+   "id": "f29d1de5158ec45a01d328bf59624bf1",
+   "t": "00:00",
+   "d": "ศุกร์",
+   "ts": 1797613200,
+   "flag": "🇹🇷",
+   "lg": "ซูเปอร์ลีก ตุรกี",
+   "rk": 11,
+   "h": {
+    "n": "Kasimpasa SK",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/uryxtp1448203236.png/small"
+   },
+   "a": {
+    "n": "Fenerbahce",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/twxxvs1448199691.png/small"
+   },
+   "hc": "Fenerbahce ต่อ 1",
+   "ou": {
+    "lab": "สูง 3",
+    "line": "3",
+    "pct": 53,
+    "weak": true,
+    "s": "over",
+    "x": 3.0
+   },
+   "hp": null,
+   "pr": {
+    "h": 16,
+    "d": 20,
+    "a": 64
+   },
+   "lean": {
+    "lab": "Kasimpasa SK +1/1.5",
+    "pct": 52,
+    "side": "home",
+    "h": 1.25,
+    "team": "Kasimpasa SK",
+    "line": "1/1.5",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "1"
+   ],
+   "ous": [],
+   "nopick": true
+  },
   {
    "v": 5,
    "sp": "soccer_italy_serie_a",
@@ -32,9 +132,9 @@
    },
    "hp": null,
    "pr": {
-    "h": 31,
+    "h": 30,
     "d": 24,
-    "a": 45
+    "a": 46
    },
    "lean": {
     "lab": "Lazio -0/0.5",
@@ -125,20 +225,20 @@
    "ou": {
     "lab": "สูง 3.5/4",
     "line": "3.5/4",
-    "pct": 51,
+    "pct": 52,
     "weak": true,
     "s": "over",
     "x": 3.75
    },
    "hp": null,
    "pr": {
-    "h": 71,
+    "h": 73,
     "d": 16,
-    "a": 13
+    "a": 12
    },
    "lean": {
     "lab": "Bayern Munich -1.5",
-    "pct": 50,
+    "pct": 52,
     "side": "home",
     "h": -1.5,
     "team": "Bayern Munich",
@@ -176,20 +276,20 @@
    "ou": {
     "lab": "สูง 3/3.5",
     "line": "3/3.5",
-    "pct": 52,
+    "pct": 51,
     "weak": true,
     "s": "over",
     "x": 3.25
    },
    "hp": null,
    "pr": {
-    "h": 11,
+    "h": 10,
     "d": 16,
-    "a": 73
+    "a": 74
    },
    "lean": {
     "lab": "Lecce +1.5/2",
-    "pct": 53,
+    "pct": 52,
     "side": "home",
     "h": 1.75,
     "team": "Lecce",
@@ -256,78 +356,6 @@
   }
  ],
  "history": [
-  {
-   "id": "0ee7d2de961840b4b4d87dbb1ba3655f",
-   "ts": 1797096600,
-   "d": "13/12",
-   "hn": "Borussia Monchengladbach",
-   "an": "Eintracht Frankfurt",
-   "lg": "บุนเดสลีกา เยอรมัน",
-   "sp": "soccer_germany_bundesliga",
-   "res": 1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 3.5,
-   "lt": "3.5",
-   "pct": 51,
-   "gh": 2,
-   "ga": 2
-  },
-  {
-   "id": "0ee7d2de961840b4b4d87dbb1ba3655f",
-   "ts": 1797096600,
-   "d": "13/12",
-   "hn": "Borussia Monchengladbach",
-   "an": "Eintracht Frankfurt",
-   "lg": "บุนเดสลีกา เยอรมัน",
-   "sp": "soccer_germany_bundesliga",
-   "res": 0.5,
-   "k": "up",
-   "side": "home",
-   "h": 0.25,
-   "team": "Borussia Monchengladbach",
-   "giver": false,
-   "lt": "0/0.5",
-   "pct": 50,
-   "gh": 2,
-   "ga": 2
-  },
-  {
-   "id": "2b8890e5bd604e0c0a81a306d2e26db5",
-   "ts": 1797104700,
-   "d": "13/12",
-   "hn": "Como",
-   "an": "Bologna",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": -0.5,
-   "k": "ou",
-   "s": "under",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 52,
-   "gh": 2,
-   "ga": 1
-  },
-  {
-   "id": "2b8890e5bd604e0c0a81a306d2e26db5",
-   "ts": 1797104700,
-   "d": "13/12",
-   "hn": "Como",
-   "an": "Bologna",
-   "lg": "เซเรีย อา อิตาลี",
-   "sp": "soccer_italy_serie_a",
-   "res": 1.0,
-   "k": "hp",
-   "side": "home",
-   "h": -0.5,
-   "team": "Como",
-   "giver": true,
-   "lt": "0.5",
-   "pct": 60,
-   "gh": 2,
-   "ga": 1
-  },
   {
    "id": "937d5d2a271843f9e36240ad5adde19d",
    "ts": 1797104700,
@@ -1992,12 +2020,14 @@
    "an": "HamKam",
    "lg": "Eliteserien - Norway",
    "sp": "soccer_norway_eliteserien",
-   "res": null,
+   "res": -1.0,
    "k": "ou",
    "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 52
+   "pct": 52,
+   "gh": 1,
+   "ga": 1
   },
   {
    "id": "cf715b8d49523aaaf8c55f1373c3ad40",
@@ -2007,14 +2037,16 @@
    "an": "HamKam",
    "lg": "Eliteserien - Norway",
    "sp": "soccer_norway_eliteserien",
-   "res": null,
+   "res": 0.5,
    "k": "up",
    "side": "home",
    "h": 0.25,
    "team": "Kongsvinger",
    "giver": false,
    "lt": "0/0.5",
-   "pct": 50
+   "pct": 50,
+   "gh": 1,
+   "ga": 1
   },
   {
    "id": "f8821ff1f7b5f6b0db786c525cd06754",
@@ -2773,6 +2805,70 @@
    "ga": 1
   },
   {
+   "id": "d1f98c3fc3a70c5b287e38df88abfb23",
+   "ts": 1797613200,
+   "d": "19/12",
+   "hn": "Amed SK",
+   "an": "Goztepe",
+   "lg": "ซูเปอร์ลีก ตุรกี",
+   "sp": "soccer_turkey_super_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.5,
+   "lt": "2.5",
+   "pct": 53
+  },
+  {
+   "id": "d1f98c3fc3a70c5b287e38df88abfb23",
+   "ts": 1797613200,
+   "d": "19/12",
+   "hn": "Amed SK",
+   "an": "Goztepe",
+   "lg": "ซูเปอร์ลีก ตุรกี",
+   "sp": "soccer_turkey_super_league",
+   "res": null,
+   "k": "up",
+   "side": "away",
+   "h": 0.25,
+   "team": "Goztepe",
+   "giver": false,
+   "lt": "0/0.5",
+   "pct": 52
+  },
+  {
+   "id": "f29d1de5158ec45a01d328bf59624bf1",
+   "ts": 1797613200,
+   "d": "19/12",
+   "hn": "Kasimpasa SK",
+   "an": "Fenerbahce",
+   "lg": "ซูเปอร์ลีก ตุรกี",
+   "sp": "soccer_turkey_super_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 53
+  },
+  {
+   "id": "f29d1de5158ec45a01d328bf59624bf1",
+   "ts": 1797613200,
+   "d": "19/12",
+   "hn": "Kasimpasa SK",
+   "an": "Fenerbahce",
+   "lg": "ซูเปอร์ลีก ตุรกี",
+   "sp": "soccer_turkey_super_league",
+   "res": null,
+   "k": "up",
+   "side": "home",
+   "h": 1.25,
+   "team": "Kasimpasa SK",
+   "giver": false,
+   "lt": "1/1.5",
+   "pct": 52
+  },
+  {
    "id": "a59c135ff20f24b122d68dc19653f8b5",
    "ts": 1797615000,
    "d": "19/12",
@@ -2849,7 +2945,7 @@
    "s": "over",
    "x": 3.75,
    "lt": "3.5/4",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "026080c40e97796947786400a5843ec9",
@@ -2866,7 +2962,7 @@
    "team": "Bayern Munich",
    "giver": true,
    "lt": "1.5",
-   "pct": 50
+   "pct": 52
   },
   {
    "id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -2881,7 +2977,7 @@
    "s": "over",
    "x": 3.25,
    "lt": "3/3.5",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -2898,7 +2994,7 @@
    "team": "Lecce",
    "giver": false,
    "lt": "1.5/2",
-   "pct": 53
+   "pct": 52
   },
   {
    "id": "96cbc54c1ea6c6e96fbd93cfab86b736",
@@ -3041,6 +3137,14 @@
   "96cbc54c1ea6c6e96fbd93cfab86b736": {
    "ts": 1797624000,
    "ou": 52
+  },
+  "d1f98c3fc3a70c5b287e38df88abfb23": {
+   "ts": 1797613200,
+   "ou": 53
+  },
+  "f29d1de5158ec45a01d328bf59624bf1": {
+   "ts": 1797613200,
+   "ou": 53
   }
  },
  "tn": {
@@ -3204,7 +3308,8 @@
   "kongsvinger": "คองส์วิงเกอร์",
   "sc telstar": "เทลสตาร์",
   "willem": "วิลเลม ทเว",
-  "เอเรดวซ เนเธอรแลนด": "เอเรดิวิซี เนเธอร์แลนด์"
+  "เอเรดวซ เนเธอรแลนด": "เอเรดิวิซี เนเธอร์แลนด์",
+  "amed sk": "อาเมด เอสเค"
  },
  "logos": {
   "Brentford": "https://r2.thesportsdb.com/images/media/team/badge/grv1aw1546453779.png/small",
@@ -3508,7 +3613,8 @@
   "Kongsvinger": "https://r2.thesportsdb.com/images/media/team/badge/fuhvsc1639777438.png/small",
   "HamKam": "https://r2.thesportsdb.com/images/media/team/badge/zft1oc1639776721.png/small",
   "SC Telstar": "https://r2.thesportsdb.com/images/media/team/badge/xg1ss31579463659.png/small",
-  "Willem II": "https://r2.thesportsdb.com/images/media/team/badge/ushlnc1666107465.png/small"
+  "Willem II": "https://r2.thesportsdb.com/images/media/team/badge/ushlnc1666107465.png/small",
+  "Amed SK": "https://r2.thesportsdb.com/images/media/team/badge/4fqdgh1783788571.png/small"
  },
  "sent": {
   "date": "18/12/69",
@@ -4846,8 +4952,8 @@
   },
   {
    "date": "12/12/69",
-   "text": "⚽️สรุปผลบอลวันที่ 12/12/69⚽️\n\n⚡ สเต็ป 3\n⏰21.30 พาเดอร์บอร์น 0⏳\n⏰22.00 เบรนท์ฟอร์ด ต่ำ 2.5/3⏳\n⏰23.15 เปแอสเช -1⏳\n————————————\n🔥 สเต็ป 5\n⏰21.30 พาเดอร์บอร์น 0⏳\n⏰22.00 เบรนท์ฟอร์ด ต่ำ 2.5/3⏳\n⏰22.00 อิปสวิช +0.5⏳\n⏰23.15 เปแอสเช -1⏳\n⏰00.00 เลชเช่ สูง 2.5⏳\n————————————\n💣 สเต็ป 7\n⏰21.30 พาเดอร์บอร์น 0⏳\n⏰22.00 เบรนท์ฟอร์ด ต่ำ 2.5/3⏳\n⏰22.00 อิปสวิช +0.5⏳\n⏰23.15 เปแอสเช -1⏳\n⏰00.00 เลชเช่ สูง 2.5⏳\n⏰02.45 โคโม่ ต่ำ 2.5/3❌½\n⏰02.45 เบรสต์ สูง 2.5❌\n————————————\n⭐ ตัวเน้นสุด\n🥇 เปแอสเช -1⏳\n🥈 พาเดอร์บอร์น 0⏳\n🥉 เบรนท์ฟอร์ด ต่ำ 2.5/3⏳",
-   "pending": 16
+   "text": "⚽️สรุปผลบอลวันที่ 12/12/69⚽️\n\n⚡ สเต็ป 3\n⏰21.30 พาเดอร์บอร์น 0⏳\n⏰22.00 เบรนท์ฟอร์ด ต่ำ 2.5/3⏳\n⏰23.15 เปแอสเช -1⏳\n————————————\n🔥 สเต็ป 5\n⏰21.30 พาเดอร์บอร์น 0⏳\n⏰22.00 เบรนท์ฟอร์ด ต่ำ 2.5/3⏳\n⏰22.00 อิปสวิช +0.5⏳\n⏰23.15 เปแอสเช -1⏳\n⏰00.00 เลชเช่ สูง 2.5⏳\n————————————\n💣 สเต็ป 7\n⏰21.30 พาเดอร์บอร์น 0⏳\n⏰22.00 เบรนท์ฟอร์ด ต่ำ 2.5/3⏳\n⏰22.00 อิปสวิช +0.5⏳\n⏰23.15 เปแอสเช -1⏳\n⏰00.00 เลชเช่ สูง 2.5⏳\n⏰02.45 โคโม่ ต่ำ 2.5/3⏳\n⏰02.45 เบรสต์ สูง 2.5❌\n————————————\n⭐ ตัวเน้นสุด\n🥇 เปแอสเช -1⏳\n🥈 พาเดอร์บอร์น 0⏳\n🥉 เบรนท์ฟอร์ด ต่ำ 2.5/3⏳",
+   "pending": 17
   }
  ],
  "summary": {
@@ -4857,9 +4963,9 @@
  },
  "summary_sent": null,
  "diag": {
-  "espn": "32/44",
+  "espn": "2/2",
   "espn_events": 33,
-  "t": 1797556900,
+  "t": 1797564991,
   "mode": "full",
   "event": "workflow_dispatch"
  }
