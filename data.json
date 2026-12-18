@@ -1,6 +1,6 @@
 {
- "ts": 1797564991,
- "updated": "ศุกร์ 18/12 10:36 น.",
+ "ts": 1797571286,
+ "updated": "ศุกร์ 18/12 12:21 น.",
  "date": "18/12/69",
  "matches": [
   {
@@ -38,7 +38,7 @@
    },
    "lean": {
     "lab": "Goztepe +0/0.5",
-    "pct": 52,
+    "pct": 51,
     "side": "away",
     "h": 0.25,
     "team": "Goztepe",
@@ -132,13 +132,13 @@
    },
    "hp": null,
    "pr": {
-    "h": 30,
+    "h": 31,
     "d": 24,
-    "a": 46
+    "a": 45
    },
    "lean": {
     "lab": "Lazio -0/0.5",
-    "pct": 52,
+    "pct": 53,
     "side": "away",
     "h": -0.25,
     "team": "Lazio",
@@ -274,27 +274,27 @@
    },
    "hc": "Inter Milan ต่อ 1.5",
    "ou": {
-    "lab": "สูง 3/3.5",
+    "lab": "ต่ำ 3/3.5",
     "line": "3/3.5",
     "pct": 51,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 3.25
    },
    "hp": null,
    "pr": {
-    "h": 10,
+    "h": 11,
     "d": 16,
-    "a": 74
+    "a": 73
    },
    "lean": {
-    "lab": "Lecce +1.5/2",
-    "pct": 52,
-    "side": "home",
-    "h": 1.75,
-    "team": "Lecce",
-    "line": "1.5/2",
-    "giver": false
+    "lab": "Inter Milan -1.5",
+    "pct": 53,
+    "side": "away",
+    "h": -1.5,
+    "team": "Inter Milan",
+    "line": "1.5",
+    "giver": true
    },
    "elo": null,
    "hcs": [
@@ -334,18 +334,18 @@
    },
    "hp": null,
    "pr": {
-    "h": 50,
+    "h": 49,
     "d": 27,
-    "a": 23
+    "a": 24
    },
    "lean": {
-    "lab": "Sheffield United +0.5",
+    "lab": "West Bromwich Albion -0/0.5",
     "pct": 52,
-    "side": "away",
-    "h": 0.5,
-    "team": "Sheffield United",
-    "line": "0.5",
-    "giver": false
+    "side": "home",
+    "h": -0.25,
+    "team": "West Bromwich Albion",
+    "line": "0/0.5",
+    "giver": true
    },
    "elo": null,
    "hcs": [],
@@ -2834,7 +2834,7 @@
    "team": "Goztepe",
    "giver": false,
    "lt": "0/0.5",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "f29d1de5158ec45a01d328bf59624bf1",
@@ -2898,7 +2898,7 @@
    "team": "Lazio",
    "giver": true,
    "lt": "0/0.5",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "986482be02b11ae3818dd624e2463771",
@@ -2974,7 +2974,7 @@
    "sp": "soccer_italy_serie_a",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 3.25,
    "lt": "3/3.5",
    "pct": 51
@@ -2988,13 +2988,13 @@
    "lg": "เซเรีย อา อิตาลี",
    "sp": "soccer_italy_serie_a",
    "res": null,
-   "k": "up",
-   "side": "home",
-   "h": 1.75,
-   "team": "Lecce",
-   "giver": false,
-   "lt": "1.5/2",
-   "pct": 52
+   "k": "hp",
+   "side": "away",
+   "h": -1.5,
+   "team": "Inter Milan",
+   "giver": true,
+   "lt": "1.5",
+   "pct": 53
   },
   {
    "id": "96cbc54c1ea6c6e96fbd93cfab86b736",
@@ -3020,12 +3020,12 @@
    "lg": "แชมเปี้ยนชิป อังกฤษ",
    "sp": "soccer_efl_champ",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 0.5,
-   "team": "Sheffield United",
-   "giver": false,
-   "lt": "0.5",
+   "k": "hp",
+   "side": "home",
+   "h": -0.25,
+   "team": "West Bromwich Albion",
+   "giver": true,
+   "lt": "0/0.5",
    "pct": 52
   }
  ],
@@ -4963,9 +4963,7 @@
  },
  "summary_sent": null,
  "diag": {
-  "espn": "2/2",
-  "espn_events": 33,
-  "t": 1797564991,
+  "t": 1797571286,
   "mode": "full",
   "event": "workflow_dispatch"
  }
