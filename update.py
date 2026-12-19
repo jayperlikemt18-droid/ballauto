@@ -356,8 +356,14 @@ ESPN_SLUGS = ["all", "eng.1", "eng.2", "eng.3", "eng.4", "esp.1", "esp.2", "ger.
 _GEN = {"united", "city", "real", "town", "athletic", "club", "sporting", "saint", "sport", "dynamo", "inter", "de", "fc", "cf", "afc", "sc"}
 
 
+_ALIAS = [("internazionale", "inter milan"), ("munchen", "munich"), ("koln", "cologne"), ("paris saint germain", "psg"),
+          ("paris saint-germain", "psg"), ("sporting lisbon", "sporting cp"), ("man utd", "manchester united"), ("man city", "manchester city")]
+
+
 def _tok(name):
     n = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode().lower()
+    for a_, b_ in _ALIAS:  # ชื่อเดียวกันที่แต่ละเว็บเขียนต่างกัน
+        n = n.replace(a_, b_)
     return {t for t in re.sub(r"[^a-z0-9]+", " ", n).split() if len(t) >= 3 and t not in _GEN and not t.isdigit()}
 
 
@@ -380,6 +386,16 @@ def _find(e, sc):
     one = [x for x in near if abs(x[0] - e["ts"]) < 2 * 3600 and (_same(e["hn"], x[1]) or _same(e["an"], x[2]))]
     if len(one) == 1:
         return one[0][3], one[0][4]
+    # สุดท้าย: เทียบความคล้ายของตัวอักษร เวลาเตะใกล้กัน เลือกคู่ที่คล้ายสุดและต้องชนะคู่อื่นชัด
+    import difflib
+    def sim(a, b):
+        a = " ".join(sorted(_tok(a))) or (a or "").lower()
+        b = " ".join(sorted(_tok(b))) or (b or "").lower()
+        return difflib.SequenceMatcher(None, a, b).ratio()
+    cand = sorted(((sim(e["hn"], x[1]) + sim(e["an"], x[2]), x) for x in near if abs(x[0] - e["ts"]) < 2 * 3600),
+                  key=lambda z: -z[0])
+    if cand and cand[0][0] >= 0.9 and (len(cand) == 1 or cand[0][0] - cand[1][0] >= 0.25):
+        return cand[0][1][3], cand[0][1][4]
     return None
 
 
@@ -431,6 +447,7 @@ def settle(history):
             r = _find(e, sc)
             if r:
                 _apply(e, r[0], r[1])
+        DIAG["unmatched"] = ["%s - %s" % (e["hn"], e["an"]) for e in pend if e.get("res") is None][:12]
         DIAG["espn"] = "%d/%d" % (sum(1 for e in pend if e.get("res") is not None), len(pend))
         DIAG["espn_events"] = len(sc)
         print("ESPN เช็กผลได้ %d จาก %d" % (sum(1 for e in pend if e.get("res") is not None), len(pend)))
