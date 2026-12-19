@@ -1,6 +1,6 @@
 {
- "ts": 1797657686,
- "updated": "เสาร์ 19/12 12:21 น.",
+ "ts": 1797677188,
+ "updated": "เสาร์ 19/12 17:46 น.",
  "date": "19/12/69",
  "matches": [
   {
@@ -33,12 +33,12 @@
    "hp": null,
    "pr": {
     "h": 48,
-    "d": 25,
-    "a": 27
+    "d": 26,
+    "a": 26
    },
    "lean": {
     "lab": "Newcastle United +0.5",
-    "pct": 51,
+    "pct": 52,
     "side": "away",
     "h": 0.5,
     "team": "Newcastle United",
@@ -74,7 +74,7 @@
    "ou": {
     "lab": "สูง 2.5",
     "line": "2.5",
-    "pct": 54,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 2.5
@@ -133,7 +133,7 @@
    "hp": null,
    "pr": {
     "h": 38,
-    "d": 27,
+    "d": 28,
     "a": 35
    },
    "lean": {
@@ -274,12 +274,12 @@
    },
    "hc": "Swansea City ต่อ 1.5",
    "ou": {
-    "lab": "ต่ำ 3",
-    "line": "3",
-    "pct": 52,
+    "lab": "สูง 2.5/3",
+    "line": "2.5/3",
+    "pct": 53,
     "weak": true,
-    "s": "under",
-    "x": 3.0
+    "s": "over",
+    "x": 2.75
    },
    "hp": null,
    "pr": {
@@ -289,7 +289,7 @@
    },
    "lean": {
     "lab": "Swansea City -1",
-    "pct": 51,
+    "pct": 52,
     "side": "home",
     "h": -1.0,
     "team": "Swansea City",
@@ -395,12 +395,12 @@
    "hp": null,
    "pr": {
     "h": 53,
-    "d": 25,
+    "d": 26,
     "a": 22
    },
    "lean": {
     "lab": "Sassuolo -0.5",
-    "pct": 53,
+    "pct": 52,
     "side": "home",
     "h": -0.5,
     "team": "Sassuolo",
@@ -415,6 +415,66 @@
     "2.5"
    ],
    "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_germany_bundesliga",
+   "id": "89ba6600a4435ce9f3105249d817181f",
+   "t": "21:30",
+   "d": "เสาร์",
+   "ts": 1797690600,
+   "flag": "🇩🇪",
+   "lg": "บุนเดสลีกา เยอรมัน",
+   "rk": 1,
+   "h": {
+    "n": "Augsburg",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/xqyyvq1473453233.png/small"
+   },
+   "a": {
+    "n": "SC Paderborn",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/kddvva1566048058.png/small"
+   },
+   "hc": "Augsburg ต่อ 1",
+   "ou": {
+    "lab": "สูง 3.5",
+    "line": "3.5",
+    "pct": 51,
+    "weak": true,
+    "s": "over",
+    "x": 3.5
+   },
+   "hp": {
+    "lab": "Augsburg -1",
+    "pct": 60,
+    "cp": 52,
+    "team": "Augsburg",
+    "giver": true,
+    "lt": "1",
+    "side": "home",
+    "h": -1.0
+   },
+   "pr": {
+    "h": 60,
+    "d": 21,
+    "a": 20
+   },
+   "lean": {
+    "lab": "Augsburg -1",
+    "pct": 52,
+    "side": "home",
+    "h": -1.0,
+    "team": "Augsburg",
+    "line": "1",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "1"
+   ],
+   "ous": [
+    "3.5"
+   ],
+   "lock": true
   },
   {
    "v": 5,
@@ -479,65 +539,6 @@
   {
    "v": 5,
    "sp": "soccer_germany_bundesliga",
-   "id": "89ba6600a4435ce9f3105249d817181f",
-   "t": "21:30",
-   "d": "เสาร์",
-   "ts": 1797690600,
-   "flag": "🇩🇪",
-   "lg": "บุนเดสลีกา เยอรมัน",
-   "rk": 1,
-   "h": {
-    "n": "Augsburg",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/xqyyvq1473453233.png/small"
-   },
-   "a": {
-    "n": "SC Paderborn",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/kddvva1566048058.png/small"
-   },
-   "hc": "Augsburg ต่อ 1",
-   "ou": {
-    "lab": "สูง 3.5",
-    "line": "3.5",
-    "pct": 51,
-    "weak": true,
-    "s": "over",
-    "x": 3.5
-   },
-   "hp": {
-    "lab": "Augsburg -1",
-    "pct": 60,
-    "cp": 52,
-    "team": "Augsburg",
-    "giver": true,
-    "lt": "1",
-    "side": "home",
-    "h": -1.0
-   },
-   "pr": {
-    "h": 60,
-    "d": 21,
-    "a": 20
-   },
-   "lean": {
-    "lab": "Augsburg -1",
-    "pct": 52,
-    "side": "home",
-    "h": -1.0,
-    "team": "Augsburg",
-    "line": "1",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "1"
-   ],
-   "ous": [
-    "3.5"
-   ]
-  },
-  {
-   "v": 5,
-   "sp": "soccer_germany_bundesliga",
    "id": "592b678b0f51776333175cc4990ca4fd",
    "t": "21:30",
    "d": "เสาร์",
@@ -557,7 +558,7 @@
    "ou": {
     "lab": "สูง 3",
     "line": "3",
-    "pct": 51,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 3.0
@@ -565,8 +566,8 @@
    "hp": null,
    "pr": {
     "h": 47,
-    "d": 25,
-    "a": 28
+    "d": 24,
+    "a": 29
    },
    "lean": {
     "lab": "1. FC Köln +0.5",
@@ -606,20 +607,20 @@
    "ou": {
     "lab": "สูง 3",
     "line": "3",
-    "pct": 52,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 3.0
    },
    "hp": null,
    "pr": {
-    "h": 54,
+    "h": 55,
     "d": 23,
-    "a": 23
+    "a": 22
    },
    "lean": {
     "lab": "Elversberg -0.5/1",
-    "pct": 50,
+    "pct": 52,
     "side": "home",
     "h": -0.75,
     "team": "Elversberg",
@@ -837,7 +838,7 @@
    "ou": {
     "lab": "ต่ำ 2.5",
     "line": "2.5",
-    "pct": 53,
+    "pct": 54,
     "weak": true,
     "s": "under",
     "x": 2.5
@@ -886,7 +887,7 @@
    "ou": {
     "lab": "สูง 3",
     "line": "3",
-    "pct": 50,
+    "pct": 51,
     "weak": true,
     "s": "over",
     "x": 3.0
@@ -899,7 +900,7 @@
    },
    "lean": {
     "lab": "Blackburn Rovers +1",
-    "pct": 52,
+    "pct": 51,
     "side": "away",
     "h": 1.0,
     "team": "Blackburn Rovers",
@@ -910,7 +911,9 @@
    "hcs": [
     "1.5"
    ],
-   "ous": [],
+   "ous": [
+    "2.5"
+   ],
    "nopick": true
   },
   {
@@ -943,7 +946,7 @@
    "hp": null,
    "pr": {
     "h": 37,
-    "d": 29,
+    "d": 28,
     "a": 35
    },
    "lean": {
@@ -1035,12 +1038,12 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "ต่ำ 2.5/3",
-    "line": "2.5/3",
-    "pct": 51,
+    "lab": "สูง 2.5",
+    "line": "2.5",
+    "pct": 54,
     "weak": true,
-    "s": "under",
-    "x": 2.75
+    "s": "over",
+    "x": 2.5
    },
    "hp": null,
    "pr": {
@@ -1086,22 +1089,22 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "ต่ำ 2/2.5",
+    "lab": "สูง 2/2.5",
     "line": "2/2.5",
     "pct": 50,
     "weak": true,
-    "s": "under",
+    "s": "over",
     "x": 2.25
    },
    "hp": null,
    "pr": {
     "h": 41,
     "d": 29,
-    "a": 30
+    "a": 31
    },
    "lean": {
     "lab": "Queens Park Rangers +0/0.5",
-    "pct": 53,
+    "pct": 54,
     "side": "away",
     "h": 0.25,
     "team": "Queens Park Rangers",
@@ -1152,7 +1155,7 @@
    },
    "lean": {
     "lab": "Valencia -0/0.5",
-    "pct": 52,
+    "pct": 51,
     "side": "home",
     "h": -0.25,
     "team": "Valencia",
@@ -1195,16 +1198,16 @@
    },
    "hp": null,
    "pr": {
-    "h": 37,
+    "h": 36,
     "d": 27,
     "a": 37
    },
    "lean": {
-    "lab": "AC Milan 0",
-    "pct": 50,
-    "side": "home",
-    "h": 0.0,
-    "team": "AC Milan",
+    "lab": "Como 0",
+    "pct": 51,
+    "side": "away",
+    "h": -0.0,
+    "team": "Como",
     "line": "0",
     "giver": false
    },
@@ -1237,18 +1240,18 @@
    },
    "hc": "Liverpool ต่อ 0.5",
    "ou": {
-    "lab": "สูง 3",
-    "line": "3",
-    "pct": 50,
+    "lab": "ต่ำ 3/3.5",
+    "line": "3/3.5",
+    "pct": 52,
     "weak": true,
-    "s": "over",
-    "x": 3.0
+    "s": "under",
+    "x": 3.25
    },
    "hp": null,
    "pr": {
-    "h": 51,
+    "h": 50,
     "d": 25,
-    "a": 24
+    "a": 25
    },
    "lean": {
     "lab": "Liverpool -0.5",
@@ -1264,7 +1267,7 @@
     "0.5"
    ],
    "ous": [
-    "3"
+    "3.25"
    ],
    "nopick": true
   },
@@ -1288,34 +1291,34 @@
    },
    "hc": "RB Leipzig ต่อ 1",
    "ou": {
-    "lab": "สูง 3.5/4",
-    "line": "3.5/4",
+    "lab": "ต่ำ 4",
+    "line": "4",
     "pct": 51,
     "weak": true,
-    "s": "over",
-    "x": 3.75
+    "s": "under",
+    "x": 4.0
    },
    "hp": null,
    "pr": {
-    "h": 53,
-    "d": 22,
-    "a": 25
+    "h": 52,
+    "d": 21,
+    "a": 26
    },
    "lean": {
-    "lab": "RB Leipzig -0.5/1",
-    "pct": 50,
-    "side": "home",
-    "h": -0.75,
-    "team": "RB Leipzig",
+    "lab": "Borussia Dortmund +0.5/1",
+    "pct": 51,
+    "side": "away",
+    "h": 0.75,
+    "team": "Borussia Dortmund",
     "line": "0.5/1",
-    "giver": true
+    "giver": false
    },
    "elo": null,
    "hcs": [
     "1"
    ],
    "ous": [
-    "3.5"
+    "4"
    ],
    "nopick": true
   },
@@ -1341,7 +1344,7 @@
    "ou": {
     "lab": "ต่ำ 3",
     "line": "3",
-    "pct": 52,
+    "pct": 54,
     "weak": true,
     "s": "under",
     "x": 3.0
@@ -1354,7 +1357,7 @@
    },
    "lean": {
     "lab": "Villarreal -0/0.5",
-    "pct": 51,
+    "pct": 52,
     "side": "away",
     "h": -0.25,
     "team": "Villarreal",
@@ -1399,13 +1402,13 @@
    },
    "hp": null,
    "pr": {
-    "h": 48,
-    "d": 26,
-    "a": 26
+    "h": 45,
+    "d": 27,
+    "a": 28
    },
    "lean": {
     "lab": "Juventus +0.5",
-    "pct": 51,
+    "pct": 54,
     "side": "away",
     "h": 0.5,
     "team": "Juventus",
@@ -3205,7 +3208,7 @@
    "team": "Newcastle United",
    "giver": false,
    "lt": "0.5",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "b2f32707c4c710e7e6990083eb43f6c4",
@@ -3220,7 +3223,7 @@
    "s": "over",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 54
+   "pct": 53
   },
   {
    "id": "b2f32707c4c710e7e6990083eb43f6c4",
@@ -3345,10 +3348,10 @@
    "sp": "soccer_efl_champ",
    "res": null,
    "k": "ou",
-   "s": "under",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 52
+   "s": "over",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 53
   },
   {
    "id": "605eac3313b1367fa84ee7bddc2e4fce",
@@ -3365,7 +3368,7 @@
    "team": "Swansea City",
    "giver": true,
    "lt": "1",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "4e063d889e9d5d8bc623315204500961",
@@ -3429,7 +3432,7 @@
    "team": "Sassuolo",
    "giver": true,
    "lt": "0.5",
-   "pct": 53
+   "pct": 52
   },
   {
    "id": "93366399c3dcfe51628430ae56bb543d",
@@ -3508,7 +3511,7 @@
    "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 51
+   "pct": 53
   },
   {
    "id": "592b678b0f51776333175cc4990ca4fd",
@@ -3540,7 +3543,7 @@
    "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "49b6a52e56428849ae93399bf72cae75",
@@ -3557,7 +3560,7 @@
    "team": "Elversberg",
    "giver": true,
    "lt": "0.5/1",
-   "pct": 50
+   "pct": 52
   },
   {
    "id": "071f9e0e91b0a046d4ea64ceb0634310",
@@ -3668,7 +3671,7 @@
    "s": "under",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 53
+   "pct": 54
   },
   {
    "id": "66284619d2539becc21eabc92bcfdc67",
@@ -3700,7 +3703,7 @@
    "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "02ace7616ffddd2ba9e6334067f28600",
@@ -3717,7 +3720,7 @@
    "team": "Blackburn Rovers",
    "giver": false,
    "lt": "1",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "716a71781cfd2a2fe8c573ce066ec64a",
@@ -3793,10 +3796,10 @@
    "sp": "soccer_efl_champ",
    "res": null,
    "k": "ou",
-   "s": "under",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 51
+   "s": "over",
+   "x": 2.5,
+   "lt": "2.5",
+   "pct": 54
   },
   {
    "id": "ebc41bd1b9bad71c2a6bae1d6acea5f7",
@@ -3825,7 +3828,7 @@
    "sp": "soccer_efl_champ",
    "res": null,
    "k": "ou",
-   "s": "under",
+   "s": "over",
    "x": 2.25,
    "lt": "2/2.5",
    "pct": 50
@@ -3845,7 +3848,7 @@
    "team": "Queens Park Rangers",
    "giver": false,
    "lt": "0/0.5",
-   "pct": 53
+   "pct": 54
   },
   {
    "id": "3e1b08cd98612c721defb58a375b1920",
@@ -3877,7 +3880,7 @@
    "team": "Valencia",
    "giver": true,
    "lt": "0/0.5",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "63ec986b44f57f7b3ac8236fcb1f5436",
@@ -3904,12 +3907,12 @@
    "sp": "soccer_italy_serie_a",
    "res": null,
    "k": "hp",
-   "side": "home",
-   "h": 0.0,
-   "team": "AC Milan",
+   "side": "away",
+   "h": -0.0,
+   "team": "Como",
    "giver": false,
    "lt": "0",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "6a21bda9a4928a268d1cf1c325cc4c2e",
@@ -3921,10 +3924,10 @@
    "sp": "soccer_epl",
    "res": null,
    "k": "ou",
-   "s": "over",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 50
+   "s": "under",
+   "x": 3.25,
+   "lt": "3/3.5",
+   "pct": 52
   },
   {
    "id": "6a21bda9a4928a268d1cf1c325cc4c2e",
@@ -3953,9 +3956,9 @@
    "sp": "soccer_germany_bundesliga",
    "res": null,
    "k": "ou",
-   "s": "over",
-   "x": 3.75,
-   "lt": "3.5/4",
+   "s": "under",
+   "x": 4.0,
+   "lt": "4",
    "pct": 51
   },
   {
@@ -3967,13 +3970,13 @@
    "lg": "บุนเดสลีกา เยอรมัน",
    "sp": "soccer_germany_bundesliga",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.75,
-   "team": "RB Leipzig",
-   "giver": true,
+   "k": "up",
+   "side": "away",
+   "h": 0.75,
+   "team": "Borussia Dortmund",
+   "giver": false,
    "lt": "0.5/1",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "031ed5df797e224f00ff459e454c7013",
@@ -3988,7 +3991,7 @@
    "s": "under",
    "x": 3.0,
    "lt": "3",
-   "pct": 52
+   "pct": 54
   },
   {
    "id": "031ed5df797e224f00ff459e454c7013",
@@ -4005,7 +4008,7 @@
    "team": "Villarreal",
    "giver": true,
    "lt": "0/0.5",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "609b2e14389497dc5d19d823b8afba64",
@@ -4037,7 +4040,7 @@
    "team": "Juventus",
    "giver": false,
    "lt": "0.5",
-   "pct": 51
+   "pct": 54
   },
   {
    "id": "c12d606772a0fb6a8391f1fb99b89f91",
@@ -6109,8 +6112,8 @@
  },
  "summary_sent": null,
  "diag": {
-  "t": 1797657687,
+  "t": 1797677189,
   "mode": "full",
-  "event": "workflow_dispatch"
+  "event": "schedule"
  }
 }
