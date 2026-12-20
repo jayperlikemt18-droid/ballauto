@@ -1,6 +1,6 @@
 {
- "ts": 1797744086,
- "updated": "อาทิตย์ 20/12 12:21 น.",
+ "ts": 1797763811,
+ "updated": "อาทิตย์ 20/12 17:50 น.",
  "date": "20/12/69",
  "matches": [
   {
@@ -81,34 +81,34 @@
    },
    "hc": "Fiorentina ต่อ 0/0.5",
    "ou": {
-    "lab": "สูง 2.5",
-    "line": "2.5",
+    "lab": "ต่ำ 2.5/3",
+    "line": "2.5/3",
     "pct": 51,
     "weak": true,
-    "s": "over",
-    "x": 2.5
+    "s": "under",
+    "x": 2.75
    },
    "hp": null,
    "pr": {
-    "h": 45,
+    "h": 47,
     "d": 28,
-    "a": 27
+    "a": 25
    },
    "lean": {
-    "lab": "Fiorentina -0/0.5",
-    "pct": 53,
-    "side": "home",
-    "h": -0.25,
-    "team": "Fiorentina",
-    "line": "0/0.5",
-    "giver": true
+    "lab": "Bologna +0.5",
+    "pct": 54,
+    "side": "away",
+    "h": 0.5,
+    "team": "Bologna",
+    "line": "0.5",
+    "giver": false
    },
    "elo": null,
    "hcs": [
     "0/0.5"
    ],
    "ous": [
-    "2.5"
+    "2.75"
    ],
    "nopick": true
   },
@@ -169,7 +169,8 @@
    ],
    "ous": [
     "3"
-   ]
+   ],
+   "lock": true
   },
   {
    "v": 5,
@@ -193,25 +194,25 @@
    "ou": {
     "lab": "ต่ำ 3.5",
     "line": "3.5",
-    "pct": 52,
+    "pct": 51,
     "weak": true,
     "s": "under",
     "x": 3.5
    },
    "hp": null,
    "pr": {
-    "h": 45,
-    "d": 24,
+    "h": 46,
+    "d": 25,
     "a": 30
    },
    "lean": {
-    "lab": "Feyenoord -0/0.5",
+    "lab": "FC Twente Enschede +0.5",
     "pct": 53,
-    "side": "home",
-    "h": -0.25,
-    "team": "Feyenoord",
-    "line": "0/0.5",
-    "giver": true
+    "side": "away",
+    "h": 0.5,
+    "team": "FC Twente Enschede",
+    "line": "0.5",
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -242,22 +243,22 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "สูง 3/3.5",
-    "line": "3/3.5",
+    "lab": "ต่ำ 3.5",
+    "line": "3.5",
     "pct": 52,
     "weak": true,
-    "s": "over",
-    "x": 3.25
+    "s": "under",
+    "x": 3.5
    },
    "hp": null,
    "pr": {
-    "h": 37,
+    "h": 36,
     "d": 24,
-    "a": 39
+    "a": 40
    },
    "lean": {
     "lab": "Groningen 0",
-    "pct": 53,
+    "pct": 52,
     "side": "away",
     "h": -0.0,
     "team": "Groningen",
@@ -353,22 +354,22 @@
    },
    "hc": "Sunderland ต่อ 0/0.5",
    "ou": {
-    "lab": "ต่ำ 2.5",
-    "line": "2.5",
-    "pct": 53,
+    "lab": "สูง 2/2.5",
+    "line": "2/2.5",
+    "pct": 52,
     "weak": true,
-    "s": "under",
-    "x": 2.5
+    "s": "over",
+    "x": 2.25
    },
    "hp": null,
    "pr": {
     "h": 39,
-    "d": 29,
+    "d": 30,
     "a": 31
    },
    "lean": {
     "lab": "Crystal Palace +0/0.5",
-    "pct": 53,
+    "pct": 54,
     "side": "away",
     "h": 0.25,
     "team": "Crystal Palace",
@@ -380,7 +381,7 @@
     "0/0.5"
    ],
    "ous": [
-    "2.5"
+    "2.25"
    ],
    "nopick": true
   },
@@ -406,25 +407,25 @@
    "ou": {
     "lab": "สูง 2/2.5",
     "line": "2/2.5",
-    "pct": 51,
+    "pct": 50,
     "weak": true,
     "s": "over",
     "x": 2.25
    },
    "hp": null,
    "pr": {
-    "h": 44,
-    "d": 29,
-    "a": 27
+    "h": 42,
+    "d": 30,
+    "a": 28
    },
    "lean": {
-    "lab": "Nottingham Forest -0/0.5",
-    "pct": 51,
-    "side": "home",
-    "h": -0.25,
-    "team": "Nottingham Forest",
+    "lab": "Everton +0/0.5",
+    "pct": 50,
+    "side": "away",
+    "h": 0.25,
+    "team": "Everton",
     "line": "0/0.5",
-    "giver": true
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -457,20 +458,20 @@
    "ou": {
     "lab": "สูง 2/2.5",
     "line": "2/2.5",
-    "pct": 52,
+    "pct": 51,
     "weak": true,
     "s": "over",
     "x": 2.25
    },
    "hp": null,
    "pr": {
-    "h": 47,
+    "h": 46,
     "d": 30,
-    "a": 23
+    "a": 24
    },
    "lean": {
     "lab": "Cagliari +0.5",
-    "pct": 53,
+    "pct": 54,
     "side": "away",
     "h": 0.5,
     "team": "Cagliari",
@@ -506,22 +507,22 @@
    },
    "hc": "Venezia ต่อ 0/0.5",
    "ou": {
-    "lab": "สูง 2.5/3",
-    "line": "2.5/3",
-    "pct": 50,
+    "lab": "สูง 2.5",
+    "line": "2.5",
+    "pct": 53,
     "weak": true,
     "s": "over",
-    "x": 2.75
+    "x": 2.5
    },
    "hp": null,
    "pr": {
-    "h": 41,
-    "d": 28,
+    "h": 39,
+    "d": 29,
     "a": 31
    },
    "lean": {
     "lab": "Monza +0/0.5",
-    "pct": 52,
+    "pct": 54,
     "side": "away",
     "h": 0.25,
     "team": "Monza",
@@ -559,20 +560,20 @@
    "ou": {
     "lab": "ต่ำ 3",
     "line": "3",
-    "pct": 52,
+    "pct": 51,
     "weak": true,
     "s": "under",
     "x": 3.0
    },
    "hp": null,
    "pr": {
-    "h": 47,
+    "h": 48,
     "d": 26,
-    "a": 28
+    "a": 26
    },
    "lean": {
     "lab": "VfB Stuttgart +0.5",
-    "pct": 52,
+    "pct": 53,
     "side": "away",
     "h": 0.5,
     "team": "VfB Stuttgart",
@@ -606,22 +607,22 @@
    },
    "hc": "Atlético Madrid ต่อ 1",
    "ou": {
-    "lab": "สูง 2/2.5",
+    "lab": "ต่ำ 2/2.5",
     "line": "2/2.5",
-    "pct": 50,
+    "pct": 52,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 2.25
    },
    "hp": null,
    "pr": {
     "h": 26,
-    "d": 28,
+    "d": 29,
     "a": 46
    },
    "lean": {
     "lab": "Celta Vigo +0.5",
-    "pct": 55,
+    "pct": 53,
     "side": "home",
     "h": 0.5,
     "team": "Celta Vigo",
@@ -692,7 +693,8 @@
    ],
    "ous": [
     "3.5"
-   ]
+   ],
+   "lock": true
   },
   {
    "v": 5,
@@ -723,9 +725,9 @@
    },
    "hp": null,
    "pr": {
-    "h": 69,
-    "d": 18,
-    "a": 13
+    "h": 71,
+    "d": 17,
+    "a": 12
    },
    "lean": {
     "lab": "Manchester United +1.5",
@@ -767,7 +769,7 @@
    "ou": {
     "lab": "สูง 3/3.5",
     "line": "3/3.5",
-    "pct": 52,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 3.25
@@ -818,25 +820,25 @@
    "ou": {
     "lab": "ต่ำ 2/2.5",
     "line": "2/2.5",
-    "pct": 53,
+    "pct": 51,
     "weak": true,
     "s": "under",
     "x": 2.25
    },
    "hp": null,
    "pr": {
-    "h": 42,
+    "h": 43,
     "d": 31,
-    "a": 27
+    "a": 26
    },
    "lean": {
-    "lab": "Udinese +0/0.5",
-    "pct": 50,
-    "side": "away",
-    "h": 0.25,
-    "team": "Udinese",
+    "lab": "Genoa -0/0.5",
+    "pct": 51,
+    "side": "home",
+    "h": -0.25,
+    "team": "Genoa",
     "line": "0/0.5",
-    "giver": false
+    "giver": true
    },
    "elo": null,
    "hcs": [
@@ -881,13 +883,13 @@
     "a": 22
    },
    "lean": {
-    "lab": "Elche CF +0.5/1",
+    "lab": "Alavés -0.5",
     "pct": 53,
-    "side": "away",
-    "h": 0.75,
-    "team": "Elche CF",
-    "line": "0.5/1",
-    "giver": false
+    "side": "home",
+    "h": -0.5,
+    "team": "Alavés",
+    "line": "0.5",
+    "giver": true
    },
    "elo": null,
    "hcs": [
@@ -920,7 +922,7 @@
    "ou": {
     "lab": "สูง 2/2.5",
     "line": "2/2.5",
-    "pct": 51,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 2.25
@@ -929,11 +931,11 @@
    "pr": {
     "h": 39,
     "d": 30,
-    "a": 31
+    "a": 32
    },
    "lean": {
     "lab": "Levante +0/0.5",
-    "pct": 54,
+    "pct": 53,
     "side": "away",
     "h": 0.25,
     "team": "Levante",
@@ -969,15 +971,15 @@
    "ou": {
     "lab": "ต่ำ 3",
     "line": "3",
-    "pct": 51,
+    "pct": 52,
     "weak": true,
     "s": "under",
     "x": 3.0
    },
    "hp": null,
    "pr": {
-    "h": 42,
-    "d": 26,
+    "h": 41,
+    "d": 27,
     "a": 32
    },
    "lean": {
@@ -1076,17 +1078,17 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "ต่ำ 3/3.5",
+    "lab": "สูง 3/3.5",
     "line": "3/3.5",
-    "pct": 50,
+    "pct": 52,
     "weak": true,
-    "s": "under",
+    "s": "over",
     "x": 3.25
    },
    "hp": null,
    "pr": {
-    "h": 39,
-    "d": 24,
+    "h": 38,
+    "d": 25,
     "a": 37
    },
    "lean": {
@@ -3119,9 +3121,9 @@
    "sp": "soccer_italy_serie_a",
    "res": null,
    "k": "ou",
-   "s": "over",
-   "x": 2.5,
-   "lt": "2.5",
+   "s": "under",
+   "x": 2.75,
+   "lt": "2.5/3",
    "pct": 51
   },
   {
@@ -3133,13 +3135,13 @@
    "lg": "เซเรีย อา อิตาลี",
    "sp": "soccer_italy_serie_a",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.25,
-   "team": "Fiorentina",
-   "giver": true,
-   "lt": "0/0.5",
-   "pct": 53
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "Bologna",
+   "giver": false,
+   "lt": "0.5",
+   "pct": 54
   },
   {
    "id": "28bfbdee12aebdbb2d7447d3b355f1ef",
@@ -3186,7 +3188,7 @@
    "s": "under",
    "x": 3.5,
    "lt": "3.5",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "9900b61fc793825ddc8148f9efeb34ea",
@@ -3197,12 +3199,12 @@
    "lg": "เอเรดิวิซี่ เนเธอร์แลนด์",
    "sp": "soccer_netherlands_eredivisie",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.25,
-   "team": "Feyenoord",
-   "giver": true,
-   "lt": "0/0.5",
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "FC Twente Enschede",
+   "giver": false,
+   "lt": "0.5",
    "pct": 53
   },
   {
@@ -3215,9 +3217,9 @@
    "sp": "soccer_netherlands_eredivisie",
    "res": null,
    "k": "ou",
-   "s": "over",
-   "x": 3.25,
-   "lt": "3/3.5",
+   "s": "under",
+   "x": 3.5,
+   "lt": "3.5",
    "pct": 52
   },
   {
@@ -3235,7 +3237,7 @@
    "team": "Groningen",
    "giver": false,
    "lt": "0",
-   "pct": 53
+   "pct": 52
   },
   {
    "id": "e659a79df5633ddadf312a6330fbc67b",
@@ -3279,10 +3281,10 @@
    "sp": "soccer_epl",
    "res": null,
    "k": "ou",
-   "s": "under",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 53
+   "s": "over",
+   "x": 2.25,
+   "lt": "2/2.5",
+   "pct": 52
   },
   {
    "id": "d77966ec6ba0c8de6c15541c939b1485",
@@ -3299,7 +3301,7 @@
    "team": "Crystal Palace",
    "giver": false,
    "lt": "0/0.5",
-   "pct": 53
+   "pct": 54
   },
   {
    "id": "4f187b95a94aa710c1110225c05a7313",
@@ -3314,7 +3316,7 @@
    "s": "over",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "4f187b95a94aa710c1110225c05a7313",
@@ -3325,13 +3327,13 @@
    "lg": "พรีเมียร์ลีก อังกฤษ",
    "sp": "soccer_epl",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.25,
-   "team": "Nottingham Forest",
-   "giver": true,
+   "k": "up",
+   "side": "away",
+   "h": 0.25,
+   "team": "Everton",
+   "giver": false,
    "lt": "0/0.5",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "e00b62b544ba4129ded230c9b0070d16",
@@ -3346,7 +3348,7 @@
    "s": "over",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "e00b62b544ba4129ded230c9b0070d16",
@@ -3363,7 +3365,7 @@
    "team": "Cagliari",
    "giver": false,
    "lt": "0.5",
-   "pct": 53
+   "pct": 54
   },
   {
    "id": "3696f180e157affafd42bcf81e2e1f5f",
@@ -3376,9 +3378,9 @@
    "res": null,
    "k": "ou",
    "s": "over",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 50
+   "x": 2.5,
+   "lt": "2.5",
+   "pct": 53
   },
   {
    "id": "3696f180e157affafd42bcf81e2e1f5f",
@@ -3395,7 +3397,7 @@
    "team": "Monza",
    "giver": false,
    "lt": "0/0.5",
-   "pct": 52
+   "pct": 54
   },
   {
    "id": "ee0009f28c6f14f1b2a19ced97417757",
@@ -3410,7 +3412,7 @@
    "s": "under",
    "x": 3.0,
    "lt": "3",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "ee0009f28c6f14f1b2a19ced97417757",
@@ -3427,7 +3429,7 @@
    "team": "VfB Stuttgart",
    "giver": false,
    "lt": "0.5",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "26db0f34cd9185b4ee432fa46b96cbcb",
@@ -3439,10 +3441,10 @@
    "sp": "soccer_spain_la_liga",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 50
+   "pct": 52
   },
   {
    "id": "26db0f34cd9185b4ee432fa46b96cbcb",
@@ -3459,7 +3461,7 @@
    "team": "Celta Vigo",
    "giver": false,
    "lt": "0.5",
-   "pct": 55
+   "pct": 53
   },
   {
    "id": "bfcd460f28a448ec83a6fc205ec7164d",
@@ -3538,7 +3540,7 @@
    "s": "over",
    "x": 3.25,
    "lt": "3/3.5",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "2e239394231e332cde58e71075761dab",
@@ -3570,7 +3572,7 @@
    "s": "under",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 53
+   "pct": 51
   },
   {
    "id": "2876473402d898662157c4c2fbf7a033",
@@ -3581,13 +3583,13 @@
    "lg": "เซเรีย อา อิตาลี",
    "sp": "soccer_italy_serie_a",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 0.25,
-   "team": "Udinese",
-   "giver": false,
+   "k": "hp",
+   "side": "home",
+   "h": -0.25,
+   "team": "Genoa",
+   "giver": true,
    "lt": "0/0.5",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "b6df888a4e89e3e431437e7d5bc8c56b",
@@ -3613,12 +3615,12 @@
    "lg": "ลาลีกา สเปน",
    "sp": "soccer_spain_la_liga",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 0.75,
-   "team": "Elche CF",
-   "giver": false,
-   "lt": "0.5/1",
+   "k": "hp",
+   "side": "home",
+   "h": -0.5,
+   "team": "Alavés",
+   "giver": true,
+   "lt": "0.5",
    "pct": 53
   },
   {
@@ -3634,7 +3636,7 @@
    "s": "over",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 51
+   "pct": 53
   },
   {
    "id": "e37452b3e3fadd50727efd890672c99b",
@@ -3651,7 +3653,7 @@
    "team": "Levante",
    "giver": false,
    "lt": "0/0.5",
-   "pct": 54
+   "pct": 53
   },
   {
    "id": "005d267794d4bac59dfb8b4e7231c828",
@@ -3666,7 +3668,7 @@
    "s": "under",
    "x": 3.0,
    "lt": "3",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "005d267794d4bac59dfb8b4e7231c828",
@@ -3727,10 +3729,10 @@
    "sp": "soccer_italy_serie_a",
    "res": null,
    "k": "ou",
-   "s": "under",
+   "s": "over",
    "x": 3.25,
    "lt": "3/3.5",
-   "pct": 50
+   "pct": 52
   },
   {
    "id": "552b63b2a82982737926242c050629ef",
@@ -6025,8 +6027,8 @@
  },
  "summary_sent": null,
  "diag": {
-  "t": 1797744086,
+  "t": 1797763811,
   "mode": "full",
-  "event": "workflow_dispatch"
+  "event": "schedule"
  }
 }
