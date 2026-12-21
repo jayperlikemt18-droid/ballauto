@@ -1,6 +1,6 @@
 {
- "ts": 1797816147,
- "updated": "จันทร์ 21/12 08:22 น.",
+ "ts": 1797830495,
+ "updated": "จันทร์ 21/12 12:21 น.",
  "date": "21/12/69",
  "matches": [
   {
@@ -60,7 +60,8 @@
    ],
    "ous": [
     "2.5"
-   ]
+   ],
+   "lock": true
   },
   {
    "v": 5,
@@ -117,7 +118,8 @@
    "hcs": [
     "2"
    ],
-   "ous": []
+   "ous": [],
+   "lock": true
   },
   {
    "v": 5,
@@ -148,7 +150,7 @@
    },
    "hp": null,
    "pr": {
-    "h": 36,
+    "h": 37,
     "d": 27,
     "a": 36
    },
@@ -192,7 +194,7 @@
    "ou": {
     "lab": "สูง 3",
     "line": "3",
-    "pct": 52,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 3.0
@@ -204,13 +206,13 @@
     "a": 29
    },
    "lean": {
-    "lab": "Chelsea -0/0.5",
-    "pct": 53,
-    "side": "home",
-    "h": -0.25,
-    "team": "Chelsea",
-    "line": "0/0.5",
-    "giver": true
+    "lab": "Aston Villa +0.5",
+    "pct": 54,
+    "side": "away",
+    "h": 0.5,
+    "team": "Aston Villa",
+    "line": "0.5",
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -250,7 +252,7 @@
    },
    "hp": null,
    "pr": {
-    "h": 51,
+    "h": 50,
     "d": 24,
     "a": 25
    },
@@ -329,7 +331,8 @@
    ],
    "ous": [
     "2.5"
-   ]
+   ],
+   "lock": true
   }
  ],
  "history": [
@@ -2926,7 +2929,7 @@
    "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "99bda48fd8bed04e7157ac15a1b50a9a",
@@ -2937,13 +2940,13 @@
    "lg": "พรีเมียร์ลีก อังกฤษ",
    "sp": "soccer_epl",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.25,
-   "team": "Chelsea",
-   "giver": true,
-   "lt": "0/0.5",
-   "pct": 53
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "Aston Villa",
+   "giver": false,
+   "lt": "0.5",
+   "pct": 54
   },
   {
    "id": "757d17128db67ba3b3eb351149229ff8",
@@ -3298,7 +3301,10 @@
   "amed sk": "อาเมด เอสเค",
   "ado den haag": "อาโด เดน ฮาก",
   "sc cambuur": "คัมบูร์",
-  "fc zwolle": "ซโวลเลอ"
+  "fc zwolle": "ซโวลเลอ",
+  "rio ave fc": "ริโอ อเว เอฟซี",
+  "celta fortuna": "เซลติกฟอร์จูน",
+  "cd eldense": "ซีดี เอลเดนเซ่"
  },
  "logos": {
   "Brentford": "https://r2.thesportsdb.com/images/media/team/badge/grv1aw1546453779.png/small",
@@ -5146,10 +5152,7 @@
  },
  "summary_sent": null,
  "diag": {
-  "unmatched": [],
-  "espn": "44/44",
-  "espn_events": 94,
-  "t": 1797816148,
+  "t": 1797830496,
   "mode": "full",
   "event": "workflow_dispatch"
  }
