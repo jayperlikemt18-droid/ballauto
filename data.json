@@ -1,6 +1,6 @@
 {
- "ts": 1797830495,
- "updated": "จันทร์ 21/12 12:21 น.",
+ "ts": 1797866214,
+ "updated": "จันทร์ 21/12 22:16 น.",
  "date": "21/12/69",
  "matches": [
   {
@@ -150,16 +150,16 @@
    },
    "hp": null,
    "pr": {
-    "h": 37,
+    "h": 35,
     "d": 27,
-    "a": 36
+    "a": 37
    },
    "lean": {
-    "lab": "Celta Fortuna 0",
-    "pct": 50,
-    "side": "home",
-    "h": 0.0,
-    "team": "Celta Fortuna",
+    "lab": "CD Eldense 0",
+    "pct": 53,
+    "side": "away",
+    "h": -0.0,
+    "team": "CD Eldense",
     "line": "0",
     "giver": false
    },
@@ -194,7 +194,7 @@
    "ou": {
     "lab": "สูง 3",
     "line": "3",
-    "pct": 53,
+    "pct": 51,
     "weak": true,
     "s": "over",
     "x": 3.0
@@ -203,11 +203,11 @@
    "pr": {
     "h": 46,
     "d": 25,
-    "a": 29
+    "a": 28
    },
    "lean": {
     "lab": "Aston Villa +0.5",
-    "pct": 54,
+    "pct": 53,
     "side": "away",
     "h": 0.5,
     "team": "Aston Villa",
@@ -243,17 +243,17 @@
    },
    "hc": "Athletic Bilbao ต่อ 0.5",
    "ou": {
-    "lab": "สูง 2.5/3",
-    "line": "2.5/3",
-    "pct": 52,
+    "lab": "สูง 3",
+    "line": "3",
+    "pct": 50,
     "weak": true,
     "s": "over",
-    "x": 2.75
+    "x": 3.0
    },
    "hp": null,
    "pr": {
     "h": 50,
-    "d": 24,
+    "d": 25,
     "a": 25
    },
    "lean": {
@@ -270,7 +270,7 @@
     "0.5"
    ],
    "ous": [
-    "2.75"
+    "3"
    ],
    "nopick": true
   },
@@ -2909,12 +2909,12 @@
    "sp": "soccer_spain_segunda_division",
    "res": null,
    "k": "hp",
-   "side": "home",
-   "h": 0.0,
-   "team": "Celta Fortuna",
+   "side": "away",
+   "h": -0.0,
+   "team": "CD Eldense",
    "giver": false,
    "lt": "0",
-   "pct": 50
+   "pct": 53
   },
   {
    "id": "99bda48fd8bed04e7157ac15a1b50a9a",
@@ -2929,7 +2929,7 @@
    "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 53
+   "pct": 51
   },
   {
    "id": "99bda48fd8bed04e7157ac15a1b50a9a",
@@ -2946,7 +2946,7 @@
    "team": "Aston Villa",
    "giver": false,
    "lt": "0.5",
-   "pct": 54
+   "pct": 53
   },
   {
    "id": "757d17128db67ba3b3eb351149229ff8",
@@ -2959,9 +2959,9 @@
    "res": null,
    "k": "ou",
    "s": "over",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 52
+   "x": 3.0,
+   "lt": "3",
+   "pct": 50
   },
   {
    "id": "757d17128db67ba3b3eb351149229ff8",
@@ -3014,57 +3014,6 @@
   }
  ],
  "snap": {
-  "cfd920b2d2ab74a4aca0d260556fd330": {
-   "ts": 1797765300,
-   "ou": 51,
-   "hp": 64
-  },
-  "14c4687a6704cdfd2e1fbec6e1830d9d": {
-   "ts": 1797766200,
-   "ou": 50
-  },
-  "28bfbdee12aebdbb2d7447d3b355f1ef": {
-   "ts": 1797771600,
-   "ou": 53,
-   "hp": 61
-  },
-  "9900b61fc793825ddc8148f9efeb34ea": {
-   "ts": 1797773400,
-   "ou": 53
-  },
-  "f899fb2ee707e3a74b06585d50c49aab": {
-   "ts": 1797773400,
-   "ou": 53
-  },
-  "e659a79df5633ddadf312a6330fbc67b": {
-   "ts": 1797775200,
-   "ou": 51,
-   "hp": 73
-  },
-  "d77966ec6ba0c8de6c15541c939b1485": {
-   "ts": 1797775200,
-   "ou": 52
-  },
-  "4f187b95a94aa710c1110225c05a7313": {
-   "ts": 1797775200,
-   "ou": 52
-  },
-  "e00b62b544ba4129ded230c9b0070d16": {
-   "ts": 1797775200,
-   "ou": 52
-  },
-  "3696f180e157affafd42bcf81e2e1f5f": {
-   "ts": 1797775200,
-   "ou": 51
-  },
-  "ee0009f28c6f14f1b2a19ced97417757": {
-   "ts": 1797777000,
-   "ou": 51
-  },
-  "26db0f34cd9185b4ee432fa46b96cbcb": {
-   "ts": 1797779700,
-   "ou": 52
-  },
   "bfcd460f28a448ec83a6fc205ec7164d": {
    "ts": 1797781500,
    "ou": 50,
@@ -5152,8 +5101,8 @@
  },
  "summary_sent": null,
  "diag": {
-  "t": 1797830496,
+  "t": 1797866214,
   "mode": "full",
-  "event": "workflow_dispatch"
+  "event": "schedule"
  }
 }
