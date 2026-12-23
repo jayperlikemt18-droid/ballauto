@@ -1,437 +1,59 @@
 {
- "ts": 1797916893,
- "updated": "อังคาร 22/12 12:21 น.",
- "date": "22/12/69",
+ "ts": 1797988902,
+ "updated": "พุธ 23/12 08:21 น.",
+ "date": "23/12/69",
  "matches": [
   {
    "v": 5,
-   "sp": "soccer_portugal_primeira_liga",
-   "id": "a93e4f2c350026246c0a25c01fc0ee76",
-   "t": "01:45",
-   "d": "อังคาร",
-   "ts": 1797965100,
-   "flag": "🇵🇹",
-   "lg": "พรีเมร่าลีกา โปรตุเกส",
-   "rk": 10,
+   "sp": "soccer_greece_super_league",
+   "id": "cfbfb43e7ffde821b9f5377284a52e5b",
+   "t": "01:00",
+   "d": "พุธ",
+   "ts": 1798048800,
+   "flag": "⚽",
+   "lg": "Super League - Greece",
+   "rk": 99,
    "h": {
-    "n": "Braga",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/hoq1s31795505850.png/small"
+    "n": "Olympiakos Piraeus",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/xckasq1721291508.png/small"
    },
    "a": {
-    "n": "Académico de Viseu",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/l9okbc1593020122.png/small"
+    "n": "AEK Athens",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/4nogst1602773624.png/small"
    },
-   "hc": "Braga ต่อ 1/1.5",
+   "hc": "เสมอ",
    "ou": {
-    "lab": "สูง 2.5/3",
-    "line": "2.5/3",
+    "lab": "สูง 2.5",
+    "line": "2.5",
     "pct": 50,
     "weak": true,
     "s": "over",
-    "x": 2.75
-   },
-   "hp": {
-    "lab": "Braga -1/1.5",
-    "pct": 69,
-    "cp": 50,
-    "team": "Braga",
-    "giver": true,
-    "lt": "1/1.5",
-    "side": "home",
-    "h": -1.25
-   },
-   "pr": {
-    "h": 69,
-    "d": 20,
-    "a": 12
-   },
-   "lean": {
-    "lab": "Braga -1/1.5",
-    "pct": 50,
-    "side": "home",
-    "h": -1.25,
-    "team": "Braga",
-    "line": "1/1.5",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "1/1.5"
-   ],
-   "ous": [
-    "2.75"
-   ],
-   "lock": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_england_efl_trophy",
-   "id": "00cc5cae07361db47ecd7dc39ad0760c",
-   "t": "02:00",
-   "d": "อังคาร",
-   "ts": 1797966000,
-   "flag": "⚽",
-   "lg": "EFL Trophy",
-   "rk": 99,
-   "h": {
-    "n": "Wycombe Wanderers",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/avi3bu1688678934.png/small"
-   },
-   "a": {
-    "n": "Arsenal U21",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/0l60011588514201.png/small"
-   },
-   "hc": "Wycombe Wanderers ต่อ 1/1.5",
-   "ou": {
-    "lab": "ต่ำ 3.5/4",
-    "line": "3.5/4",
-    "pct": 52,
-    "weak": true,
-    "s": "under",
-    "x": 3.75
-   },
-   "hp": {
-    "lab": "Wycombe Wanderers -1/1.5",
-    "pct": 64,
-    "cp": 52,
-    "team": "Wycombe Wanderers",
-    "giver": true,
-    "lt": "1/1.5",
-    "side": "home",
-    "h": -1.25
-   },
-   "pr": {
-    "h": 64,
-    "d": 17,
-    "a": 19
-   },
-   "lean": {
-    "lab": "Wycombe Wanderers -1/1.5",
-    "pct": 52,
-    "side": "home",
-    "h": -1.25,
-    "team": "Wycombe Wanderers",
-    "line": "1/1.5",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "1/1.5"
-   ],
-   "ous": [
-    "3.75"
-   ],
-   "lock": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_england_efl_trophy",
-   "id": "c0ccf793c9efb56d266984e3fc6d4fb5",
-   "t": "02:00",
-   "d": "อังคาร",
-   "ts": 1797966000,
-   "flag": "⚽",
-   "lg": "EFL Trophy",
-   "rk": 99,
-   "h": {
-    "n": "Luton",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/v977eh1681319466.png/small"
-   },
-   "a": {
-    "n": "Crystal Palace U21",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/3ddytn1626550106.png/small"
-   },
-   "hc": "Luton ต่อ 2/2.5",
-   "ou": {
-    "lab": "ต่ำ 4",
-    "line": "4",
-    "pct": 50,
-    "weak": true,
-    "s": "under",
-    "x": 4.0
-   },
-   "hp": {
-    "lab": "Luton -2/2.5",
-    "pct": 81,
-    "cp": 52,
-    "team": "Luton",
-    "giver": true,
-    "lt": "2/2.5",
-    "side": "home",
-    "h": -2.25
-   },
-   "pr": {
-    "h": 81,
-    "d": 12,
-    "a": 8
-   },
-   "lean": {
-    "lab": "Luton -2/2.5",
-    "pct": 52,
-    "side": "home",
-    "h": -2.25,
-    "team": "Luton",
-    "line": "2/2.5",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "2/2.5"
-   ],
-   "ous": [
-    "4"
-   ],
-   "lock": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_england_efl_trophy",
-   "id": "b01081dc6f5dbfcf36e6f81b4f18754a",
-   "t": "02:00",
-   "d": "อังคาร",
-   "ts": 1797966000,
-   "flag": "⚽",
-   "lg": "EFL Trophy",
-   "rk": 99,
-   "h": {
-    "n": "Barnet",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/wyqvwq1447531659.png/small"
-   },
-   "a": {
-    "n": "Leicester City",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/xtxwtu1448813356.png/small"
-   },
-   "hc": "Leicester City ต่อ 1",
-   "ou": {
-    "lab": "สูง 3",
-    "line": "3",
-    "pct": 51,
-    "weak": true,
-    "s": "over",
-    "x": 3.0
+    "x": 2.5
    },
    "hp": null,
    "pr": {
-    "h": 20,
-    "d": 24,
-    "a": 56
-   },
-   "lean": {
-    "lab": "Leicester City -0.5/1",
-    "pct": 52,
-    "side": "away",
-    "h": -0.75,
-    "team": "Leicester City",
-    "line": "0.5/1",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "1"
-   ],
-   "ous": [
-    "3.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_england_efl_trophy",
-   "id": "229535b97d82b2a00b4964f930f65cc0",
-   "t": "02:00",
-   "d": "อังคาร",
-   "ts": 1797966000,
-   "flag": "⚽",
-   "lg": "EFL Trophy",
-   "rk": 99,
-   "h": {
-    "n": "Notts County",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/utqwvp1424032678.png/small"
-   },
-   "a": {
-    "n": "Blackpool",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/utywru1448754934.png/small"
-   },
-   "hc": "Notts County ต่อ 1",
-   "ou": {
-    "lab": "ต่ำ 2.5/3",
-    "line": "2.5/3",
-    "pct": 52,
-    "weak": true,
-    "s": "under",
-    "x": 2.75
-   },
-   "hp": null,
-   "pr": {
-    "h": 47,
+    "h": 52,
     "d": 26,
-    "a": 26
+    "a": 22
    },
    "lean": {
-    "lab": "Blackpool +0.5",
-    "pct": 53,
-    "side": "away",
-    "h": 0.5,
-    "team": "Blackpool",
+    "lab": "Olympiakos Piraeus -0.5",
+    "pct": 52,
+    "side": "home",
+    "h": -0.5,
+    "team": "Olympiakos Piraeus",
     "line": "0.5",
-    "giver": false
+    "giver": true
    },
    "elo": null,
    "hcs": [],
    "ous": [
-    "3.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_england_league1",
-   "id": "d9943029b276cfb7ffcd29cc76e6b1d3",
-   "t": "02:45",
-   "d": "อังคาร",
-   "ts": 1797968700,
-   "flag": "⚽",
-   "lg": "League 1",
-   "rk": 99,
-   "h": {
-    "n": "Mansfield Town",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/c1fpes1761709071.png/small"
-   },
-   "a": {
-    "n": "Leyton Orient",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/g4d9bi1688678797.png/small"
-   },
-   "hc": "เสมอ",
-   "ou": {
-    "lab": "สูง 2.5/3",
-    "line": "2.5/3",
-    "pct": 53,
-    "weak": true,
-    "s": "over",
-    "x": 2.75
-   },
-   "hp": null,
-   "pr": {
-    "h": 46,
-    "d": 26,
-    "a": 28
-   },
-   "lean": {
-    "lab": "Leyton Orient +0.5",
-    "pct": 53,
-    "side": "away",
-    "h": 0.5,
-    "team": "Leyton Orient",
-    "line": "0.5",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "เสมอ"
-   ],
-   "ous": [
     "2.5"
    ],
    "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_portugal_primeira_liga",
-   "id": "4f1841a9aef77583f8479fb1c91b014b",
-   "t": "03:45",
-   "d": "อังคาร",
-   "ts": 1797972300,
-   "flag": "🇵🇹",
-   "lg": "พรีเมร่าลีกา โปรตุเกส",
-   "rk": 10,
-   "h": {
-    "n": "Sporting Lisbon",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/5hiuk71783137875.png/small"
-   },
-   "a": {
-    "n": "Estoril",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/lq9h8m1628854051.png/small"
-   },
-   "hc": "Sporting Lisbon ต่อ 2",
-   "ou": {
-    "lab": "ต่ำ 3.5",
-    "line": "3.5",
-    "pct": 51,
-    "weak": true,
-    "s": "under",
-    "x": 3.5
-   },
-   "hp": {
-    "lab": "Sporting Lisbon -2",
-    "pct": 82,
-    "cp": 53,
-    "team": "Sporting Lisbon",
-    "giver": true,
-    "lt": "2",
-    "side": "home",
-    "h": -2.0
-   },
-   "pr": {
-    "h": 82,
-    "d": 11,
-    "a": 7
-   },
-   "lean": {
-    "lab": "Sporting Lisbon -2",
-    "pct": 53,
-    "side": "home",
-    "h": -2.0,
-    "team": "Sporting Lisbon",
-    "line": "2",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "2"
-   ],
-   "ous": [
-    "3.5"
-   ],
-   "lock": true
   }
  ],
  "history": [
-  {
-   "id": "41479351149319309a91b42fafd352b6",
-   "ts": 1797537600,
-   "d": "18/12",
-   "hn": "Pafos FC",
-   "an": "Hearts",
-   "lg": "คอนเฟอเรนซ์ลีก",
-   "sp": "soccer_uefa_europa_conference_league",
-   "res": -1.0,
-   "k": "ou",
-   "s": "over",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 51,
-   "gh": 0,
-   "ga": 2
-  },
-  {
-   "id": "41479351149319309a91b42fafd352b6",
-   "ts": 1797537600,
-   "d": "18/12",
-   "hn": "Pafos FC",
-   "an": "Hearts",
-   "lg": "คอนเฟอเรนซ์ลีก",
-   "sp": "soccer_uefa_europa_conference_league",
-   "res": -1.0,
-   "k": "up",
-   "side": "home",
-   "h": 0.25,
-   "team": "Pafos FC",
-   "giver": false,
-   "lt": "0/0.5",
-   "pct": 50,
-   "gh": 0,
-   "ga": 2
-  },
   {
    "id": "1540d70c35405743fea662bf56aecd3b",
    "ts": 1797537600,
@@ -2852,12 +2474,14 @@
    "an": "Académico de Viseu",
    "lg": "พรีเมร่าลีกา โปรตุเกส",
    "sp": "soccer_portugal_primeira_liga",
-   "res": null,
+   "res": 1.0,
    "k": "ou",
    "s": "over",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 50
+   "pct": 50,
+   "gh": 3,
+   "ga": 2
   },
   {
    "id": "a93e4f2c350026246c0a25c01fc0ee76",
@@ -2867,14 +2491,16 @@
    "an": "Académico de Viseu",
    "lg": "พรีเมร่าลีกา โปรตุเกส",
    "sp": "soccer_portugal_primeira_liga",
-   "res": null,
+   "res": -0.5,
    "k": "hp",
    "side": "home",
    "h": -1.25,
    "team": "Braga",
    "giver": true,
    "lt": "1/1.5",
-   "pct": 69
+   "pct": 69,
+   "gh": 3,
+   "ga": 2
   },
   {
    "id": "c0ccf793c9efb56d266984e3fc6d4fb5",
@@ -2884,12 +2510,14 @@
    "an": "Crystal Palace U21",
    "lg": "EFL Trophy",
    "sp": "soccer_england_efl_trophy",
-   "res": null,
+   "res": -1.0,
    "k": "ou",
    "s": "under",
    "x": 4.0,
    "lt": "4",
-   "pct": 50
+   "pct": 50,
+   "gh": 5,
+   "ga": 1
   },
   {
    "id": "c0ccf793c9efb56d266984e3fc6d4fb5",
@@ -2899,14 +2527,16 @@
    "an": "Crystal Palace U21",
    "lg": "EFL Trophy",
    "sp": "soccer_england_efl_trophy",
-   "res": null,
+   "res": 1.0,
    "k": "hp",
    "side": "home",
    "h": -2.25,
    "team": "Luton",
    "giver": true,
    "lt": "2/2.5",
-   "pct": 81
+   "pct": 81,
+   "gh": 5,
+   "ga": 1
   },
   {
    "id": "00cc5cae07361db47ecd7dc39ad0760c",
@@ -2916,12 +2546,14 @@
    "an": "Arsenal U21",
    "lg": "EFL Trophy",
    "sp": "soccer_england_efl_trophy",
-   "res": null,
+   "res": -0.5,
    "k": "ou",
    "s": "under",
    "x": 3.75,
    "lt": "3.5/4",
-   "pct": 52
+   "pct": 52,
+   "gh": 3,
+   "ga": 1
   },
   {
    "id": "00cc5cae07361db47ecd7dc39ad0760c",
@@ -2931,14 +2563,16 @@
    "an": "Arsenal U21",
    "lg": "EFL Trophy",
    "sp": "soccer_england_efl_trophy",
-   "res": null,
+   "res": 1.0,
    "k": "hp",
    "side": "home",
    "h": -1.25,
    "team": "Wycombe Wanderers",
    "giver": true,
    "lt": "1/1.5",
-   "pct": 64
+   "pct": 64,
+   "gh": 3,
+   "ga": 1
   },
   {
    "id": "b01081dc6f5dbfcf36e6f81b4f18754a",
@@ -2948,12 +2582,14 @@
    "an": "Leicester City",
    "lg": "EFL Trophy",
    "sp": "soccer_england_efl_trophy",
-   "res": null,
+   "res": 1.0,
    "k": "ou",
    "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 51
+   "pct": 51,
+   "gh": 1,
+   "ga": 5
   },
   {
    "id": "b01081dc6f5dbfcf36e6f81b4f18754a",
@@ -2963,14 +2599,16 @@
    "an": "Leicester City",
    "lg": "EFL Trophy",
    "sp": "soccer_england_efl_trophy",
-   "res": null,
+   "res": 1.0,
    "k": "hp",
    "side": "away",
    "h": -0.75,
    "team": "Leicester City",
    "giver": true,
    "lt": "0.5/1",
-   "pct": 52
+   "pct": 52,
+   "gh": 1,
+   "ga": 5
   },
   {
    "id": "229535b97d82b2a00b4964f930f65cc0",
@@ -2980,12 +2618,14 @@
    "an": "Blackpool",
    "lg": "EFL Trophy",
    "sp": "soccer_england_efl_trophy",
-   "res": null,
+   "res": -1.0,
    "k": "ou",
    "s": "under",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 52
+   "pct": 52,
+   "gh": 2,
+   "ga": 2
   },
   {
    "id": "229535b97d82b2a00b4964f930f65cc0",
@@ -2995,14 +2635,16 @@
    "an": "Blackpool",
    "lg": "EFL Trophy",
    "sp": "soccer_england_efl_trophy",
-   "res": null,
+   "res": 1.0,
    "k": "up",
    "side": "away",
    "h": 0.5,
    "team": "Blackpool",
    "giver": false,
    "lt": "0.5",
-   "pct": 53
+   "pct": 53,
+   "gh": 2,
+   "ga": 2
   },
   {
    "id": "d9943029b276cfb7ffcd29cc76e6b1d3",
@@ -3012,12 +2654,14 @@
    "an": "Leyton Orient",
    "lg": "League 1",
    "sp": "soccer_england_league1",
-   "res": null,
+   "res": -1.0,
    "k": "ou",
    "s": "over",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 53
+   "pct": 53,
+   "gh": 1,
+   "ga": 1
   },
   {
    "id": "d9943029b276cfb7ffcd29cc76e6b1d3",
@@ -3027,14 +2671,16 @@
    "an": "Leyton Orient",
    "lg": "League 1",
    "sp": "soccer_england_league1",
-   "res": null,
+   "res": 1.0,
    "k": "up",
    "side": "away",
    "h": 0.5,
    "team": "Leyton Orient",
    "giver": false,
    "lt": "0.5",
-   "pct": 53
+   "pct": 53,
+   "gh": 1,
+   "ga": 1
   },
   {
    "id": "4f1841a9aef77583f8479fb1c91b014b",
@@ -3044,12 +2690,14 @@
    "an": "Estoril",
    "lg": "พรีเมร่าลีกา โปรตุเกส",
    "sp": "soccer_portugal_primeira_liga",
-   "res": null,
+   "res": -1.0,
    "k": "ou",
    "s": "under",
    "x": 3.5,
    "lt": "3.5",
-   "pct": 51
+   "pct": 51,
+   "gh": 3,
+   "ga": 1
   },
   {
    "id": "4f1841a9aef77583f8479fb1c91b014b",
@@ -3059,44 +2707,51 @@
    "an": "Estoril",
    "lg": "พรีเมร่าลีกา โปรตุเกส",
    "sp": "soccer_portugal_primeira_liga",
-   "res": null,
+   "res": 0.0,
    "k": "hp",
    "side": "home",
    "h": -2.0,
    "team": "Sporting Lisbon",
    "giver": true,
    "lt": "2",
-   "pct": 82
+   "pct": 82,
+   "gh": 3,
+   "ga": 1
+  },
+  {
+   "id": "cfbfb43e7ffde821b9f5377284a52e5b",
+   "ts": 1798048800,
+   "d": "24/12",
+   "hn": "Olympiakos Piraeus",
+   "an": "AEK Athens",
+   "lg": "Super League - Greece",
+   "sp": "soccer_greece_super_league",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.5,
+   "lt": "2.5",
+   "pct": 50
+  },
+  {
+   "id": "cfbfb43e7ffde821b9f5377284a52e5b",
+   "ts": 1798048800,
+   "d": "24/12",
+   "hn": "Olympiakos Piraeus",
+   "an": "AEK Athens",
+   "lg": "Super League - Greece",
+   "sp": "soccer_greece_super_league",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -0.5,
+   "team": "Olympiakos Piraeus",
+   "giver": true,
+   "lt": "0.5",
+   "pct": 52
   }
  ],
  "snap": {
-  "a05e3e42e31ae8552773d5590ecb1064": {
-   "ts": 1797872400,
-   "ou": 51,
-   "hp": 64
-  },
-  "70331a1e2004af674f62c3517c3839c5": {
-   "ts": 1797878700,
-   "ou": 51,
-   "hp": 83
-  },
-  "725bda00c218e33bda085f87ce847b52": {
-   "ts": 1797881400,
-   "ou": 52
-  },
-  "99bda48fd8bed04e7157ac15a1b50a9a": {
-   "ts": 1797883200,
-   "ou": 52
-  },
-  "757d17128db67ba3b3eb351149229ff8": {
-   "ts": 1797883200,
-   "ou": 52
-  },
-  "31348cffd76312794d62f735906f8617": {
-   "ts": 1797885900,
-   "ou": 52,
-   "hp": 67
-  },
   "a93e4f2c350026246c0a25c01fc0ee76": {
    "ts": 1797965100,
    "ou": 50,
@@ -3128,6 +2783,10 @@
    "ts": 1797972300,
    "ou": 51,
    "hp": 82
+  },
+  "cfbfb43e7ffde821b9f5377284a52e5b": {
+   "ts": 1798048800,
+   "ou": 50
   }
  },
  "tn": {
@@ -3623,6 +3282,22 @@
   "Mansfield Town": "https://r2.thesportsdb.com/images/media/team/badge/c1fpes1761709071.png/small"
  },
  "sent": {
+  "date": "23/12/69",
+  "steps": [],
+  "star": [
+   {
+    "medal": "🥇",
+    "x": "โอลิมเปียกอส -0.5",
+    "id": "cfbfb43e7ffde821b9f5377284a52e5b",
+    "k": "hp",
+    "p": {
+     "side": "home",
+     "h": -0.5
+    }
+   }
+  ]
+ },
+ "prev": {
   "date": "22/12/69",
   "steps": [
    {
@@ -3827,341 +3502,7 @@
    }
   ]
  },
- "prev": {
-  "date": "21/12/69",
-  "steps": [
-   {
-    "n": 3,
-    "icon": "⚡",
-    "lines": [
-     {
-      "t": "01.45",
-      "x": "เบนฟิก้า -2",
-      "id": "70331a1e2004af674f62c3517c3839c5",
-      "k": "hp",
-      "p": {
-       "side": "away",
-       "h": -2.0
-      }
-     },
-     {
-      "t": "02.30",
-      "x": "Celta Fortuna สูง 2.5",
-      "id": "725bda00c218e33bda085f87ce847b52",
-      "k": "ou",
-      "p": {
-       "s": "over",
-       "x": 2.5
-      }
-     },
-     {
-      "t": "03.45",
-      "x": "ปอร์โต้ -1",
-      "id": "31348cffd76312794d62f735906f8617",
-      "k": "hp",
-      "p": {
-       "side": "away",
-       "h": -1.0
-      }
-     }
-    ]
-   },
-   {
-    "n": 5,
-    "icon": "🔥",
-    "lines": [
-     {
-      "t": "00.00",
-      "x": "ตราบซอนสปอร์ -1",
-      "id": "a05e3e42e31ae8552773d5590ecb1064",
-      "k": "hp",
-      "p": {
-       "side": "home",
-       "h": -1.0
-      }
-     },
-     {
-      "t": "01.45",
-      "x": "เบนฟิก้า -2",
-      "id": "70331a1e2004af674f62c3517c3839c5",
-      "k": "hp",
-      "p": {
-       "side": "away",
-       "h": -2.0
-      }
-     },
-     {
-      "t": "02.30",
-      "x": "Celta Fortuna สูง 2.5",
-      "id": "725bda00c218e33bda085f87ce847b52",
-      "k": "ou",
-      "p": {
-       "s": "over",
-       "x": 2.5
-      }
-     },
-     {
-      "t": "03.00",
-      "x": "แอธเลติก บิลเบา สูง 2.5/3",
-      "id": "757d17128db67ba3b3eb351149229ff8",
-      "k": "ou",
-      "p": {
-       "s": "over",
-       "x": 2.75
-      }
-     },
-     {
-      "t": "03.45",
-      "x": "ปอร์โต้ -1",
-      "id": "31348cffd76312794d62f735906f8617",
-      "k": "hp",
-      "p": {
-       "side": "away",
-       "h": -1.0
-      }
-     }
-    ]
-   }
-  ],
-  "star": [
-   {
-    "medal": "🥇",
-    "x": "เบนฟิก้า -2",
-    "id": "70331a1e2004af674f62c3517c3839c5",
-    "k": "hp",
-    "p": {
-     "side": "away",
-     "h": -2.0
-    }
-   },
-   {
-    "medal": "🥈",
-    "x": "ปอร์โต้ -1",
-    "id": "31348cffd76312794d62f735906f8617",
-    "k": "hp",
-    "p": {
-     "side": "away",
-     "h": -1.0
-    }
-   },
-   {
-    "medal": "🥉",
-    "x": "Celta Fortuna สูง 2.5",
-    "id": "725bda00c218e33bda085f87ce847b52",
-    "k": "ou",
-    "p": {
-     "s": "over",
-     "x": 2.5
-    }
-   }
-  ]
- },
  "days": [
-  {
-   "date": "16/12/69",
-   "steps": [
-    {
-     "n": 3,
-     "icon": "⚡",
-     "lines": [
-      {
-       "t": "17.00",
-       "x": "คาชิม่า แอนต์เลอร์ส สูง 2/2.5",
-       "id": "5cf5b8bf9b3afa4fc78c205a510a5181",
-       "k": "ou",
-       "p": {
-        "s": "over",
-        "x": 2.25
-       }
-      },
-      {
-       "t": "17.00",
-       "x": "คาชิว่า เรย์โซล ต่ำ 3",
-       "id": "658c3c746551c326fdfd7dedeaa2928e",
-       "k": "ou",
-       "p": {
-        "s": "under",
-        "x": 3.0
-       }
-      },
-      {
-       "t": "00.00",
-       "x": "เออีเค เอเธนส์ -1",
-       "id": "299d960154a50715d7095f413f6a9770",
-       "k": "hp",
-       "p": {
-        "side": "away",
-        "h": -1.0
-       }
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "icon": "🔥",
-     "lines": [
-      {
-       "t": "17.00",
-       "x": "คาชิม่า แอนต์เลอร์ส สูง 2/2.5",
-       "id": "5cf5b8bf9b3afa4fc78c205a510a5181",
-       "k": "ou",
-       "p": {
-        "s": "over",
-        "x": 2.25
-       }
-      },
-      {
-       "t": "17.00",
-       "x": "คาชิว่า เรย์โซล ต่ำ 3",
-       "id": "658c3c746551c326fdfd7dedeaa2928e",
-       "k": "ou",
-       "p": {
-        "s": "under",
-        "x": 3.0
-       }
-      },
-      {
-       "t": "00.00",
-       "x": "เออีเค เอเธนส์ -1",
-       "id": "299d960154a50715d7095f413f6a9770",
-       "k": "hp",
-       "p": {
-        "side": "away",
-        "h": -1.0
-       }
-      },
-      {
-       "t": "02.00",
-       "x": "ยากีลโลเนีย เบียลีสต็อก สูง 2.5/3",
-       "id": "9048f063907ae1419d234874d8a3c76c",
-       "k": "ou",
-       "p": {
-        "s": "over",
-        "x": 2.75
-       }
-      },
-      {
-       "t": "02.30",
-       "x": "ซันเดอร์แลนด์ +0.5",
-       "id": "e45828357c52d8ee17b9c1d1ddb82106",
-       "k": "up",
-       "p": {
-        "side": "away",
-        "h": 0.5
-       }
-      }
-     ]
-    },
-    {
-     "n": 7,
-     "icon": "💣",
-     "lines": [
-      {
-       "t": "17.00",
-       "x": "คาชิม่า แอนต์เลอร์ส สูง 2/2.5",
-       "id": "5cf5b8bf9b3afa4fc78c205a510a5181",
-       "k": "ou",
-       "p": {
-        "s": "over",
-        "x": 2.25
-       }
-      },
-      {
-       "t": "17.00",
-       "x": "คาชิว่า เรย์โซล ต่ำ 3",
-       "id": "658c3c746551c326fdfd7dedeaa2928e",
-       "k": "ou",
-       "p": {
-        "s": "under",
-        "x": 3.0
-       }
-      },
-      {
-       "t": "00.00",
-       "x": "เออีเค เอเธนส์ -1",
-       "id": "299d960154a50715d7095f413f6a9770",
-       "k": "hp",
-       "p": {
-        "side": "away",
-        "h": -1.0
-       }
-      },
-      {
-       "t": "02.00",
-       "x": "ยากีลโลเนีย เบียลีสต็อก สูง 2.5/3",
-       "id": "9048f063907ae1419d234874d8a3c76c",
-       "k": "ou",
-       "p": {
-        "s": "over",
-        "x": 2.75
-       }
-      },
-      {
-       "t": "02.30",
-       "x": "ซันเดอร์แลนด์ +0.5",
-       "id": "e45828357c52d8ee17b9c1d1ddb82106",
-       "k": "up",
-       "p": {
-        "side": "away",
-        "h": 0.5
-       }
-      },
-      {
-       "t": "03.00",
-       "x": "ลิเวอร์พูล ต่ำ 3",
-       "id": "74cf1b24b3733833e8559ceb41ad061f",
-       "k": "ou",
-       "p": {
-        "s": "under",
-        "x": 3.0
-       }
-      },
-      {
-       "t": "03.00",
-       "x": "นาโปลี ต่ำ 3",
-       "id": "d13f28ebaf146721743051a28a78e84e",
-       "k": "ou",
-       "p": {
-        "s": "under",
-        "x": 3.0
-       }
-      }
-     ]
-    }
-   ],
-   "star": [
-    {
-     "medal": "🥇",
-     "x": "คาชิม่า แอนต์เลอร์ส สูง 2/2.5",
-     "id": "5cf5b8bf9b3afa4fc78c205a510a5181",
-     "k": "ou",
-     "p": {
-      "s": "over",
-      "x": 2.25
-     }
-    },
-    {
-     "medal": "🥈",
-     "x": "คาชิว่า เรย์โซล ต่ำ 3",
-     "id": "658c3c746551c326fdfd7dedeaa2928e",
-     "k": "ou",
-     "p": {
-      "s": "under",
-      "x": 3.0
-     }
-    },
-    {
-     "medal": "🥉",
-     "x": "เออีเค เอเธนส์ -1",
-     "id": "299d960154a50715d7095f413f6a9770",
-     "k": "hp",
-     "p": {
-      "side": "away",
-      "h": -1.0
-     }
-    }
-   ]
-  },
   {
    "date": "17/12/69",
    "steps": [
@@ -5183,13 +4524,34 @@
      }
     }
    ]
+  },
+  {
+   "date": "23/12/69",
+   "steps": [],
+   "star": [
+    {
+     "medal": "🥇",
+     "x": "โอลิมเปียกอส -0.5",
+     "id": "cfbfb43e7ffde821b9f5377284a52e5b",
+     "k": "hp",
+     "p": {
+      "side": "home",
+      "h": -0.5
+     }
+    }
+   ]
   }
  ],
  "sums": [
   {
+   "date": "23/12/69",
+   "text": "⚽️สรุปผลบอลวันที่ 23/12/69⚽️\n\n⭐ ตัวเน้นสุด\n🥇 โอลิมเปียกอส -0.5⏳",
+   "pending": 1
+  },
+  {
    "date": "22/12/69",
-   "text": "⚽️สรุปผลบอลวันที่ 22/12/69⚽️\n\n⚡ สเต็ป 3\n⏰01.45 บราก้า -1/1.5⏳\n⏰02.45 แมนส์ฟิลด์ ทาวน์ สูง 2.5/3⏳\n⏰03.45 สปอร์ติ้ง ลิสบอน -2⏳\n————————————\n🔥 สเต็ป 5\n⏰01.45 บราก้า -1/1.5⏳\n⏰02.00 น็อตส์ เคาน์ตี้ -0/0.5⏳\n⏰02.00 ไวคอมบ์ แวนเดอเรอร์ส ต่ำ 3.5/4⏳\n⏰02.45 แมนส์ฟิลด์ ทาวน์ สูง 2.5/3⏳\n⏰03.45 สปอร์ติ้ง ลิสบอน -2⏳\n————————————\n💣 สเต็ป 7\n⏰01.45 บราก้า -1/1.5⏳\n⏰02.00 น็อตส์ เคาน์ตี้ -0/0.5⏳\n⏰02.00 ลูตัน -2/2.5⏳\n⏰02.00 ไวคอมบ์ แวนเดอเรอร์ส ต่ำ 3.5/4⏳\n⏰02.00 บาร์เน็ต +1⏳\n⏰02.45 แมนส์ฟิลด์ ทาวน์ สูง 2.5/3⏳\n⏰03.45 สปอร์ติ้ง ลิสบอน -2⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 สปอร์ติ้ง ลิสบอน -2⏳\n🥈 บราก้า -1/1.5⏳\n🥉 แมนส์ฟิลด์ ทาวน์ สูง 2.5/3⏳",
-   "pending": 18
+   "text": "⚽️สรุปผลบอลวันที่ 22/12/69⚽️\n\n⚡ สเต็ป 3\n⏰01.45 บราก้า -1/1.5❌½\n⏰02.45 แมนส์ฟิลด์ ทาวน์ สูง 2.5/3❌\n⏰03.45 สปอร์ติ้ง ลิสบอน -2➗\n————————————\n🔥 สเต็ป 5\n⏰01.45 บราก้า -1/1.5❌½\n⏰02.00 น็อตส์ เคาน์ตี้ -0/0.5⏳\n⏰02.00 ไวคอมบ์ แวนเดอเรอร์ส ต่ำ 3.5/4❌½\n⏰02.45 แมนส์ฟิลด์ ทาวน์ สูง 2.5/3❌\n⏰03.45 สปอร์ติ้ง ลิสบอน -2➗\n————————————\n💣 สเต็ป 7\n⏰01.45 บราก้า -1/1.5❌½\n⏰02.00 น็อตส์ เคาน์ตี้ -0/0.5⏳\n⏰02.00 ลูตัน -2/2.5✅\n⏰02.00 ไวคอมบ์ แวนเดอเรอร์ส ต่ำ 3.5/4❌½\n⏰02.00 บาร์เน็ต +1⏳\n⏰02.45 แมนส์ฟิลด์ ทาวน์ สูง 2.5/3❌\n⏰03.45 สปอร์ติ้ง ลิสบอน -2➗\n————————————\n⭐ ตัวเน้นสุด\n🥇 สปอร์ติ้ง ลิสบอน -2➗\n🥈 บราก้า -1/1.5❌½\n🥉 แมนส์ฟิลด์ ทาวน์ สูง 2.5/3❌",
+   "pending": 3
   },
   {
    "date": "21/12/69",
@@ -5213,23 +4575,21 @@
   },
   {
    "date": "17/12/69",
-   "text": "⚽️สรุปผลบอลวันที่ 17/12/69⚽️\n\n⚡ สเต็ป 3\n⏰03.00 เกนต์ สูง 3⏳\n⏰03.00 ออร์ฮุส -1⏳\n⏰03.00 โคเปนเฮเกน +0/0.5⏳\n————————————\n🔥 สเต็ป 5\n⏰03.00 เกนต์ สูง 3⏳\n⏰03.00 ออร์ฮุส -1⏳\n⏰03.00 โคเปนเฮเกน +0/0.5⏳\n⏰03.00 ยาโบลเนค สูง 2.5/3⏳\n⏰03.00 ลูกาโน่ ต่ำ 3/3.5⏳\n————————————\n💣 สเต็ป 7\n⏰03.00 เกนต์ สูง 3⏳\n⏰03.00 ออร์ฮุส -1⏳\n⏰03.00 โคเปนเฮเกน +0/0.5⏳\n⏰03.00 ยาโบลเนค สูง 2.5/3⏳\n⏰03.00 ลูกาโน่ ต่ำ 3/3.5⏳\n⏰03.00 เกาโน ซัลกิริส +2⏳\n⏰03.00 ฮาร์ตส์ +0/0.5✅\n————————————\n⭐ ตัวเน้นสุด\n🥇 เกนต์ สูง 3⏳\n🥈 ออร์ฮุส -1⏳\n🥉 โคเปนเฮเกน +0/0.5⏳",
-   "pending": 17
-  },
-  {
-   "date": "16/12/69",
-   "text": "⚽️สรุปผลบอลวันที่ 16/12/69⚽️\n\n⚡ สเต็ป 3\n⏰17.00 คาชิม่า แอนต์เลอร์ส สูง 2/2.5⏳\n⏰17.00 คาชิว่า เรย์โซล ต่ำ 3⏳\n⏰00.00 เออีเค เอเธนส์ -1⏳\n————————————\n🔥 สเต็ป 5\n⏰17.00 คาชิม่า แอนต์เลอร์ส สูง 2/2.5⏳\n⏰17.00 คาชิว่า เรย์โซล ต่ำ 3⏳\n⏰00.00 เออีเค เอเธนส์ -1⏳\n⏰02.00 ยากีลโลเนีย เบียลีสต็อก สูง 2.5/3⏳\n⏰02.30 ซันเดอร์แลนด์ +0.5⏳\n————————————\n💣 สเต็ป 7\n⏰17.00 คาชิม่า แอนต์เลอร์ส สูง 2/2.5⏳\n⏰17.00 คาชิว่า เรย์โซล ต่ำ 3⏳\n⏰00.00 เออีเค เอเธนส์ -1⏳\n⏰02.00 ยากีลโลเนีย เบียลีสต็อก สูง 2.5/3⏳\n⏰02.30 ซันเดอร์แลนด์ +0.5⏳\n⏰03.00 ลิเวอร์พูล ต่ำ 3⏳\n⏰03.00 นาโปลี ต่ำ 3⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 คาชิม่า แอนต์เลอร์ส สูง 2/2.5⏳\n🥈 คาชิว่า เรย์โซล ต่ำ 3⏳\n🥉 เออีเค เอเธนส์ -1⏳",
+   "text": "⚽️สรุปผลบอลวันที่ 17/12/69⚽️\n\n⚡ สเต็ป 3\n⏰03.00 เกนต์ สูง 3⏳\n⏰03.00 ออร์ฮุส -1⏳\n⏰03.00 โคเปนเฮเกน +0/0.5⏳\n————————————\n🔥 สเต็ป 5\n⏰03.00 เกนต์ สูง 3⏳\n⏰03.00 ออร์ฮุส -1⏳\n⏰03.00 โคเปนเฮเกน +0/0.5⏳\n⏰03.00 ยาโบลเนค สูง 2.5/3⏳\n⏰03.00 ลูกาโน่ ต่ำ 3/3.5⏳\n————————————\n💣 สเต็ป 7\n⏰03.00 เกนต์ สูง 3⏳\n⏰03.00 ออร์ฮุส -1⏳\n⏰03.00 โคเปนเฮเกน +0/0.5⏳\n⏰03.00 ยาโบลเนค สูง 2.5/3⏳\n⏰03.00 ลูกาโน่ ต่ำ 3/3.5⏳\n⏰03.00 เกาโน ซัลกิริส +2⏳\n⏰03.00 ฮาร์ตส์ +0/0.5⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 เกนต์ สูง 3⏳\n🥈 ออร์ฮุส -1⏳\n🥉 โคเปนเฮเกน +0/0.5⏳",
    "pending": 18
   }
  ],
  "summary": {
-  "date": "21/12/69",
-  "text": "⚽️สรุปผลบอลวันที่ 21/12/69⚽️\n\n⚡ สเต็ป 3\n⏰01.45 เบนฟิก้า -2✅\n⏰02.30 Celta Fortuna สูง 2.5✅\n⏰03.45 ปอร์โต้ -1➗\n————————————\n🔥 สเต็ป 5\n⏰00.00 ตราบซอนสปอร์ -1❌\n⏰01.45 เบนฟิก้า -2✅\n⏰02.30 Celta Fortuna สูง 2.5✅\n⏰03.00 แอธเลติก บิลเบา สูง 2.5/3✅\n⏰03.45 ปอร์โต้ -1➗\n————————————\n⭐ ตัวเน้นสุด\n🥇 เบนฟิก้า -2✅\n🥈 ปอร์โต้ -1➗\n🥉 Celta Fortuna สูง 2.5✅",
-  "pending": 0
+  "date": "22/12/69",
+  "text": "⚽️สรุปผลบอลวันที่ 22/12/69⚽️\n\n⚡ สเต็ป 3\n⏰01.45 บราก้า -1/1.5❌½\n⏰02.45 แมนส์ฟิลด์ ทาวน์ สูง 2.5/3❌\n⏰03.45 สปอร์ติ้ง ลิสบอน -2➗\n————————————\n🔥 สเต็ป 5\n⏰01.45 บราก้า -1/1.5❌½\n⏰02.00 น็อตส์ เคาน์ตี้ -0/0.5⏳\n⏰02.00 ไวคอมบ์ แวนเดอเรอร์ส ต่ำ 3.5/4❌½\n⏰02.45 แมนส์ฟิลด์ ทาวน์ สูง 2.5/3❌\n⏰03.45 สปอร์ติ้ง ลิสบอน -2➗\n————————————\n💣 สเต็ป 7\n⏰01.45 บราก้า -1/1.5❌½\n⏰02.00 น็อตส์ เคาน์ตี้ -0/0.5⏳\n⏰02.00 ลูตัน -2/2.5✅\n⏰02.00 ไวคอมบ์ แวนเดอเรอร์ส ต่ำ 3.5/4❌½\n⏰02.00 บาร์เน็ต +1⏳\n⏰02.45 แมนส์ฟิลด์ ทาวน์ สูง 2.5/3❌\n⏰03.45 สปอร์ติ้ง ลิสบอน -2➗\n————————————\n⭐ ตัวเน้นสุด\n🥇 สปอร์ติ้ง ลิสบอน -2➗\n🥈 บราก้า -1/1.5❌½\n🥉 แมนส์ฟิลด์ ทาวน์ สูง 2.5/3❌",
+  "pending": 3
  },
  "summary_sent": null,
  "diag": {
-  "t": 1797916894,
+  "unmatched": [],
+  "espn": "14/14",
+  "espn_events": 11,
+  "t": 1797988902,
   "mode": "full",
   "event": "workflow_dispatch"
  }
