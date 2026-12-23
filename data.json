@@ -1,6 +1,6 @@
 {
- "ts": 1798003303,
- "updated": "พุธ 23/12 12:21 น.",
+ "ts": 1798033657,
+ "updated": "พุธ 23/12 20:47 น.",
  "date": "23/12/69",
  "matches": [
   {
@@ -23,22 +23,22 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "ต่ำ 2.5",
+    "lab": "สูง 2.5",
     "line": "2.5",
-    "pct": 50,
+    "pct": 51,
     "weak": true,
-    "s": "under",
+    "s": "over",
     "x": 2.5
    },
    "hp": null,
    "pr": {
-    "h": 52,
-    "d": 26,
-    "a": 22
+    "h": 50,
+    "d": 27,
+    "a": 23
    },
    "lean": {
     "lab": "Olympiakos Piraeus -0.5",
-    "pct": 52,
+    "pct": 51,
     "side": "home",
     "h": -0.5,
     "team": "Olympiakos Piraeus",
@@ -2728,10 +2728,10 @@
    "sp": "soccer_greece_super_league",
    "res": null,
    "k": "ou",
-   "s": "under",
+   "s": "over",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "cfbfb43e7ffde821b9f5377284a52e5b",
@@ -2748,7 +2748,7 @@
    "team": "Olympiakos Piraeus",
    "giver": true,
    "lt": "0.5",
-   "pct": 52
+   "pct": 51
   }
  ],
  "snap": {
@@ -4586,8 +4586,8 @@
  },
  "summary_sent": null,
  "diag": {
-  "t": 1798003303,
+  "t": 1798033657,
   "mode": "full",
-  "event": "workflow_dispatch"
+  "event": "schedule"
  }
 }
