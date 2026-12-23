@@ -1,6 +1,6 @@
 {
- "ts": 1797988902,
- "updated": "พุธ 23/12 08:21 น.",
+ "ts": 1798003303,
+ "updated": "พุธ 23/12 12:21 น.",
  "date": "23/12/69",
  "matches": [
   {
@@ -23,11 +23,11 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "สูง 2.5",
+    "lab": "ต่ำ 2.5",
     "line": "2.5",
     "pct": 50,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 2.5
    },
    "hp": null,
@@ -2728,7 +2728,7 @@
    "sp": "soccer_greece_super_league",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 2.5,
    "lt": "2.5",
    "pct": 50
@@ -4586,10 +4586,7 @@
  },
  "summary_sent": null,
  "diag": {
-  "unmatched": [],
-  "espn": "14/14",
-  "espn_events": 11,
-  "t": 1797988902,
+  "t": 1798003303,
   "mode": "full",
   "event": "workflow_dispatch"
  }
