@@ -1,6 +1,6 @@
 {
- "ts": 1798248126,
- "updated": "เสาร์ 26/12 08:22 น.",
+ "ts": 1798262489,
+ "updated": "เสาร์ 26/12 12:21 น.",
  "date": "26/12/69",
  "matches": [
   {
@@ -60,7 +60,8 @@
    ],
    "ous": [
     "3.5"
-   ]
+   ],
+   "lock": true
   },
   {
    "v": 5,
@@ -92,8 +93,8 @@
    "hp": null,
    "pr": {
     "h": 45,
-    "d": 25,
-    "a": 30
+    "d": 26,
+    "a": 29
    },
    "lean": {
     "lab": "Aston Villa -0/0.5",
@@ -148,7 +149,7 @@
    },
    "lean": {
     "lab": "Burnley +0/0.5",
-    "pct": 54,
+    "pct": 53,
     "side": "away",
     "h": 0.25,
     "team": "Burnley",
@@ -199,7 +200,7 @@
    },
    "lean": {
     "lab": "Middlesbrough -0/0.5",
-    "pct": 51,
+    "pct": 52,
     "side": "away",
     "h": -0.25,
     "team": "Middlesbrough",
@@ -272,6 +273,66 @@
    ],
    "ous": [
     "3.5"
+   ],
+   "lock": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_efl_champ",
+   "id": "9f478edaec4fc063be0265735992857e",
+   "t": "22:00",
+   "d": "เสาร์",
+   "ts": 1798297200,
+   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "lg": "แชมเปี้ยนชิป อังกฤษ",
+   "rk": 8,
+   "h": {
+    "n": "Wolverhampton Wanderers",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/u9qr031621593327.png/small"
+   },
+   "a": {
+    "n": "Swansea City",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/474rco1686920744.png/small"
+   },
+   "hc": "Wolverhampton Wanderers ต่อ 1.5",
+   "ou": {
+    "lab": "ต่ำ 3",
+    "line": "3",
+    "pct": 53,
+    "weak": true,
+    "s": "under",
+    "x": 3.0
+   },
+   "hp": {
+    "lab": "Wolverhampton Wanderers -0.5",
+    "pct": 62,
+    "cp": 61,
+    "team": "Wolverhampton Wanderers",
+    "giver": true,
+    "lt": "0.5",
+    "side": "home",
+    "h": -0.5
+   },
+   "pr": {
+    "h": 62,
+    "d": 22,
+    "a": 16
+   },
+   "lean": {
+    "lab": "Swansea City +1",
+    "pct": 50,
+    "side": "away",
+    "h": 1.0,
+    "team": "Swansea City",
+    "line": "1",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "1.5"
+   ],
+   "ous": [
+    "2.5"
    ]
   },
   {
@@ -354,7 +415,7 @@
    },
    "hp": null,
    "pr": {
-    "h": 22,
+    "h": 21,
     "d": 21,
     "a": 57
    },
@@ -396,18 +457,18 @@
    },
    "hc": "Brighton and Hove Albion ต่อ 1",
    "ou": {
-    "lab": "สูง 2.5",
-    "line": "2.5",
-    "pct": 53,
+    "lab": "ต่ำ 2.5/3",
+    "line": "2.5/3",
+    "pct": 52,
     "weak": true,
-    "s": "over",
-    "x": 2.5
+    "s": "under",
+    "x": 2.75
    },
    "hp": null,
    "pr": {
-    "h": 23,
-    "d": 26,
-    "a": 52
+    "h": 21,
+    "d": 25,
+    "a": 53
    },
    "lean": {
     "lab": "Brighton and Hove Albion -0.5",
@@ -449,15 +510,15 @@
    "ou": {
     "lab": "ต่ำ 2/2.5",
     "line": "2/2.5",
-    "pct": 50,
+    "pct": 51,
     "weak": true,
     "s": "under",
     "x": 2.25
    },
    "hp": null,
    "pr": {
-    "h": 51,
-    "d": 27,
+    "h": 49,
+    "d": 28,
     "a": 23
    },
    "lean": {
@@ -612,13 +673,13 @@
     "a": 30
    },
    "lean": {
-    "lab": "Cardiff City -0/0.5",
-    "pct": 52,
-    "side": "home",
-    "h": -0.25,
-    "team": "Cardiff City",
-    "line": "0/0.5",
-    "giver": true
+    "lab": "Millwall +0.5",
+    "pct": 53,
+    "side": "away",
+    "h": 0.5,
+    "team": "Millwall",
+    "line": "0.5",
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -651,7 +712,7 @@
    "ou": {
     "lab": "ต่ำ 3",
     "line": "3",
-    "pct": 53,
+    "pct": 52,
     "weak": true,
     "s": "under",
     "x": 3.0
@@ -749,11 +810,11 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "สูง 2/2.5",
+    "lab": "ต่ำ 2/2.5",
     "line": "2/2.5",
-    "pct": 50,
+    "pct": 52,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 2.25
    },
    "hp": null,
@@ -764,7 +825,7 @@
    },
    "lean": {
     "lab": "Lincoln City +0.5",
-    "pct": 51,
+    "pct": 52,
     "side": "home",
     "h": 0.5,
     "team": "Lincoln City",
@@ -812,13 +873,13 @@
     "a": 21
    },
    "lean": {
-    "lab": "West Ham United -0.5/1",
+    "lab": "Norwich City +0.5/1",
     "pct": 50,
-    "side": "home",
-    "h": -0.75,
-    "team": "West Ham United",
+    "side": "away",
+    "h": 0.75,
+    "team": "Norwich City",
     "line": "0.5/1",
-    "giver": true
+    "giver": false
    },
    "elo": null,
    "hcs": [],
@@ -909,7 +970,7 @@
    },
    "lean": {
     "lab": "Stoke City -0/0.5",
-    "pct": 51,
+    "pct": 50,
     "side": "home",
     "h": -0.25,
     "team": "Stoke City",
@@ -919,57 +980,6 @@
    "elo": null,
    "hcs": [
     "เสมอ"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_efl_champ",
-   "id": "9f478edaec4fc063be0265735992857e",
-   "t": "22:00",
-   "d": "เสาร์",
-   "ts": 1798297200,
-   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "lg": "แชมเปี้ยนชิป อังกฤษ",
-   "rk": 8,
-   "h": {
-    "n": "Wolverhampton Wanderers",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/u9qr031621593327.png/small"
-   },
-   "a": {
-    "n": "Swansea City",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/474rco1686920744.png/small"
-   },
-   "hc": "Wolverhampton Wanderers ต่อ 1.5",
-   "ou": {
-    "lab": "ต่ำ 3",
-    "line": "3",
-    "pct": 52,
-    "weak": true,
-    "s": "under",
-    "x": 3.0
-   },
-   "hp": null,
-   "pr": {
-    "h": 62,
-    "d": 22,
-    "a": 16
-   },
-   "lean": {
-    "lab": "Swansea City +1",
-    "pct": 50,
-    "side": "away",
-    "h": 1.0,
-    "team": "Swansea City",
-    "line": "1",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "1.5"
    ],
    "ous": [
     "2.5"
@@ -996,11 +1006,11 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "สูง 2.5/3",
+    "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
-    "pct": 51,
+    "pct": 50,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 2.75
    },
    "hp": null,
@@ -1011,7 +1021,7 @@
    },
    "lean": {
     "lab": "KV Kortrijk 0",
-    "pct": 51,
+    "pct": 50,
     "side": "home",
     "h": 0.0,
     "team": "KV Kortrijk",
@@ -1049,7 +1059,7 @@
    "ou": {
     "lab": "สูง 2.5/3",
     "line": "2.5/3",
-    "pct": 51,
+    "pct": 50,
     "weak": true,
     "s": "over",
     "x": 2.75
@@ -1062,7 +1072,7 @@
    },
    "lean": {
     "lab": "St Johnstone 0",
-    "pct": 54,
+    "pct": 53,
     "side": "home",
     "h": 0.0,
     "team": "St Johnstone",
@@ -1108,12 +1118,12 @@
    "hp": null,
    "pr": {
     "h": 37,
-    "d": 28,
-    "a": 35
+    "d": 29,
+    "a": 34
    },
    "lean": {
     "lab": "Dundee FC 0",
-    "pct": 50,
+    "pct": 52,
     "side": "home",
     "h": 0.0,
     "team": "Dundee FC",
@@ -1158,13 +1168,13 @@
    },
    "hp": null,
    "pr": {
-    "h": 37,
-    "d": 26,
-    "a": 37
+    "h": 35,
+    "d": 27,
+    "a": 38
    },
    "lean": {
     "lab": "Dundee United 0",
-    "pct": 51,
+    "pct": 52,
     "side": "away",
     "h": -0.0,
     "team": "Dundee United",
@@ -1198,7 +1208,7 @@
     "n": "Juve Stabia",
     "l": "https://r2.thesportsdb.com/images/media/team/badge/aojsvb1677257282.png/small"
    },
-   "hc": "Avellino ต่อ 0.5/1",
+   "hc": "Avellino ต่อ 0.5",
    "ou": {
     "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
@@ -1215,7 +1225,7 @@
    },
    "lean": {
     "lab": "Avellino -0.5",
-    "pct": 52,
+    "pct": 53,
     "side": "home",
     "h": -0.5,
     "team": "Avellino",
@@ -1224,7 +1234,7 @@
    },
    "elo": null,
    "hcs": [
-    "0.5/1"
+    "0.5"
    ],
    "ous": [
     "2.5"
@@ -1339,7 +1349,8 @@
    ],
    "ous": [
     "3.25"
-   ]
+   ],
+   "lock": true
   },
   {
    "v": 5,
@@ -1396,7 +1407,8 @@
    "hcs": [
     "1.5"
    ],
-   "ous": []
+   "ous": [],
+   "lock": true
   },
   {
    "v": 5,
@@ -1455,7 +1467,8 @@
    ],
    "ous": [
     "2.5"
-   ]
+   ],
+   "lock": true
   },
   {
    "v": 5,
@@ -3275,7 +3288,7 @@
    "team": "Burnley",
    "giver": false,
    "lt": "0/0.5",
-   "pct": 54
+   "pct": 53
   },
   {
    "id": "4ef09d78018f0bcc1c0d7365760e00a8",
@@ -3307,7 +3320,7 @@
    "team": "Middlesbrough",
    "giver": true,
    "lt": "0/0.5",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "349745043b05effe34569290eedc0ba8",
@@ -3340,6 +3353,38 @@
    "giver": true,
    "lt": "2",
    "pct": 79
+  },
+  {
+   "id": "9f478edaec4fc063be0265735992857e",
+   "ts": 1798297200,
+   "d": "26/12",
+   "hn": "Wolverhampton Wanderers",
+   "an": "Swansea City",
+   "lg": "แชมเปี้ยนชิป อังกฤษ",
+   "sp": "soccer_efl_champ",
+   "res": null,
+   "k": "ou",
+   "s": "under",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 53
+  },
+  {
+   "id": "9f478edaec4fc063be0265735992857e",
+   "ts": 1798297200,
+   "d": "26/12",
+   "hn": "Wolverhampton Wanderers",
+   "an": "Swansea City",
+   "lg": "แชมเปี้ยนชิป อังกฤษ",
+   "sp": "soccer_efl_champ",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -0.5,
+   "team": "Wolverhampton Wanderers",
+   "giver": true,
+   "lt": "0.5",
+   "pct": 62
   },
   {
    "id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
@@ -3415,10 +3460,10 @@
    "sp": "soccer_epl",
    "res": null,
    "k": "ou",
-   "s": "over",
-   "x": 2.5,
-   "lt": "2.5",
-   "pct": 53
+   "s": "under",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 52
   },
   {
    "id": "e2a2fa09d2bd02cdc67c863c701b4d39",
@@ -3450,7 +3495,7 @@
    "s": "under",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "7064340b123ba9c9621fc6e531258efa",
@@ -3557,13 +3602,13 @@
    "lg": "แชมเปี้ยนชิป อังกฤษ",
    "sp": "soccer_efl_champ",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.25,
-   "team": "Cardiff City",
-   "giver": true,
-   "lt": "0/0.5",
-   "pct": 52
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "Millwall",
+   "giver": false,
+   "lt": "0.5",
+   "pct": 53
   },
   {
    "id": "8e5dc78d8cc905482fadfab96edc31c3",
@@ -3578,7 +3623,7 @@
    "s": "under",
    "x": 3.0,
    "lt": "3",
-   "pct": 53
+   "pct": 52
   },
   {
    "id": "8e5dc78d8cc905482fadfab96edc31c3",
@@ -3639,10 +3684,10 @@
    "sp": "soccer_efl_champ",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 50
+   "pct": 52
   },
   {
    "id": "b5e0cc7b85ce8076bc34ed6def01a063",
@@ -3659,7 +3704,7 @@
    "team": "Lincoln City",
    "giver": false,
    "lt": "0.5",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "61bf45ee8c5c3d4adbe8352cdab1a3fc",
@@ -3685,11 +3730,11 @@
    "lg": "แชมเปี้ยนชิป อังกฤษ",
    "sp": "soccer_efl_champ",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.75,
-   "team": "West Ham United",
-   "giver": true,
+   "k": "up",
+   "side": "away",
+   "h": 0.75,
+   "team": "Norwich City",
+   "giver": false,
    "lt": "0.5/1",
    "pct": 50
   },
@@ -3755,38 +3800,6 @@
    "team": "Stoke City",
    "giver": true,
    "lt": "0/0.5",
-   "pct": 51
-  },
-  {
-   "id": "9f478edaec4fc063be0265735992857e",
-   "ts": 1798297200,
-   "d": "26/12",
-   "hn": "Wolverhampton Wanderers",
-   "an": "Swansea City",
-   "lg": "แชมเปี้ยนชิป อังกฤษ",
-   "sp": "soccer_efl_champ",
-   "res": null,
-   "k": "ou",
-   "s": "under",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 52
-  },
-  {
-   "id": "9f478edaec4fc063be0265735992857e",
-   "ts": 1798297200,
-   "d": "26/12",
-   "hn": "Wolverhampton Wanderers",
-   "an": "Swansea City",
-   "lg": "แชมเปี้ยนชิป อังกฤษ",
-   "sp": "soccer_efl_champ",
-   "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 1.0,
-   "team": "Swansea City",
-   "giver": false,
-   "lt": "1",
    "pct": 50
   },
   {
@@ -3799,10 +3812,10 @@
    "sp": "soccer_belgium_first_div",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "dd34bd63af924d4ede1e47384bd8183d",
@@ -3819,7 +3832,7 @@
    "team": "KV Kortrijk",
    "giver": false,
    "lt": "0",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "dab619d702ceb4abce79a14fee590e95",
@@ -3834,7 +3847,7 @@
    "s": "over",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "dab619d702ceb4abce79a14fee590e95",
@@ -3851,7 +3864,7 @@
    "team": "St Johnstone",
    "giver": false,
    "lt": "0",
-   "pct": 54
+   "pct": 53
   },
   {
    "id": "d78fc0486775a75ce53dc6facd551c6c",
@@ -3883,7 +3896,7 @@
    "team": "Dundee FC",
    "giver": false,
    "lt": "0",
-   "pct": 50
+   "pct": 52
   },
   {
    "id": "b5fe91f371cc1453077461d9f654e248",
@@ -3915,7 +3928,7 @@
    "team": "Dundee United",
    "giver": false,
    "lt": "0",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "31bb32c2a600456b95235768d44f8abf",
@@ -3947,7 +3960,7 @@
    "team": "Avellino",
    "giver": true,
    "lt": "0.5",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "7293a091d976ef1067669bffde13cd7a",
@@ -4214,7 +4227,8 @@
   },
   "9f478edaec4fc063be0265735992857e": {
    "ts": 1798297200,
-   "ou": 52
+   "ou": 52,
+   "hp": 62
   },
   "dd34bd63af924d4ede1e47384bd8183d": {
    "ts": 1798297200,
@@ -6081,7 +6095,7 @@
  },
  "summary_sent": null,
  "diag": {
-  "t": 1798248127,
+  "t": 1798262490,
   "mode": "full",
   "event": "workflow_dispatch"
  }
