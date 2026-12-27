@@ -1,161 +1,8 @@
 {
- "ts": 1798348887,
- "updated": "อาทิตย์ 27/12 12:21 น.",
+ "ts": 1798377312,
+ "updated": "อาทิตย์ 27/12 20:15 น.",
  "date": "27/12/69",
  "matches": [
-  {
-   "v": 5,
-   "sp": "soccer_italy_serie_b",
-   "id": "32a32463c9642d094b2b9904ac953a75",
-   "t": "18:30",
-   "d": "อาทิตย์",
-   "ts": 1798371000,
-   "flag": "🇮🇹",
-   "lg": "เซเรีย บี",
-   "rk": 15,
-   "h": {
-    "n": "Modena",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/93n2wm1656015823.png/small"
-   },
-   "a": {
-    "n": "Palermo",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/zi1tb01579708939.png/small"
-   },
-   "hc": "เสมอ",
-   "ou": {
-    "lab": "สูง 2.5",
-    "line": "2.5",
-    "pct": 52,
-    "weak": true,
-    "s": "over",
-    "x": 2.5
-   },
-   "hp": null,
-   "pr": {
-    "h": 42,
-    "d": 28,
-    "a": 30
-   },
-   "lean": {
-    "lab": "Palermo +0/0.5",
-    "pct": 52,
-    "side": "away",
-    "h": 0.25,
-    "team": "Palermo",
-    "line": "0/0.5",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "เสมอ"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_spl",
-   "id": "ad4f1f78f5241039e680fcc2104ac48d",
-   "t": "19:00",
-   "d": "อาทิตย์",
-   "ts": 1798372800,
-   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
-   "lg": "พรีเมียร์ชิพ สกอตแลนด์",
-   "rk": 13,
-   "h": {
-    "n": "Hearts",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/v3eyvw1617287212.png/small"
-   },
-   "a": {
-    "n": "Hibernian",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/qjys3z1684928969.png/small"
-   },
-   "hc": "Hearts ต่อ 1",
-   "ou": {
-    "lab": "ต่ำ 3",
-    "line": "3",
-    "pct": 52,
-    "weak": true,
-    "s": "under",
-    "x": 3.0
-   },
-   "hp": null,
-   "pr": {
-    "h": 60,
-    "d": 22,
-    "a": 18
-   },
-   "lean": {
-    "lab": "Hearts -1",
-    "pct": 50,
-    "side": "home",
-    "h": -1.0,
-    "team": "Hearts",
-    "line": "1",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "1"
-   ],
-   "ous": [
-    "3.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_belgium_first_div",
-   "id": "006f403d9c9e9fa3b26adeff75ad3051",
-   "t": "19:30",
-   "d": "อาทิตย์",
-   "ts": 1798374600,
-   "flag": "🇧🇪",
-   "lg": "โปรลีก เบลเยียม",
-   "rk": 12,
-   "h": {
-    "n": "Anderlecht",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/auindn1771129464.png/small"
-   },
-   "a": {
-    "n": "Sint Truiden",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/qww8ap1534620441.png/small"
-   },
-   "hc": "Anderlecht ต่อ 0.5",
-   "ou": {
-    "lab": "สูง 3",
-    "line": "3",
-    "pct": 53,
-    "weak": true,
-    "s": "over",
-    "x": 3.0
-   },
-   "hp": null,
-   "pr": {
-    "h": 52,
-    "d": 24,
-    "a": 24
-   },
-   "lean": {
-    "lab": "Anderlecht -0.5",
-    "pct": 52,
-    "side": "home",
-    "h": -0.5,
-    "team": "Anderlecht",
-    "line": "0.5",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "0.5"
-   ],
-   "ous": [
-    "3.5"
-   ],
-   "nopick": true
-  },
   {
    "v": 5,
    "sp": "soccer_italy_serie_b",
@@ -236,22 +83,22 @@
    },
    "hc": "Chelsea ต่อ 0.5/1",
    "ou": {
-    "lab": "สูง 2.5/3",
-    "line": "2.5/3",
-    "pct": 51,
+    "lab": "ต่ำ 3",
+    "line": "3",
+    "pct": 54,
     "weak": true,
-    "s": "over",
-    "x": 2.75
+    "s": "under",
+    "x": 3.0
    },
    "hp": null,
    "pr": {
-    "h": 20,
+    "h": 18,
     "d": 23,
-    "a": 57
+    "a": 58
    },
    "lean": {
     "lab": "Chelsea -0.5/1",
-    "pct": 51,
+    "pct": 53,
     "side": "away",
     "h": -0.75,
     "team": "Chelsea",
@@ -263,7 +110,7 @@
     "0.5/1"
    ],
    "ous": [
-    "2.75"
+    "3"
    ],
    "nopick": true
   },
@@ -296,13 +143,13 @@
    },
    "hp": null,
    "pr": {
-    "h": 43,
-    "d": 29,
+    "h": 42,
+    "d": 30,
     "a": 28
    },
    "lean": {
     "lab": "Arezzo -0/0.5",
-    "pct": 53,
+    "pct": 52,
     "side": "home",
     "h": -0.25,
     "team": "Arezzo",
@@ -340,7 +187,7 @@
    "ou": {
     "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
-    "pct": 51,
+    "pct": 50,
     "weak": true,
     "s": "under",
     "x": 2.75
@@ -352,13 +199,13 @@
     "a": 26
    },
    "lean": {
-    "lab": "Ascoli +0.5",
-    "pct": 53,
-    "side": "away",
-    "h": 0.5,
-    "team": "Ascoli",
+    "lab": "Cremonese -0.5",
+    "pct": 50,
+    "side": "home",
+    "h": -0.5,
+    "team": "Cremonese",
     "line": "0.5",
-    "giver": false
+    "giver": true
    },
    "elo": null,
    "hcs": [
@@ -403,13 +250,13 @@
     "a": 42
    },
    "lean": {
-    "lab": "Benevento -0/0.5",
-    "pct": 52,
-    "side": "away",
-    "h": -0.25,
-    "team": "Benevento",
+    "lab": "Virtus Entella +0/0.5",
+    "pct": 53,
+    "side": "home",
+    "h": 0.25,
+    "team": "Virtus Entella",
     "line": "0/0.5",
-    "giver": true
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -442,16 +289,16 @@
    "ou": {
     "lab": "ต่ำ 2/2.5",
     "line": "2/2.5",
-    "pct": 53,
+    "pct": 54,
     "weak": true,
     "s": "under",
     "x": 2.25
    },
    "hp": null,
    "pr": {
-    "h": 32,
+    "h": 31,
     "d": 33,
-    "a": 35
+    "a": 36
    },
    "lean": {
     "lab": "Carrarese 0",
@@ -502,11 +349,11 @@
    "pr": {
     "h": 51,
     "d": 25,
-    "a": 24
+    "a": 23
    },
    "lean": {
     "lab": "Empoli +0.5/1",
-    "pct": 52,
+    "pct": 53,
     "side": "away",
     "h": 0.75,
     "team": "Empoli",
@@ -602,18 +449,18 @@
    },
    "hp": null,
    "pr": {
-    "h": 49,
+    "h": 50,
     "d": 27,
     "a": 23
    },
    "lean": {
-    "lab": "Santa Clara -0.5",
-    "pct": 51,
-    "side": "home",
-    "h": -0.5,
-    "team": "Santa Clara",
+    "lab": "CF Estrela +0.5",
+    "pct": 50,
+    "side": "away",
+    "h": 0.5,
+    "team": "CF Estrela",
     "line": "0.5",
-    "giver": true
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -654,17 +501,17 @@
    "hp": null,
    "pr": {
     "h": 29,
-    "d": 27,
-    "a": 44
+    "d": 28,
+    "a": 43
    },
    "lean": {
-    "lab": "Pisa -0/0.5",
-    "pct": 51,
-    "side": "away",
-    "h": -0.25,
-    "team": "Pisa",
+    "lab": "Cesena FC +0/0.5",
+    "pct": 50,
+    "side": "home",
+    "h": 0.25,
+    "team": "Cesena FC",
     "line": "0/0.5",
-    "giver": true
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -695,12 +542,12 @@
    },
    "hc": "Manchester United ต่อ 0.5",
    "ou": {
-    "lab": "ต่ำ 3",
-    "line": "3",
-    "pct": 52,
+    "lab": "สูง 2.5/3",
+    "line": "2.5/3",
+    "pct": 53,
     "weak": true,
-    "s": "under",
-    "x": 3.0
+    "s": "over",
+    "x": 2.75
    },
    "hp": null,
    "pr": {
@@ -709,20 +556,20 @@
     "a": 28
    },
    "lean": {
-    "lab": "Manchester United -0/0.5",
+    "lab": "Nottingham Forest +0.5",
     "pct": 53,
-    "side": "home",
-    "h": -0.25,
-    "team": "Manchester United",
-    "line": "0/0.5",
-    "giver": true
+    "side": "away",
+    "h": 0.5,
+    "team": "Nottingham Forest",
+    "line": "0.5",
+    "giver": false
    },
    "elo": null,
    "hcs": [
     "0.5"
    ],
    "ous": [
-    "3"
+    "2.75"
    ],
    "nopick": true
   },
@@ -760,13 +607,13 @@
     "a": 17
    },
    "lean": {
-    "lab": "Royal Antwerp +1",
+    "lab": "Gent -0.5/1",
     "pct": 53,
-    "side": "away",
-    "h": 1.0,
-    "team": "Royal Antwerp",
-    "line": "1",
-    "giver": false
+    "side": "home",
+    "h": -0.75,
+    "team": "Gent",
+    "line": "0.5/1",
+    "giver": true
    },
    "elo": null,
    "hcs": [],
@@ -804,13 +651,13 @@
    },
    "hp": null,
    "pr": {
-    "h": 32,
+    "h": 31,
     "d": 28,
-    "a": 40
+    "a": 42
    },
    "lean": {
     "lab": "KV Mechelen +0/0.5",
-    "pct": 53,
+    "pct": 52,
     "side": "home",
     "h": 0.25,
     "team": "KV Mechelen",
@@ -3129,10 +2976,10 @@
    "sp": "soccer_epl",
    "res": null,
    "k": "ou",
-   "s": "over",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 51
+   "s": "under",
+   "x": 3.0,
+   "lt": "3",
+   "pct": 54
   },
   {
    "id": "35e5fdddd98872b3c4efe4a58ce46563",
@@ -3149,7 +2996,7 @@
    "team": "Chelsea",
    "giver": true,
    "lt": "0.5/1",
-   "pct": 51
+   "pct": 53
   },
   {
    "id": "5b77e0ab68cd14c04418de52484a4195",
@@ -3181,7 +3028,7 @@
    "team": "Arezzo",
    "giver": true,
    "lt": "0/0.5",
-   "pct": 53
+   "pct": 52
   },
   {
    "id": "da0fa9622f3aa2d6a16348bef7819c92",
@@ -3196,7 +3043,7 @@
    "s": "under",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "da0fa9622f3aa2d6a16348bef7819c92",
@@ -3207,13 +3054,13 @@
    "lg": "เซเรีย บี",
    "sp": "soccer_italy_serie_b",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 0.5,
-   "team": "Ascoli",
-   "giver": false,
+   "k": "hp",
+   "side": "home",
+   "h": -0.5,
+   "team": "Cremonese",
+   "giver": true,
    "lt": "0.5",
-   "pct": 53
+   "pct": 50
   },
   {
    "id": "0d2f647dc5341d3308dfff76d331634f",
@@ -3239,13 +3086,13 @@
    "lg": "เซเรีย บี",
    "sp": "soccer_italy_serie_b",
    "res": null,
-   "k": "hp",
-   "side": "away",
-   "h": -0.25,
-   "team": "Benevento",
-   "giver": true,
+   "k": "up",
+   "side": "home",
+   "h": 0.25,
+   "team": "Virtus Entella",
+   "giver": false,
    "lt": "0/0.5",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "ed51126bb981ccdc5f5eb1ce0a811f95",
@@ -3260,7 +3107,7 @@
    "s": "under",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 53
+   "pct": 54
   },
   {
    "id": "ed51126bb981ccdc5f5eb1ce0a811f95",
@@ -3309,7 +3156,7 @@
    "team": "Empoli",
    "giver": false,
    "lt": "0.5/1",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "ef33d9bf7ff5f3c06cca2b6781dd096d",
@@ -3367,13 +3214,13 @@
    "lg": "พรีเมร่าลีกา โปรตุเกส",
    "sp": "soccer_portugal_primeira_liga",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.5,
-   "team": "Santa Clara",
-   "giver": true,
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "CF Estrela",
+   "giver": false,
    "lt": "0.5",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "72759da6fb4e8aabb71b26a68f4a6dfb",
@@ -3399,13 +3246,13 @@
    "lg": "เซเรีย บี",
    "sp": "soccer_italy_serie_b",
    "res": null,
-   "k": "hp",
-   "side": "away",
-   "h": -0.25,
-   "team": "Pisa",
-   "giver": true,
+   "k": "up",
+   "side": "home",
+   "h": 0.25,
+   "team": "Cesena FC",
+   "giver": false,
    "lt": "0/0.5",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "5b74cd66d034e40568553b0e702b69f1",
@@ -3417,10 +3264,10 @@
    "sp": "soccer_epl",
    "res": null,
    "k": "ou",
-   "s": "under",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 52
+   "s": "over",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 53
   },
   {
    "id": "5b74cd66d034e40568553b0e702b69f1",
@@ -3431,12 +3278,12 @@
    "lg": "พรีเมียร์ลีก อังกฤษ",
    "sp": "soccer_epl",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.25,
-   "team": "Manchester United",
-   "giver": true,
-   "lt": "0/0.5",
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "Nottingham Forest",
+   "giver": false,
+   "lt": "0.5",
    "pct": 53
   },
   {
@@ -3463,12 +3310,12 @@
    "lg": "โปรลีก เบลเยียม",
    "sp": "soccer_belgium_first_div",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 1.0,
-   "team": "Royal Antwerp",
-   "giver": false,
-   "lt": "1",
+   "k": "hp",
+   "side": "home",
+   "h": -0.75,
+   "team": "Gent",
+   "giver": true,
+   "lt": "0.5/1",
    "pct": 53
   },
   {
@@ -3501,7 +3348,7 @@
    "team": "KV Mechelen",
    "giver": false,
    "lt": "0/0.5",
-   "pct": 53
+   "pct": 52
   },
   {
    "id": "d82b64ce7620886067e5225b534eaf21",
@@ -3569,23 +3416,6 @@
   }
  ],
  "snap": {
-  "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
-   "ts": 1798288200,
-   "ou": 52
-  },
-  "a85c893b7b5227423127b9fdfaa08c8c": {
-   "ts": 1798288200,
-   "ou": 52
-  },
-  "4ef09d78018f0bcc1c0d7365760e00a8": {
-   "ts": 1798288200,
-   "ou": 51
-  },
-  "e5f81612089ea2b792405e98633bc293": {
-   "ts": 1798288200,
-   "ou": 50,
-   "hp": 71
-  },
   "0b8ecdf8f5e3a8d2aed9fb8c890c0f25": {
    "ts": 1798297200,
    "ou": 50
@@ -5913,8 +5743,8 @@
  },
  "summary_sent": null,
  "diag": {
-  "t": 1798348887,
+  "t": 1798377312,
   "mode": "full",
-  "event": "workflow_dispatch"
+  "event": "schedule"
  }
 }
