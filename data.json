@@ -1,6 +1,6 @@
 {
- "ts": 1798334523,
- "updated": "อาทิตย์ 27/12 08:22 น.",
+ "ts": 1798348887,
+ "updated": "อาทิตย์ 27/12 12:21 น.",
  "date": "27/12/69",
  "matches": [
   {
@@ -88,13 +88,13 @@
     "a": 18
    },
    "lean": {
-    "lab": "Hibernian +1",
+    "lab": "Hearts -1",
     "pct": 50,
-    "side": "away",
-    "h": 1.0,
-    "team": "Hibernian",
+    "side": "home",
+    "h": -1.0,
+    "team": "Hearts",
     "line": "1",
-    "giver": false
+    "giver": true
    },
    "elo": null,
    "hcs": [
@@ -127,7 +127,7 @@
    "ou": {
     "lab": "สูง 3",
     "line": "3",
-    "pct": 52,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 3.0
@@ -213,7 +213,8 @@
    ],
    "ous": [
     "2.5"
-   ]
+   ],
+   "lock": true
   },
   {
    "v": 5,
@@ -235,22 +236,22 @@
    },
    "hc": "Chelsea ต่อ 0.5/1",
    "ou": {
-    "lab": "ต่ำ 3",
-    "line": "3",
+    "lab": "สูง 2.5/3",
+    "line": "2.5/3",
     "pct": 51,
     "weak": true,
-    "s": "under",
-    "x": 3.0
+    "s": "over",
+    "x": 2.75
    },
    "hp": null,
    "pr": {
     "h": 20,
-    "d": 22,
-    "a": 58
+    "d": 23,
+    "a": 57
    },
    "lean": {
     "lab": "Chelsea -0.5/1",
-    "pct": 52,
+    "pct": 51,
     "side": "away",
     "h": -0.75,
     "team": "Chelsea",
@@ -262,7 +263,7 @@
     "0.5/1"
    ],
    "ous": [
-    "3"
+    "2.75"
    ],
    "nopick": true
   },
@@ -295,13 +296,13 @@
    },
    "hp": null,
    "pr": {
-    "h": 41,
+    "h": 43,
     "d": 29,
-    "a": 30
+    "a": 28
    },
    "lean": {
     "lab": "Arezzo -0/0.5",
-    "pct": 51,
+    "pct": 53,
     "side": "home",
     "h": -0.25,
     "team": "Arezzo",
@@ -352,7 +353,7 @@
    },
    "lean": {
     "lab": "Ascoli +0.5",
-    "pct": 52,
+    "pct": 53,
     "side": "away",
     "h": 0.5,
     "team": "Ascoli",
@@ -390,7 +391,7 @@
    "ou": {
     "lab": "สูง 2/2.5",
     "line": "2/2.5",
-    "pct": 51,
+    "pct": 52,
     "weak": true,
     "s": "over",
     "x": 2.25
@@ -403,7 +404,7 @@
    },
    "lean": {
     "lab": "Benevento -0/0.5",
-    "pct": 51,
+    "pct": 52,
     "side": "away",
     "h": -0.25,
     "team": "Benevento",
@@ -448,9 +449,9 @@
    },
    "hp": null,
    "pr": {
-    "h": 31,
-    "d": 34,
-    "a": 34
+    "h": 32,
+    "d": 33,
+    "a": 35
    },
    "lean": {
     "lab": "Carrarese 0",
@@ -652,8 +653,8 @@
    },
    "hp": null,
    "pr": {
-    "h": 28,
-    "d": 28,
+    "h": 29,
+    "d": 27,
     "a": 44
    },
    "lean": {
@@ -705,7 +706,7 @@
    "pr": {
     "h": 46,
     "d": 26,
-    "a": 29
+    "a": 28
    },
    "lean": {
     "lab": "Manchester United -0/0.5",
@@ -760,7 +761,7 @@
    },
    "lean": {
     "lab": "Royal Antwerp +1",
-    "pct": 54,
+    "pct": 53,
     "side": "away",
     "h": 1.0,
     "team": "Royal Antwerp",
@@ -794,22 +795,22 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "ต่ำ 2.5/3",
-    "line": "2.5/3",
+    "lab": "สูง 2.5",
+    "line": "2.5",
     "pct": 52,
     "weak": true,
-    "s": "under",
-    "x": 2.75
+    "s": "over",
+    "x": 2.5
    },
    "hp": null,
    "pr": {
     "h": 32,
-    "d": 27,
-    "a": 41
+    "d": 28,
+    "a": 40
    },
    "lean": {
     "lab": "KV Mechelen +0/0.5",
-    "pct": 52,
+    "pct": 53,
     "side": "home",
     "h": 0.25,
     "team": "KV Mechelen",
@@ -855,8 +856,8 @@
    "hp": null,
    "pr": {
     "h": 33,
-    "d": 30,
-    "a": 37
+    "d": 31,
+    "a": 36
    },
    "lean": {
     "lab": "Hellas Verona 0",
@@ -933,7 +934,8 @@
    ],
    "ous": [
     "3"
-   ]
+   ],
+   "lock": true
   }
  ],
  "history": [
@@ -3045,11 +3047,11 @@
    "lg": "พรีเมียร์ชิพ สกอตแลนด์",
    "sp": "soccer_spl",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 1.0,
-   "team": "Hibernian",
-   "giver": false,
+   "k": "hp",
+   "side": "home",
+   "h": -1.0,
+   "team": "Hearts",
+   "giver": true,
    "lt": "1",
    "pct": 50
   },
@@ -3066,7 +3068,7 @@
    "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "006f403d9c9e9fa3b26adeff75ad3051",
@@ -3127,9 +3129,9 @@
    "sp": "soccer_epl",
    "res": null,
    "k": "ou",
-   "s": "under",
-   "x": 3.0,
-   "lt": "3",
+   "s": "over",
+   "x": 2.75,
+   "lt": "2.5/3",
    "pct": 51
   },
   {
@@ -3147,7 +3149,7 @@
    "team": "Chelsea",
    "giver": true,
    "lt": "0.5/1",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "5b77e0ab68cd14c04418de52484a4195",
@@ -3179,7 +3181,7 @@
    "team": "Arezzo",
    "giver": true,
    "lt": "0/0.5",
-   "pct": 51
+   "pct": 53
   },
   {
    "id": "da0fa9622f3aa2d6a16348bef7819c92",
@@ -3211,7 +3213,7 @@
    "team": "Ascoli",
    "giver": false,
    "lt": "0.5",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "0d2f647dc5341d3308dfff76d331634f",
@@ -3226,7 +3228,7 @@
    "s": "over",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "0d2f647dc5341d3308dfff76d331634f",
@@ -3243,7 +3245,7 @@
    "team": "Benevento",
    "giver": true,
    "lt": "0/0.5",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "ed51126bb981ccdc5f5eb1ce0a811f95",
@@ -3467,7 +3469,7 @@
    "team": "Royal Antwerp",
    "giver": false,
    "lt": "1",
-   "pct": 54
+   "pct": 53
   },
   {
    "id": "2ee851b5ebd78b657ea5a33c4b05dfdc",
@@ -3479,9 +3481,9 @@
    "sp": "soccer_belgium_first_div",
    "res": null,
    "k": "ou",
-   "s": "under",
-   "x": 2.75,
-   "lt": "2.5/3",
+   "s": "over",
+   "x": 2.5,
+   "lt": "2.5",
    "pct": 52
   },
   {
@@ -3499,7 +3501,7 @@
    "team": "KV Mechelen",
    "giver": false,
    "lt": "0/0.5",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "d82b64ce7620886067e5225b534eaf21",
@@ -5911,10 +5913,7 @@
  },
  "summary_sent": null,
  "diag": {
-  "unmatched": [],
-  "espn": "60/60",
-  "espn_events": 69,
-  "t": 1798334523,
+  "t": 1798348887,
   "mode": "full",
   "event": "workflow_dispatch"
  }
