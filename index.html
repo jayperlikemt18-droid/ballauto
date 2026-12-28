@@ -152,7 +152,8 @@ textarea { width: 100%; min-height: 200px; background: var(--tile); color: var(-
   }
   function big(m) { return m.rk != null && m.rk < 99 ? 0 : 1; }
   function key(m) { return String(m.id || (m.ts + m.h.n)); }
-  function pkOf(m) { var s = SEL[key(m)], auto = best(m); if (s === 0) return null; if (s === 1) return auto || manual(m); return auto; }
+  function started(m) { return !!m.ts && m.ts * 1000 <= Date.now() + 5 * 60e3; } /* เตะไปแล้ว (หรืออีกไม่ถึง 5 นาที) ไม่เอาเข้าข้อความ */
+  function pkOf(m) { if (started(m)) return null; var s = SEL[key(m)], auto = best(m); if (s === 0) return null; if (s === 1) return auto || manual(m); return auto; }
   function loadSel() { try { var o = JSON.parse(localStorage.getItem(SK) || "{}"); SEL = o.date === D.date ? (o.sel || {}) : {}; } catch (e) { SEL = {}; } }
   function saveSel() { try { localStorage.setItem(SK, JSON.stringify({ date: D.date, sel: SEL })); } catch (e) {} }
 
@@ -173,7 +174,7 @@ textarea { width: 100%; min-height: 200px; background: var(--tile); color: var(-
     }).join("");
   }
   function draw() {
-    var ms = D.matches.filter(function (m) { return (!F.lg || m.lg === F.lg) && (!F.only || best(m) || SEL[key(m)] === 1); });
+    var ms = D.matches.filter(function (m) { return (!F.lg || m.lg === F.lg) && (!F.only || (!started(m) && (best(m) || SEL[key(m)] === 1))); });
     if (F.only) ms = ms.slice().sort(function (a, b) { return (big(a) - big(b)) || (((best(b) || manual(b) || { pct: 0 }).pct) - ((best(a) || manual(a) || { pct: 0 }).pct)); }).slice(0, 7);
     D.matches.forEach(function (m) { m.pk = pkOf(m); });
     if (stale()) ms = [];
