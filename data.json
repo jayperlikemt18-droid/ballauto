@@ -1,59 +1,8 @@
 {
- "ts": 1798435304,
- "updated": "จันทร์ 28/12 12:21 น.",
+ "ts": 1798457677,
+ "updated": "จันทร์ 28/12 18:34 น.",
  "date": "28/12/69",
  "matches": [
-  {
-   "v": 5,
-   "sp": "soccer_australia_aleague",
-   "id": "0cf89bc44a5e92c98b186ef3bac0ef10",
-   "t": "15:00",
-   "d": "จันทร์",
-   "ts": 1798444800,
-   "flag": "⚽",
-   "lg": "A-League",
-   "rk": 99,
-   "h": {
-    "n": "Sydney FC",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/utgq8z1546110747.png/small"
-   },
-   "a": {
-    "n": "Macarthur FC",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/9gr66g1579348350.png/small"
-   },
-   "hc": "Sydney FC ต่อ 1",
-   "ou": {
-    "lab": "สูง 2.5/3",
-    "line": "2.5/3",
-    "pct": 52,
-    "weak": true,
-    "s": "over",
-    "x": 2.75
-   },
-   "hp": null,
-   "pr": {
-    "h": 50,
-    "d": 26,
-    "a": 24
-   },
-   "lean": {
-    "lab": "Macarthur FC +0.5/1",
-    "pct": 53,
-    "side": "away",
-    "h": 0.75,
-    "team": "Macarthur FC",
-    "line": "0.5/1",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "1"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
   {
    "v": 5,
    "sp": "soccer_portugal_primeira_liga",
@@ -76,20 +25,20 @@
    "ou": {
     "lab": "สูง 2.5",
     "line": "2.5",
-    "pct": 51,
+    "pct": 52,
     "weak": true,
     "s": "over",
     "x": 2.5
    },
    "hp": null,
    "pr": {
-    "h": 20,
-    "d": 25,
-    "a": 55
+    "h": 19,
+    "d": 24,
+    "a": 57
    },
    "lean": {
     "lab": "Braga -0.5/1",
-    "pct": 51,
+    "pct": 54,
     "side": "away",
     "h": -0.75,
     "team": "Braga",
@@ -123,7 +72,7 @@
     "n": "Arouca",
     "l": "https://r2.thesportsdb.com/images/media/team/badge/vgbzjq1628853833.png/small"
    },
-   "hc": "Gil Vicente ต่อ 0/0.5",
+   "hc": "Gil Vicente ต่อ 0.5",
    "ou": {
     "lab": "สูง 2/2.5",
     "line": "2/2.5",
@@ -134,9 +83,9 @@
    },
    "hp": null,
    "pr": {
-    "h": 45,
+    "h": 46,
     "d": 29,
-    "a": 26
+    "a": 25
    },
    "lean": {
     "lab": "Gil Vicente -0/0.5",
@@ -149,7 +98,7 @@
    },
    "elo": null,
    "hcs": [
-    "0/0.5"
+    "0.5"
    ],
    "ous": [
     "2.25"
@@ -213,7 +162,8 @@
    ],
    "ous": [
     "3.5"
-   ]
+   ],
+   "lock": true
   }
  ],
  "history": [
@@ -2781,12 +2731,14 @@
    "an": "Macarthur FC",
    "lg": "A-League",
    "sp": "soccer_australia_aleague",
-   "res": null,
+   "res": -1.0,
    "k": "ou",
    "s": "over",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 52
+   "pct": 52,
+   "gh": 1,
+   "ga": 1
   },
   {
    "id": "0cf89bc44a5e92c98b186ef3bac0ef10",
@@ -2796,14 +2748,16 @@
    "an": "Macarthur FC",
    "lg": "A-League",
    "sp": "soccer_australia_aleague",
-   "res": null,
+   "res": 1.0,
    "k": "up",
    "side": "away",
    "h": 0.75,
    "team": "Macarthur FC",
    "giver": false,
    "lt": "0.5/1",
-   "pct": 53
+   "pct": 53,
+   "gh": 1,
+   "ga": 1
   },
   {
    "id": "85f79b3f855635cf843b25a46139b0d8",
@@ -2818,7 +2772,7 @@
    "s": "over",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "85f79b3f855635cf843b25a46139b0d8",
@@ -2835,7 +2789,7 @@
    "team": "Braga",
    "giver": true,
    "lt": "0.5/1",
-   "pct": 51
+   "pct": 54
   },
   {
    "id": "c8d41176481689263151f32863984f04",
@@ -2903,10 +2857,6 @@
   }
  ],
  "snap": {
-  "32a32463c9642d094b2b9904ac953a75": {
-   "ts": 1798371000,
-   "ou": 52
-  },
   "ad4f1f78f5241039e680fcc2104ac48d": {
    "ts": 1798372800,
    "ou": 52
@@ -4839,8 +4789,8 @@
  "sums": [
   {
    "date": "28/12/69",
-   "text": "⚽️สรุปผลบอลวันที่ 28/12/69⚽️\n\n⚡ สเต็ป 3\n⏰15.00 แมคอาเธอร์ +0.5/1⏳\n⏰01.45 จิล บิเซนเต้ -0/0.5⏳\n⏰03.45 ปอร์โต้ -2.5⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 จิล บิเซนเต้ -0/0.5⏳\n🥈 ปอร์โต้ -2.5⏳\n🥉 แมคอาเธอร์ +0.5/1⏳",
-   "pending": 6
+   "text": "⚽️สรุปผลบอลวันที่ 28/12/69⚽️\n\n⚡ สเต็ป 3\n⏰15.00 แมคอาเธอร์ +0.5/1✅\n⏰01.45 จิล บิเซนเต้ -0/0.5⏳\n⏰03.45 ปอร์โต้ -2.5⏳\n————————————\n⭐ ตัวเน้นสุด\n🥇 จิล บิเซนเต้ -0/0.5⏳\n🥈 ปอร์โต้ -2.5⏳\n🥉 แมคอาเธอร์ +0.5/1✅",
+   "pending": 4
   },
   {
    "date": "27/12/69",
@@ -4880,7 +4830,10 @@
  },
  "summary_sent": null,
  "diag": {
-  "t": 1798435304,
+  "unmatched": [],
+  "espn": "2/2",
+  "espn_events": 2,
+  "t": 1798457677,
   "mode": "full",
   "event": "workflow_dispatch"
  }
