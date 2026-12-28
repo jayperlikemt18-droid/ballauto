@@ -223,12 +223,13 @@ textarea { width: 100%; min-height: 200px; background: var(--tile); color: var(-
     try { var o = loadSent(); o[OUT.date] = OUT; var ks = Object.keys(o).sort(function (a, b) { return dnum(a) - dnum(b); }); while (ks.length > 7) delete o[ks.shift()]; localStorage.setItem(SS, JSON.stringify(o)); } catch (e) {}
   }
   function sumFrom(o, hist) {
-    var R = {}, E = {}; (hist || []).forEach(function (e) { R[e.id + "|" + e.k] = e.res; E[e.id + "|" + e.k] = e; });
+    var R = {}, E = {}, EA = {}; (hist || []).forEach(function (e) { R[e.id + "|" + e.k] = e.res; E[e.id + "|" + e.k] = e; if (e.gh != null && e.ga != null && !EA[e.id]) EA[e.id] = e; });
     var pend = 0;
     function sg(v) { return v > 0 ? 1 : v < 0 ? -1 : 0; }
     function hv(x) { return (Math.abs(x) * 4) % 2 === 0 ? [x] : [x - 0.25, x + 0.25]; }
     function avg(a) { return a.reduce(function (p, q) { return p + q; }, 0) / a.length; }
     function mk(l) { var r = R[l.id + "|" + l.k], e = E[l.id + "|" + l.k], p = l.p;
+      if (p && (!e || e.gh == null)) e = EA[l.id] || e;
       /* ตัดสินจากราคาที่แจกจริง ไม่ใช่ราคาที่บันทึกตอนเห็นคู่ครั้งแรก */
       if (p && e && e.gh != null && e.ga != null) {
         if (p.s) r = avg(hv(p.x).map(function (q) { return sg(e.gh + e.ga - q) * (p.s === "over" ? 1 : -1); }));

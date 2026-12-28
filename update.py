@@ -835,11 +835,17 @@ def summary_message(sent, history):
     """สรุปผลของข้อความที่แจกไป หน้าตาเหมือนเดิม แต่ใส่ ✅❌➗ ต่อท้ายแต่ละคู่ (⏳ = ยังไม่มีผล)"""
     res = {(e["id"], e.get("k")): e.get("res") for e in history}
     ent = {(e["id"], e.get("k")): e for e in history}
+    anyent = {}  # คู่เดียวกันที่มีสกอร์แล้ว (เผื่อชนิดที่แจกไม่มีในประวัติ เช่น ฝั่งเปลี่ยนหลังเห็นครั้งแรก)
+    for e in history:
+        if e.get("gh") is not None and e.get("ga") is not None:
+            anyent.setdefault(e["id"], e)
     pend = [0]
 
     def mk(l):
         r = res.get((l["id"], l["k"]))
         p, e = l.get("p"), ent.get((l["id"], l["k"]))
+        if p and (not e or e.get("gh") is None):
+            e = anyent.get(l["id"]) or e
         # ตัดสินจากราคาที่แจกจริง (ไม่ใช่ราคาที่บันทึกตอนเห็นคู่ครั้งแรก ซึ่งอาจต่างกันเมื่อราคาขยับ)
         if p and e and e.get("gh") is not None and e.get("ga") is not None:
             if "s" in p:
