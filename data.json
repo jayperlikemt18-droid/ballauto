@@ -1,6 +1,6 @@
 {
- "ts": 1798593725,
- "updated": "พุธ 30/12 08:22 น.",
+ "ts": 1798608094,
+ "updated": "พุธ 30/12 12:21 น.",
  "date": "30/12/69",
  "matches": [
   {
@@ -32,13 +32,13 @@
    },
    "hp": null,
    "pr": {
-    "h": 51,
+    "h": 50,
     "d": 25,
-    "a": 24
+    "a": 25
    },
    "lean": {
     "lab": "Brisbane Roar -0.5",
-    "pct": 52,
+    "pct": 51,
     "side": "home",
     "h": -0.5,
     "team": "Brisbane Roar",
@@ -76,12 +76,21 @@
    "ou": {
     "lab": "สูง 2.5",
     "line": "2.5",
-    "pct": 53,
+    "pct": 51,
     "weak": true,
     "s": "over",
     "x": 2.5
    },
-   "hp": null,
+   "hp": {
+    "lab": "Arsenal -1",
+    "pct": 63,
+    "cp": 51,
+    "team": "Arsenal",
+    "giver": true,
+    "lt": "1",
+    "side": "away",
+    "h": -1.0
+   },
    "pr": {
     "h": 15,
     "d": 22,
@@ -89,7 +98,7 @@
    },
    "lean": {
     "lab": "Arsenal -1",
-    "pct": 52,
+    "pct": 51,
     "side": "away",
     "h": -1.0,
     "team": "Arsenal",
@@ -101,9 +110,67 @@
     "1"
    ],
    "ous": [
-    "2.75"
+    "2.5"
+   ]
+  },
+  {
+   "v": 5,
+   "sp": "soccer_epl",
+   "id": "f75d58e41afc77de7f5e1fbf892a579d",
+   "t": "02:30",
+   "d": "พุธ",
+   "ts": 1798659000,
+   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "lg": "พรีเมียร์ลีก อังกฤษ",
+   "rk": 0,
+   "h": {
+    "n": "Manchester United",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png/small"
+   },
+   "a": {
+    "n": "Sunderland",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png/small"
+   },
+   "hc": "Manchester United ต่อ 1",
+   "ou": {
+    "lab": "สูง 2.5/3",
+    "line": "2.5/3",
+    "pct": 52,
+    "weak": true,
+    "s": "over",
+    "x": 2.75
+   },
+   "hp": {
+    "lab": "Manchester United -0.5",
+    "pct": 60,
+    "cp": 60,
+    "team": "Manchester United",
+    "giver": true,
+    "lt": "0.5",
+    "side": "home",
+    "h": -0.5
+   },
+   "pr": {
+    "h": 60,
+    "d": 22,
+    "a": 18
+   },
+   "lean": {
+    "lab": "Sunderland +1",
+    "pct": 52,
+    "side": "away",
+    "h": 1.0,
+    "team": "Sunderland",
+    "line": "1",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "1"
    ],
-   "nopick": true
+   "ous": [
+    "2.75"
+   ]
   },
   {
    "v": 5,
@@ -125,18 +192,18 @@
    },
    "hc": "Bournemouth ต่อ 0.5",
    "ou": {
-    "lab": "สูง 2.5/3",
+    "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
     "pct": 51,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 2.75
    },
    "hp": null,
    "pr": {
     "h": 25,
     "d": 26,
-    "a": 49
+    "a": 48
    },
    "lean": {
     "lab": "Crystal Palace +0.5",
@@ -210,57 +277,6 @@
   {
    "v": 5,
    "sp": "soccer_epl",
-   "id": "f75d58e41afc77de7f5e1fbf892a579d",
-   "t": "02:30",
-   "d": "พุธ",
-   "ts": 1798659000,
-   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "rk": 0,
-   "h": {
-    "n": "Manchester United",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png/small"
-   },
-   "a": {
-    "n": "Sunderland",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png/small"
-   },
-   "hc": "Manchester United ต่อ 1",
-   "ou": {
-    "lab": "สูง 2.5/3",
-    "line": "2.5/3",
-    "pct": 51,
-    "weak": true,
-    "s": "over",
-    "x": 2.75
-   },
-   "hp": null,
-   "pr": {
-    "h": 60,
-    "d": 22,
-    "a": 18
-   },
-   "lean": {
-    "lab": "Sunderland +1",
-    "pct": 52,
-    "side": "away",
-    "h": 1.0,
-    "team": "Sunderland",
-    "line": "1",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "1"
-   ],
-   "ous": [
-    "2.75"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_epl",
    "id": "7173e037440dfe4d2677523af25d7a9c",
    "t": "02:30",
    "d": "พุธ",
@@ -280,20 +296,20 @@
    "ou": {
     "lab": "สูง 2.5",
     "line": "2.5",
-    "pct": 53,
+    "pct": 52,
     "weak": true,
     "s": "over",
     "x": 2.5
    },
    "hp": null,
    "pr": {
-    "h": 46,
+    "h": 45,
     "d": 27,
     "a": 28
    },
    "lean": {
     "lab": "Newcastle United -0/0.5",
-    "pct": 53,
+    "pct": 52,
     "side": "home",
     "h": -0.25,
     "team": "Newcastle United",
@@ -308,6 +324,124 @@
     "2.5"
    ],
    "nopick": true
+  },
+  {
+   "v": 5,
+   "sp": "soccer_spl",
+   "id": "1ab7c73655a4bd8084c599fdfed40988",
+   "t": "02:45",
+   "d": "พุธ",
+   "ts": 1798659900,
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "lg": "พรีเมียร์ชิพ สกอตแลนด์",
+   "rk": 13,
+   "h": {
+    "n": "Rangers",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/zgrbl21788969413.png/small"
+   },
+   "a": {
+    "n": "Dundee FC",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/tlei9x1750743461.png/small"
+   },
+   "hc": "Rangers ต่อ 2.5",
+   "ou": {
+    "lab": "สูง 3.5",
+    "line": "3.5",
+    "pct": 51,
+    "weak": true,
+    "s": "over",
+    "x": 3.5
+   },
+   "hp": {
+    "lab": "Rangers -2/2.5",
+    "pct": 83,
+    "cp": 52,
+    "team": "Rangers",
+    "giver": true,
+    "lt": "2/2.5",
+    "side": "home",
+    "h": -2.25
+   },
+   "pr": {
+    "h": 83,
+    "d": 12,
+    "a": 5
+   },
+   "lean": {
+    "lab": "Rangers -2/2.5",
+    "pct": 52,
+    "side": "home",
+    "h": -2.25,
+    "team": "Rangers",
+    "line": "2/2.5",
+    "giver": true
+   },
+   "elo": null,
+   "hcs": [
+    "2.5"
+   ],
+   "ous": [
+    "3.5"
+   ]
+  },
+  {
+   "v": 5,
+   "sp": "soccer_spl",
+   "id": "17aa0a8fc30c9f26db7f7b3036ad89e1",
+   "t": "02:45",
+   "d": "พุธ",
+   "ts": 1798659900,
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "lg": "พรีเมียร์ชิพ สกอตแลนด์",
+   "rk": 13,
+   "h": {
+    "n": "Dundee United",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/orfh821655722356.png/small"
+   },
+   "a": {
+    "n": "Celtic",
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/3uv1641758780002.png/small"
+   },
+   "hc": "Celtic ต่อ 1",
+   "ou": {
+    "lab": "ต่ำ 3.5",
+    "line": "3.5",
+    "pct": 51,
+    "weak": true,
+    "s": "under",
+    "x": 3.5
+   },
+   "hp": {
+    "lab": "Celtic -1",
+    "pct": 61,
+    "cp": 53,
+    "team": "Celtic",
+    "giver": true,
+    "lt": "1",
+    "side": "away",
+    "h": -1.0
+   },
+   "pr": {
+    "h": 18,
+    "d": 21,
+    "a": 61
+   },
+   "lean": {
+    "lab": "Dundee United +1/1.5",
+    "pct": 53,
+    "side": "home",
+    "h": 1.25,
+    "team": "Dundee United",
+    "line": "1/1.5",
+    "giver": false
+   },
+   "elo": null,
+   "hcs": [
+    "1"
+   ],
+   "ous": [
+    "3.5"
+   ]
   },
   {
    "v": 5,
@@ -329,11 +463,11 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "สูง 2.5/3",
+    "lab": "ต่ำ 2.5/3",
     "line": "2.5/3",
-    "pct": 52,
+    "pct": 50,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 2.75
    },
    "hp": null,
@@ -363,108 +497,6 @@
   {
    "v": 5,
    "sp": "soccer_spl",
-   "id": "17aa0a8fc30c9f26db7f7b3036ad89e1",
-   "t": "02:45",
-   "d": "พุธ",
-   "ts": 1798659900,
-   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
-   "lg": "พรีเมียร์ชิพ สกอตแลนด์",
-   "rk": 13,
-   "h": {
-    "n": "Dundee United",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/orfh821655722356.png/small"
-   },
-   "a": {
-    "n": "Celtic",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/3uv1641758780002.png/small"
-   },
-   "hc": "Celtic ต่อ 1",
-   "ou": {
-    "lab": "ต่ำ 3.5",
-    "line": "3.5",
-    "pct": 51,
-    "weak": true,
-    "s": "under",
-    "x": 3.5
-   },
-   "hp": null,
-   "pr": {
-    "h": 18,
-    "d": 21,
-    "a": 61
-   },
-   "lean": {
-    "lab": "Dundee United +1/1.5",
-    "pct": 53,
-    "side": "home",
-    "h": 1.25,
-    "team": "Dundee United",
-    "line": "1/1.5",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "1"
-   ],
-   "ous": [
-    "3.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_spl",
-   "id": "1ab7c73655a4bd8084c599fdfed40988",
-   "t": "02:45",
-   "d": "พุธ",
-   "ts": 1798659900,
-   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
-   "lg": "พรีเมียร์ชิพ สกอตแลนด์",
-   "rk": 13,
-   "h": {
-    "n": "Rangers",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/zgrbl21788969413.png/small"
-   },
-   "a": {
-    "n": "Dundee FC",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/tlei9x1750743461.png/small"
-   },
-   "hc": "Rangers ต่อ 2.5",
-   "ou": {
-    "lab": "สูง 3.5",
-    "line": "3.5",
-    "pct": 52,
-    "weak": true,
-    "s": "over",
-    "x": 3.5
-   },
-   "hp": null,
-   "pr": {
-    "h": 83,
-    "d": 12,
-    "a": 6
-   },
-   "lean": {
-    "lab": "Rangers -2/2.5",
-    "pct": 52,
-    "side": "home",
-    "h": -2.25,
-    "team": "Rangers",
-    "line": "2/2.5",
-    "giver": true
-   },
-   "elo": null,
-   "hcs": [
-    "2.5"
-   ],
-   "ous": [
-    "3.5"
-   ],
-   "nopick": true
-  },
-  {
-   "v": 5,
-   "sp": "soccer_spl",
    "id": "e7ff75466d68b3ed4cf5991364aaf453",
    "t": "02:45",
    "d": "พุธ",
@@ -484,7 +516,7 @@
    "ou": {
     "lab": "สูง 2.5/3",
     "line": "2.5/3",
-    "pct": 52,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 2.75
@@ -533,18 +565,18 @@
    },
    "hc": "Hearts ต่อ 1",
    "ou": {
-    "lab": "ต่ำ 3/3.5",
-    "line": "3/3.5",
+    "lab": "สูง 3",
+    "line": "3",
     "pct": 53,
     "weak": true,
-    "s": "under",
-    "x": 3.25
+    "s": "over",
+    "x": 3.0
    },
    "hp": null,
    "pr": {
-    "h": 19,
-    "d": 22,
-    "a": 59
+    "h": 20,
+    "d": 23,
+    "a": 57
    },
    "lean": {
     "lab": "St Johnstone +1",
@@ -593,13 +625,13 @@
    },
    "hp": null,
    "pr": {
-    "h": 54,
-    "d": 24,
-    "a": 22
+    "h": 52,
+    "d": 25,
+    "a": 23
    },
    "lean": {
     "lab": "St Mirren +0.5/1",
-    "pct": 51,
+    "pct": 52,
     "side": "away",
     "h": 0.75,
     "team": "St Mirren",
@@ -637,20 +669,20 @@
    "ou": {
     "lab": "สูง 3/3.5",
     "line": "3/3.5",
-    "pct": 51,
+    "pct": 50,
     "weak": true,
     "s": "over",
     "x": 3.25
    },
    "hp": null,
    "pr": {
-    "h": 38,
+    "h": 39,
     "d": 25,
-    "a": 37
+    "a": 36
    },
    "lean": {
     "lab": "Aston Villa 0",
-    "pct": 50,
+    "pct": 51,
     "side": "home",
     "h": 0.0,
     "team": "Aston Villa",
@@ -684,24 +716,24 @@
     "n": "Chelsea",
     "l": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png/small"
    },
-   "hc": "Chelsea ต่อ 1",
+   "hc": "Chelsea ต่อ 0.5/1",
    "ou": {
-    "lab": "ต่ำ 3",
-    "line": "3",
-    "pct": 53,
+    "lab": "สูง 2.5/3",
+    "line": "2.5/3",
+    "pct": 50,
     "weak": true,
-    "s": "under",
-    "x": 3.0
+    "s": "over",
+    "x": 2.75
    },
    "hp": null,
    "pr": {
     "h": 20,
-    "d": 22,
-    "a": 58
+    "d": 23,
+    "a": 57
    },
    "lean": {
     "lab": "Chelsea -0.5/1",
-    "pct": 53,
+    "pct": 51,
     "side": "away",
     "h": -0.75,
     "team": "Chelsea",
@@ -710,10 +742,10 @@
    },
    "elo": null,
    "hcs": [
-    "1"
+    "0.5/1"
    ],
    "ous": [
-    "3"
+    "2.75"
    ],
    "nopick": true
   },
@@ -2960,7 +2992,7 @@
    "team": "Brisbane Roar",
    "giver": true,
    "lt": "0.5",
-   "pct": 52
+   "pct": 51
   },
   {
    "id": "dd26c58d8d16d61459d2f466db206ed5",
@@ -2975,7 +3007,7 @@
    "s": "over",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 53
+   "pct": 51
   },
   {
    "id": "dd26c58d8d16d61459d2f466db206ed5",
@@ -2992,7 +3024,39 @@
    "team": "Arsenal",
    "giver": true,
    "lt": "1",
+   "pct": 63
+  },
+  {
+   "id": "f75d58e41afc77de7f5e1fbf892a579d",
+   "ts": 1798659000,
+   "d": "31/12",
+   "hn": "Manchester United",
+   "an": "Sunderland",
+   "lg": "พรีเมียร์ลีก อังกฤษ",
+   "sp": "soccer_epl",
+   "res": null,
+   "k": "ou",
+   "s": "over",
+   "x": 2.75,
+   "lt": "2.5/3",
    "pct": 52
+  },
+  {
+   "id": "f75d58e41afc77de7f5e1fbf892a579d",
+   "ts": 1798659000,
+   "d": "31/12",
+   "hn": "Manchester United",
+   "an": "Sunderland",
+   "lg": "พรีเมียร์ลีก อังกฤษ",
+   "sp": "soccer_epl",
+   "res": null,
+   "k": "hp",
+   "side": "home",
+   "h": -0.5,
+   "team": "Manchester United",
+   "giver": true,
+   "lt": "0.5",
+   "pct": 60
   },
   {
    "id": "614e16c3fea8e90c03ccb61f5f66eea7",
@@ -3004,7 +3068,7 @@
    "sp": "soccer_epl",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 2.75,
    "lt": "2.5/3",
    "pct": 51
@@ -3059,38 +3123,6 @@
    "pct": 50
   },
   {
-   "id": "f75d58e41afc77de7f5e1fbf892a579d",
-   "ts": 1798659000,
-   "d": "31/12",
-   "hn": "Manchester United",
-   "an": "Sunderland",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "sp": "soccer_epl",
-   "res": null,
-   "k": "ou",
-   "s": "over",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 51
-  },
-  {
-   "id": "f75d58e41afc77de7f5e1fbf892a579d",
-   "ts": 1798659000,
-   "d": "31/12",
-   "hn": "Manchester United",
-   "an": "Sunderland",
-   "lg": "พรีเมียร์ลีก อังกฤษ",
-   "sp": "soccer_epl",
-   "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 1.0,
-   "team": "Sunderland",
-   "giver": false,
-   "lt": "1",
-   "pct": 52
-  },
-  {
    "id": "7173e037440dfe4d2677523af25d7a9c",
    "ts": 1798659000,
    "d": "31/12",
@@ -3103,7 +3135,7 @@
    "s": "over",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 53
+   "pct": 52
   },
   {
    "id": "7173e037440dfe4d2677523af25d7a9c",
@@ -3120,39 +3152,39 @@
    "team": "Newcastle United",
    "giver": true,
    "lt": "0/0.5",
-   "pct": 53
+   "pct": 52
   },
   {
-   "id": "d7690d3de319809afb38e627cffedcf4",
+   "id": "1ab7c73655a4bd8084c599fdfed40988",
    "ts": 1798659900,
    "d": "31/12",
-   "hn": "Aberdeen",
-   "an": "Motherwell",
+   "hn": "Rangers",
+   "an": "Dundee FC",
    "lg": "พรีเมียร์ชิพ สกอตแลนด์",
    "sp": "soccer_spl",
    "res": null,
    "k": "ou",
    "s": "over",
-   "x": 2.75,
-   "lt": "2.5/3",
-   "pct": 52
+   "x": 3.5,
+   "lt": "3.5",
+   "pct": 51
   },
   {
-   "id": "d7690d3de319809afb38e627cffedcf4",
+   "id": "1ab7c73655a4bd8084c599fdfed40988",
    "ts": 1798659900,
    "d": "31/12",
-   "hn": "Aberdeen",
-   "an": "Motherwell",
+   "hn": "Rangers",
+   "an": "Dundee FC",
    "lg": "พรีเมียร์ชิพ สกอตแลนด์",
    "sp": "soccer_spl",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 0.25,
-   "team": "Motherwell",
-   "giver": false,
-   "lt": "0/0.5",
-   "pct": 50
+   "k": "hp",
+   "side": "home",
+   "h": -2.25,
+   "team": "Rangers",
+   "giver": true,
+   "lt": "2/2.5",
+   "pct": 83
   },
   {
    "id": "17aa0a8fc30c9f26db7f7b3036ad89e1",
@@ -3178,45 +3210,45 @@
    "lg": "พรีเมียร์ชิพ สกอตแลนด์",
    "sp": "soccer_spl",
    "res": null,
-   "k": "up",
-   "side": "home",
-   "h": 1.25,
-   "team": "Dundee United",
-   "giver": false,
-   "lt": "1/1.5",
-   "pct": 53
+   "k": "hp",
+   "side": "away",
+   "h": -1.0,
+   "team": "Celtic",
+   "giver": true,
+   "lt": "1",
+   "pct": 61
   },
   {
-   "id": "1ab7c73655a4bd8084c599fdfed40988",
+   "id": "d7690d3de319809afb38e627cffedcf4",
    "ts": 1798659900,
    "d": "31/12",
-   "hn": "Rangers",
-   "an": "Dundee FC",
+   "hn": "Aberdeen",
+   "an": "Motherwell",
    "lg": "พรีเมียร์ชิพ สกอตแลนด์",
    "sp": "soccer_spl",
    "res": null,
    "k": "ou",
-   "s": "over",
-   "x": 3.5,
-   "lt": "3.5",
-   "pct": 52
+   "s": "under",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 50
   },
   {
-   "id": "1ab7c73655a4bd8084c599fdfed40988",
+   "id": "d7690d3de319809afb38e627cffedcf4",
    "ts": 1798659900,
    "d": "31/12",
-   "hn": "Rangers",
-   "an": "Dundee FC",
+   "hn": "Aberdeen",
+   "an": "Motherwell",
    "lg": "พรีเมียร์ชิพ สกอตแลนด์",
    "sp": "soccer_spl",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -2.25,
-   "team": "Rangers",
-   "giver": true,
-   "lt": "2/2.5",
-   "pct": 52
+   "k": "up",
+   "side": "away",
+   "h": 0.25,
+   "team": "Motherwell",
+   "giver": false,
+   "lt": "0/0.5",
+   "pct": 50
   },
   {
    "id": "e7ff75466d68b3ed4cf5991364aaf453",
@@ -3231,7 +3263,7 @@
    "s": "over",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "e7ff75466d68b3ed4cf5991364aaf453",
@@ -3260,9 +3292,9 @@
    "sp": "soccer_spl",
    "res": null,
    "k": "ou",
-   "s": "under",
-   "x": 3.25,
-   "lt": "3/3.5",
+   "s": "over",
+   "x": 3.0,
+   "lt": "3",
    "pct": 53
   },
   {
@@ -3312,7 +3344,7 @@
    "team": "St Mirren",
    "giver": false,
    "lt": "0.5/1",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "3a22512dccf13c475e6592e80fc898e3",
@@ -3327,7 +3359,7 @@
    "s": "over",
    "x": 3.25,
    "lt": "3/3.5",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "3a22512dccf13c475e6592e80fc898e3",
@@ -3344,7 +3376,7 @@
    "team": "Aston Villa",
    "giver": false,
    "lt": "0",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "9c2249676e25040a6e28e430b8067ed3",
@@ -3356,10 +3388,10 @@
    "sp": "soccer_epl",
    "res": null,
    "k": "ou",
-   "s": "under",
-   "x": 3.0,
-   "lt": "3",
-   "pct": 53
+   "s": "over",
+   "x": 2.75,
+   "lt": "2.5/3",
+   "pct": 50
   },
   {
    "id": "9c2249676e25040a6e28e430b8067ed3",
@@ -3376,7 +3408,7 @@
    "team": "Chelsea",
    "giver": true,
    "lt": "0.5/1",
-   "pct": 53
+   "pct": 51
   },
   {
    "id": "9d9180226dc7290c9f2031a598678ed0",
@@ -3543,7 +3575,8 @@
   },
   "dd26c58d8d16d61459d2f466db206ed5": {
    "ts": 1798659000,
-   "ou": 53
+   "ou": 53,
+   "hp": 63
   },
   "614e16c3fea8e90c03ccb61f5f66eea7": {
    "ts": 1798659000,
@@ -3555,7 +3588,8 @@
   },
   "f75d58e41afc77de7f5e1fbf892a579d": {
    "ts": 1798659000,
-   "ou": 51
+   "ou": 51,
+   "hp": 60
   },
   "7173e037440dfe4d2677523af25d7a9c": {
    "ts": 1798659000,
@@ -3567,11 +3601,13 @@
   },
   "17aa0a8fc30c9f26db7f7b3036ad89e1": {
    "ts": 1798659900,
-   "ou": 51
+   "ou": 51,
+   "hp": 61
   },
   "1ab7c73655a4bd8084c599fdfed40988": {
    "ts": 1798659900,
-   "ou": 52
+   "ou": 52,
+   "hp": 83
   },
   "e7ff75466d68b3ed4cf5991364aaf453": {
    "ts": 1798659900,
@@ -5698,10 +5734,7 @@
  },
  "summary_sent": null,
  "diag": {
-  "unmatched": [],
-  "espn": "60/60",
-  "espn_events": 47,
-  "t": 1798593725,
+  "t": 1798608094,
   "mode": "full",
   "event": "workflow_dispatch"
  }
