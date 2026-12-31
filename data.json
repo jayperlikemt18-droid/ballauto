@@ -1,6 +1,6 @@
 {
- "ts": 1798680110,
- "updated": "พฤหัสบดี 31/12 08:21 น.",
+ "ts": 1798694489,
+ "updated": "พฤหัสบดี 31/12 12:21 น.",
  "date": "31/12/69",
  "matches": [
   {
@@ -23,27 +23,27 @@
    },
    "hc": "Melbourne City ต่อ 1",
    "ou": {
-    "lab": "ต่ำ 3",
+    "lab": "สูง 3",
     "line": "3",
     "pct": 50,
     "weak": true,
-    "s": "under",
+    "s": "over",
     "x": 3.0
    },
    "hp": null,
    "pr": {
-    "h": 20,
-    "d": 23,
-    "a": 56
+    "h": 19,
+    "d": 24,
+    "a": 57
    },
    "lean": {
-    "lab": "Melbourne City -0.5/1",
-    "pct": 52,
-    "side": "away",
-    "h": -0.75,
-    "team": "Melbourne City",
-    "line": "0.5/1",
-    "giver": true
+    "lab": "Central Coast Mariners +1",
+    "pct": 53,
+    "side": "home",
+    "h": 1.0,
+    "team": "Central Coast Mariners",
+    "line": "1",
+    "giver": false
    },
    "elo": null,
    "hcs": [
@@ -74,12 +74,12 @@
    },
    "hc": "Al-Ettifaq ต่อ 0.5",
    "ou": {
-    "lab": "สูง 2.5/3",
-    "line": "2.5/3",
+    "lab": "ต่ำ 3",
+    "line": "3",
     "pct": 52,
     "weak": true,
-    "s": "over",
-    "x": 2.75
+    "s": "under",
+    "x": 3.0
    },
    "hp": null,
    "pr": {
@@ -123,11 +123,11 @@
     "n": "Al-Hazem",
     "l": "https://r2.thesportsdb.com/images/media/team/badge/3uy27p1635871755.png/small"
    },
-   "hc": "Al-Kholood ต่อ 0/0.5",
+   "hc": "Al-Kholood ต่อ 0.5",
    "ou": {
     "lab": "สูง 2.5/3",
     "line": "2.5/3",
-    "pct": 52,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 2.75
@@ -139,17 +139,17 @@
     "a": 28
    },
    "lean": {
-    "lab": "Al-Kholood -0/0.5",
+    "lab": "Al-Hazem +0.5",
     "pct": 53,
-    "side": "home",
-    "h": -0.25,
-    "team": "Al-Kholood",
-    "line": "0/0.5",
-    "giver": true
+    "side": "away",
+    "h": 0.5,
+    "team": "Al-Hazem",
+    "line": "0.5",
+    "giver": false
    },
    "elo": null,
    "hcs": [
-    "0/0.5"
+    "0.5"
    ],
    "ous": [
     "2.5"
@@ -176,11 +176,11 @@
    },
    "hc": "Al-Ittihad ต่อ 1",
    "ou": {
-    "lab": "สูง 3",
+    "lab": "ต่ำ 3",
     "line": "3",
     "pct": 50,
     "weak": true,
-    "s": "over",
+    "s": "under",
     "x": 3.0
    },
    "hp": null,
@@ -191,7 +191,7 @@
    },
    "lean": {
     "lab": "Al-Ittihad -1",
-    "pct": 53,
+    "pct": 51,
     "side": "home",
     "h": -1.0,
     "team": "Al-Ittihad",
@@ -2775,7 +2775,7 @@
    "sp": "soccer_australia_aleague",
    "res": null,
    "k": "ou",
-   "s": "under",
+   "s": "over",
    "x": 3.0,
    "lt": "3",
    "pct": 50
@@ -2789,13 +2789,13 @@
    "lg": "A-League",
    "sp": "soccer_australia_aleague",
    "res": null,
-   "k": "hp",
-   "side": "away",
-   "h": -0.75,
-   "team": "Melbourne City",
-   "giver": true,
-   "lt": "0.5/1",
-   "pct": 52
+   "k": "up",
+   "side": "home",
+   "h": 1.0,
+   "team": "Central Coast Mariners",
+   "giver": false,
+   "lt": "1",
+   "pct": 53
   },
   {
    "id": "f7f562bed8d43042b53c0fab117a9f23",
@@ -2807,9 +2807,9 @@
    "sp": "soccer_saudi_arabia_pro_league",
    "res": null,
    "k": "ou",
-   "s": "over",
-   "x": 2.75,
-   "lt": "2.5/3",
+   "s": "under",
+   "x": 3.0,
+   "lt": "3",
    "pct": 52
   },
   {
@@ -2842,7 +2842,7 @@
    "s": "over",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "dc5c1f7c4ce632bb40e429bbfd4518cc",
@@ -2853,12 +2853,12 @@
    "lg": "Saudi Pro League",
    "sp": "soccer_saudi_arabia_pro_league",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.25,
-   "team": "Al-Kholood",
-   "giver": true,
-   "lt": "0/0.5",
+   "k": "up",
+   "side": "away",
+   "h": 0.5,
+   "team": "Al-Hazem",
+   "giver": false,
+   "lt": "0.5",
    "pct": 53
   },
   {
@@ -2871,7 +2871,7 @@
    "sp": "soccer_saudi_arabia_pro_league",
    "res": null,
    "k": "ou",
-   "s": "over",
+   "s": "under",
    "x": 3.0,
    "lt": "3",
    "pct": 50
@@ -2891,7 +2891,7 @@
    "team": "Al-Ittihad",
    "giver": true,
    "lt": "1",
-   "pct": 53
+   "pct": 51
   }
  ],
  "snap": {
@@ -4816,10 +4816,7 @@
  },
  "summary_sent": null,
  "diag": {
-  "unmatched": [],
-  "espn": "30/30",
-  "espn_events": 29,
-  "t": 1798680110,
+  "t": 1798694489,
   "mode": "full",
   "event": "workflow_dispatch"
  }
