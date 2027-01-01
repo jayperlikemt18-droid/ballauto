@@ -1,59 +1,8 @@
 {
- "ts": 1798766524,
- "updated": "ศุกร์ 01/01 08:22 น.",
+ "ts": 1798780896,
+ "updated": "ศุกร์ 01/01 12:21 น.",
  "date": "1/1/70",
  "matches": [
-  {
-   "v": 5,
-   "sp": "soccer_australia_aleague",
-   "id": "78cc63b9496334fc174f074da3dd75a8",
-   "t": "11:00",
-   "d": "ศุกร์",
-   "ts": 1798776000,
-   "flag": "⚽",
-   "lg": "A-League",
-   "rk": 99,
-   "h": {
-    "n": "Auckland FC",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/f36lst1730017502.png/small"
-   },
-   "a": {
-    "n": "Adelaide United",
-    "l": "https://r2.thesportsdb.com/images/media/team/badge/wpyuwv1473454602.png/small"
-   },
-   "hc": "เสมอ",
-   "ou": {
-    "lab": "สูง 3",
-    "line": "3",
-    "pct": 52,
-    "weak": true,
-    "s": "over",
-    "x": 3.0
-   },
-   "hp": null,
-   "pr": {
-    "h": 43,
-    "d": 26,
-    "a": 31
-   },
-   "lean": {
-    "lab": "Adelaide United +0/0.5",
-    "pct": 50,
-    "side": "away",
-    "h": 0.25,
-    "team": "Adelaide United",
-    "line": "0/0.5",
-    "giver": false
-   },
-   "elo": null,
-   "hcs": [
-    "เสมอ"
-   ],
-   "ous": [
-    "2.5"
-   ],
-   "nopick": true
-  },
   {
    "v": 5,
    "sp": "soccer_australia_aleague",
@@ -83,13 +32,13 @@
    },
    "hp": null,
    "pr": {
-    "h": 59,
-    "d": 22,
+    "h": 58,
+    "d": 21,
     "a": 20
    },
    "lean": {
     "lab": "Macarthur FC +1",
-    "pct": 52,
+    "pct": 53,
     "side": "away",
     "h": 1.0,
     "team": "Macarthur FC",
@@ -211,7 +160,8 @@
    ],
    "ous": [
     "3"
-   ]
+   ],
+   "lock": true
   },
   {
    "v": 5,
@@ -248,7 +198,7 @@
    },
    "lean": {
     "lab": "Portsmouth +0.5/1",
-    "pct": 51,
+    "pct": 52,
     "side": "away",
     "h": 0.75,
     "team": "Portsmouth",
@@ -291,9 +241,9 @@
    },
    "hp": null,
    "pr": {
-    "h": 42,
+    "h": 41,
     "d": 27,
-    "a": 31
+    "a": 32
    },
    "lean": {
     "lab": "Blackburn Rovers +0/0.5",
@@ -440,7 +390,7 @@
    },
    "hp": null,
    "pr": {
-    "h": 48,
+    "h": 49,
     "d": 23,
     "a": 29
    },
@@ -546,7 +496,7 @@
    },
    "lean": {
     "lab": "Norwich City -0.5/1",
-    "pct": 53,
+    "pct": 52,
     "side": "home",
     "h": -0.75,
     "team": "Norwich City",
@@ -584,16 +534,16 @@
    "ou": {
     "lab": "สูง 3",
     "line": "3",
-    "pct": 54,
+    "pct": 53,
     "weak": true,
     "s": "over",
     "x": 3.0
    },
    "hp": null,
    "pr": {
-    "h": 71,
-    "d": 17,
-    "a": 12
+    "h": 73,
+    "d": 16,
+    "a": 11
    },
    "lean": {
     "lab": "Middlesbrough -1.5",
@@ -647,12 +597,12 @@
     "a": 40
    },
    "lean": {
-    "lab": "Queens Park Rangers 0",
-    "pct": 55,
-    "side": "away",
-    "h": -0.0,
-    "team": "Queens Park Rangers",
-    "line": "0",
+    "lab": "Watford +0/0.5",
+    "pct": 54,
+    "side": "home",
+    "h": 0.25,
+    "team": "Watford",
+    "line": "0/0.5",
     "giver": false
    },
    "elo": null,
@@ -686,7 +636,7 @@
    "ou": {
     "lab": "สูง 2/2.5",
     "line": "2/2.5",
-    "pct": 51,
+    "pct": 50,
     "weak": true,
     "s": "over",
     "x": 2.25
@@ -699,7 +649,7 @@
    },
    "lean": {
     "lab": "West Bromwich Albion -0/0.5",
-    "pct": 50,
+    "pct": 51,
     "side": "home",
     "h": -0.25,
     "team": "West Bromwich Albion",
@@ -839,7 +789,7 @@
    "ou": {
     "lab": "ต่ำ 2/2.5",
     "line": "2/2.5",
-    "pct": 50,
+    "pct": 52,
     "weak": true,
     "s": "under",
     "x": 2.25
@@ -890,7 +840,7 @@
    "ou": {
     "lab": "สูง 2/2.5",
     "line": "2/2.5",
-    "pct": 52,
+    "pct": 50,
     "weak": true,
     "s": "over",
     "x": 2.25
@@ -954,7 +904,7 @@
    },
    "lean": {
     "lab": "Huddersfield Town -0/0.5",
-    "pct": 51,
+    "pct": 50,
     "side": "away",
     "h": -0.25,
     "team": "Huddersfield Town",
@@ -990,11 +940,11 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "ต่ำ 3",
+    "lab": "สูง 3",
     "line": "3",
     "pct": 52,
     "weak": true,
-    "s": "under",
+    "s": "over",
     "x": 3.0
    },
    "hp": null,
@@ -1041,11 +991,11 @@
    },
    "hc": "เสมอ",
    "ou": {
-    "lab": "ต่ำ 2.5/3",
+    "lab": "สูง 2.5/3",
     "line": "2.5/3",
-    "pct": 51,
+    "pct": 52,
     "weak": true,
-    "s": "under",
+    "s": "over",
     "x": 2.75
    },
    "hp": null,
@@ -1194,7 +1144,7 @@
    "ou": {
     "lab": "ต่ำ 2.5",
     "line": "2.5",
-    "pct": 52,
+    "pct": 53,
     "weak": true,
     "s": "under",
     "x": 2.5
@@ -1206,13 +1156,13 @@
     "a": 27
    },
    "lean": {
-    "lab": "Shrewsbury Town +0.5",
-    "pct": 52,
-    "side": "away",
-    "h": 0.5,
-    "team": "Shrewsbury Town",
-    "line": "0.5",
-    "giver": false
+    "lab": "Accrington Stanley -0/0.5",
+    "pct": 53,
+    "side": "home",
+    "h": -0.25,
+    "team": "Accrington Stanley",
+    "line": "0/0.5",
+    "giver": true
    },
    "elo": null,
    "hcs": [],
@@ -1384,11 +1334,11 @@
    "rk": 99,
    "h": {
     "n": "Swindon Town",
-    "l": ""
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/uwsyup1424033445.png/small"
    },
    "a": {
     "n": "Crawley Town",
-    "l": ""
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/a9hv3n1689632800.png/small"
    },
    "hc": "เสมอ",
    "ou": {
@@ -1437,7 +1387,7 @@
    },
    "a": {
     "n": "Oldham Athletic",
-    "l": ""
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/36hve81625514026.png/small"
    },
    "hc": "เสมอ",
    "ou": {
@@ -1456,7 +1406,7 @@
    },
    "lean": {
     "lab": "Oldham Athletic +0/0.5",
-    "pct": 54,
+    "pct": 53,
     "side": "away",
     "h": 0.25,
     "team": "Oldham Athletic",
@@ -1537,7 +1487,7 @@
    },
    "a": {
     "n": "Tranmere Rovers",
-    "l": ""
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/ao52xt1626199781.png/small"
    },
    "hc": "Grimsby Town ต่อ 1",
    "ou": {
@@ -1584,7 +1534,7 @@
    "rk": 99,
    "h": {
     "n": "York City",
-    "l": ""
+    "l": "https://r2.thesportsdb.com/images/media/team/badge/qv0j5n1684734883.png/small"
    },
    "a": {
     "n": "Salford City",
@@ -1606,13 +1556,13 @@
     "a": 32
    },
    "lean": {
-    "lab": "York City -0/0.5",
-    "pct": 51,
-    "side": "home",
-    "h": -0.25,
-    "team": "York City",
+    "lab": "Salford City +0/0.5",
+    "pct": 50,
+    "side": "away",
+    "h": 0.25,
+    "team": "Salford City",
     "line": "0/0.5",
-    "giver": true
+    "giver": false
    },
    "elo": null,
    "hcs": [],
@@ -3263,7 +3213,7 @@
    "team": "Macarthur FC",
    "giver": false,
    "lt": "1",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "3db4d9ab526996b32653b5a59ab623f0",
@@ -3359,7 +3309,7 @@
    "team": "Portsmouth",
    "giver": false,
    "lt": "0.5/1",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "9db614aa2f2d00917bc7e7b8f09b820c",
@@ -3551,7 +3501,7 @@
    "team": "Norwich City",
    "giver": true,
    "lt": "0.5/1",
-   "pct": 53
+   "pct": 52
   },
   {
    "id": "f94ca803c14a81b25a10017e849d67d4",
@@ -3566,7 +3516,7 @@
    "s": "over",
    "x": 3.0,
    "lt": "3",
-   "pct": 54
+   "pct": 53
   },
   {
    "id": "f94ca803c14a81b25a10017e849d67d4",
@@ -3609,13 +3559,13 @@
    "lg": "แชมเปี้ยนชิป อังกฤษ",
    "sp": "soccer_efl_champ",
    "res": null,
-   "k": "hp",
-   "side": "away",
-   "h": -0.0,
-   "team": "Queens Park Rangers",
+   "k": "up",
+   "side": "home",
+   "h": 0.25,
+   "team": "Watford",
    "giver": false,
-   "lt": "0",
-   "pct": 55
+   "lt": "0/0.5",
+   "pct": 54
   },
   {
    "id": "1bc2adecf74f1d68e8e32c5d96fdba5b",
@@ -3630,7 +3580,7 @@
    "s": "over",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "1bc2adecf74f1d68e8e32c5d96fdba5b",
@@ -3647,7 +3597,7 @@
    "team": "West Bromwich Albion",
    "giver": true,
    "lt": "0/0.5",
-   "pct": 50
+   "pct": 51
   },
   {
    "id": "492547ec98d3a41f3820acf0f0735516",
@@ -3726,7 +3676,7 @@
    "s": "under",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 50
+   "pct": 52
   },
   {
    "id": "f33d4a8301b7682960a6334a4842e206",
@@ -3758,7 +3708,7 @@
    "s": "over",
    "x": 2.25,
    "lt": "2/2.5",
-   "pct": 52
+   "pct": 50
   },
   {
    "id": "e708da29846b3efc546729c5d019bff5",
@@ -3807,7 +3757,7 @@
    "team": "Huddersfield Town",
    "giver": true,
    "lt": "0/0.5",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "69cac53d669bdd8b4f232c9a95a51e4a",
@@ -3819,7 +3769,7 @@
    "sp": "soccer_england_league1",
    "res": null,
    "k": "ou",
-   "s": "under",
+   "s": "over",
    "x": 3.0,
    "lt": "3",
    "pct": 52
@@ -3851,10 +3801,10 @@
    "sp": "soccer_england_league1",
    "res": null,
    "k": "ou",
-   "s": "under",
+   "s": "over",
    "x": 2.75,
    "lt": "2.5/3",
-   "pct": 51
+   "pct": 52
   },
   {
    "id": "2c23566afbc69d7ace17b90d5c7a4c5a",
@@ -3950,7 +3900,7 @@
    "s": "under",
    "x": 2.5,
    "lt": "2.5",
-   "pct": 52
+   "pct": 53
   },
   {
    "id": "efea37119b47c9fcab3f8bf10e977e57",
@@ -3961,13 +3911,13 @@
    "lg": "League 2",
    "sp": "soccer_england_league2",
    "res": null,
-   "k": "up",
-   "side": "away",
-   "h": 0.5,
-   "team": "Shrewsbury Town",
-   "giver": false,
-   "lt": "0.5",
-   "pct": 52
+   "k": "hp",
+   "side": "home",
+   "h": -0.25,
+   "team": "Accrington Stanley",
+   "giver": true,
+   "lt": "0/0.5",
+   "pct": 53
   },
   {
    "id": "9efcfab98311d6391e2fb8971c859cfe",
@@ -4127,7 +4077,7 @@
    "team": "Oldham Athletic",
    "giver": false,
    "lt": "0/0.5",
-   "pct": 54
+   "pct": 53
   },
   {
    "id": "d8fa6d1a3ad38aa0d07a4241b5407b60",
@@ -4217,13 +4167,13 @@
    "lg": "League 2",
    "sp": "soccer_england_league2",
    "res": null,
-   "k": "hp",
-   "side": "home",
-   "h": -0.25,
-   "team": "York City",
-   "giver": true,
+   "k": "up",
+   "side": "away",
+   "h": 0.25,
+   "team": "Salford City",
+   "giver": false,
    "lt": "0/0.5",
-   "pct": 51
+   "pct": 50
   },
   {
    "id": "034a89f890744ec2a0a8d455e3990c1f",
@@ -4988,7 +4938,12 @@
   "Newport County": "https://r2.thesportsdb.com/images/media/team/badge/ttsryu1448814163.png/small",
   "Rochdale": "https://r2.thesportsdb.com/images/media/team/badge/uqwwxr1424032561.png/small",
   "Chesterfield FC": "https://r2.thesportsdb.com/images/media/team/badge/vwwpry1424032525.png/small",
-  "Rotherham United": "https://r2.thesportsdb.com/images/media/team/badge/yfoiyf1779788861.png/small"
+  "Rotherham United": "https://r2.thesportsdb.com/images/media/team/badge/yfoiyf1779788861.png/small",
+  "Swindon Town": "https://r2.thesportsdb.com/images/media/team/badge/uwsyup1424033445.png/small",
+  "Crawley Town": "https://r2.thesportsdb.com/images/media/team/badge/a9hv3n1689632800.png/small",
+  "Oldham Athletic": "https://r2.thesportsdb.com/images/media/team/badge/36hve81625514026.png/small",
+  "Tranmere Rovers": "https://r2.thesportsdb.com/images/media/team/badge/ao52xt1626199781.png/small",
+  "York City": "https://r2.thesportsdb.com/images/media/team/badge/qv0j5n1684734883.png/small"
  },
  "sent": {
   "date": "1/1/70",
@@ -6485,10 +6440,7 @@
  },
  "summary_sent": null,
  "diag": {
-  "unmatched": [],
-  "espn": "8/8",
-  "espn_events": 6,
-  "t": 1798766524,
+  "t": 1798780896,
   "mode": "full",
   "event": "workflow_dispatch"
  }
